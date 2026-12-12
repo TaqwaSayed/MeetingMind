@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.pyc
+data/input/*
+data/output/*
+!data/input/.gitkeep
+!data/output/.gitkeep
+
+# AMI data - never commit
+amicorpus/
+annotations/
+ami_annotations/
+*.wav
+*.mp3
+*.zip
+*.wget.bat
+*.manifest.txt
+
+# IDE settings
+.idea/
+.vscode/
