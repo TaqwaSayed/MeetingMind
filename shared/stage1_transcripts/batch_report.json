@@ -1,15 +1,15 @@
 {
-  "input_directory": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\input",
+  "input_directory": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\input",
   "total_files": 20,
   "successful_files": 20,
   "failed_files": 0,
-  "total_processing_time_seconds": 18393.565,
+  "total_processing_time_seconds": 0.535,
   "results": [
     {
       "source_file": "ES2004a.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004a.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004a.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004a.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004a.json",
       "audio_duration_seconds": 1049.355,
       "processing_time_seconds": 1092.814,
       "error": null
@@ -17,8 +17,8 @@
     {
       "source_file": "ES2004b.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004b.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004b.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004b.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004b.json",
       "audio_duration_seconds": 2345.493,
       "processing_time_seconds": 1749.775,
       "error": null
@@ -26,8 +26,8 @@
     {
       "source_file": "ES2004c.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004c.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004c.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004c.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004c.json",
       "audio_duration_seconds": 2334.368,
       "processing_time_seconds": 2040.073,
       "error": null
@@ -35,8 +35,8 @@
     {
       "source_file": "ES2004d.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004d.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004d.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004d.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2004d.json",
       "audio_duration_seconds": 2222.291,
       "processing_time_seconds": 1842.472,
       "error": null
@@ -44,8 +44,8 @@
     {
       "source_file": "ES2014a.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014a.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014a.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014a.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014a.json",
       "audio_duration_seconds": 1149.013,
       "processing_time_seconds": 646.406,
       "error": null
@@ -53,8 +53,8 @@
     {
       "source_file": "ES2014b.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014b.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014b.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014b.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014b.json",
       "audio_duration_seconds": 2319.893,
       "processing_time_seconds": 1409.992,
       "error": null
@@ -62,8 +62,8 @@
     {
       "source_file": "ES2014c.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014c.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014c.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014c.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014c.json",
       "audio_duration_seconds": 2273.525,
       "processing_time_seconds": 1210.463,
       "error": null
@@ -71,8 +71,8 @@
     {
       "source_file": "ES2014d.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014d.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014d.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014d.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\ES2014d.json",
       "audio_duration_seconds": 2911.36,
       "processing_time_seconds": 1221.925,
       "error": null
@@ -80,8 +80,8 @@
     {
       "source_file": "IS1009a.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009a.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009a.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009a.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009a.json",
       "audio_duration_seconds": 838.833,
       "processing_time_seconds": 282.802,
       "error": null
@@ -89,8 +89,8 @@
     {
       "source_file": "IS1009b.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009b.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009b.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009b.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009b.json",
       "audio_duration_seconds": 2052.333,
       "processing_time_seconds": 825.11,
       "error": null
@@ -98,8 +98,8 @@
     {
       "source_file": "IS1009c.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009c.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009c.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009c.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009c.json",
       "audio_duration_seconds": 1820.833,
       "processing_time_seconds": 650.023,
       "error": null
@@ -107,8 +107,8 @@
     {
       "source_file": "IS1009d.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009d.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009d.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009d.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\IS1009d.json",
       "audio_duration_seconds": 1944.5,
       "processing_time_seconds": 742.45,
       "error": null
@@ -116,8 +116,8 @@
     {
       "source_file": "TS3003a.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003a.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003a.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003a.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003a.json",
       "audio_duration_seconds": 1505.643,
       "processing_time_seconds": 394.689,
       "error": null
@@ -125,8 +125,8 @@
     {
       "source_file": "TS3003b.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003b.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003b.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003b.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003b.json",
       "audio_duration_seconds": 2210.304,
       "processing_time_seconds": 737.246,
       "error": null
@@ -134,8 +134,8 @@
     {
       "source_file": "TS3003c.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003c.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003c.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003c.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003c.json",
       "audio_duration_seconds": 2570.0,
       "processing_time_seconds": 654.965,
       "error": null
@@ -143,8 +143,8 @@
     {
       "source_file": "TS3003d.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003d.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003d.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003d.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3003d.json",
       "audio_duration_seconds": 2618.2,
       "processing_time_seconds": 717.568,
       "error": null
@@ -152,8 +152,8 @@
     {
       "source_file": "TS3007a.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007a.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007a.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007a.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007a.json",
       "audio_duration_seconds": 1609.344,
       "processing_time_seconds": 476.462,
       "error": null
@@ -161,8 +161,8 @@
     {
       "source_file": "TS3007b.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007b.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007b.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007b.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007b.json",
       "audio_duration_seconds": 3354.859,
       "processing_time_seconds": 819.073,
       "error": null
@@ -170,8 +170,8 @@
     {
       "source_file": "TS3007c.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007c.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007c.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007c.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007c.json",
       "audio_duration_seconds": 2420.0,
       "processing_time_seconds": 821.33,
       "error": null
@@ -179,8 +179,8 @@
     {
       "source_file": "TS3007d.Mix-Headset.wav",
       "status": "success",
-      "transcript_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007d.txt",
-      "json_file": "C:\\Users\\Taqwa\\OneDrive\\Desktop\\PROJECTS\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007d.json",
+      "transcript_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007d.txt",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind_Taqwa\\MeetingMind_Member1\\data\\output\\TS3007d.json",
       "audio_duration_seconds": 2824.3,
       "processing_time_seconds": 1147.903,
       "error": null
