@@ -1,202 +1,79 @@
-# MeetingMind – Meeting Intelligence
+# MeetingMind - Meeting Intelligence
 
 MeetingMind turns meeting recordings into timestamped transcripts, speaker-labelled conversations, summaries, confirmed decisions, and action items with owners and deadlines.
 
-## Team Members
+## Team
 
-| Member | Name | Responsibility |
+| Name | Folder | Responsibility |
 |---|---|---|
-| Member 1 | Taqwa | Audio Processing & Speech-to-Text |
-| Member 2 | Farha | Speaker Diarization |
-| Member 3 | Malak | Text Preprocessing |
-| Member 4 | Manna | Meeting Summarization |
-| Member 5 | Hend | Decision Extraction |
-| Member 6 | Fatma | Action Items & Deadlines |
-| Member 7 | Dina | Frontend & Backend Integration |
+| Taqwa | `Taqwa/` | Audio Processing & Speech-to-Text |
+| Farha | `Farha/` | Speaker Diarization |
+| Malak | `Malak/` | Text Preprocessing |
+| Manna | `Manna/` | Meeting Summarization |
+| Hend | `Hend/` | Decision Extraction |
+| Fatma | `Fatma/` | Action Items & Deadlines |
+| Dina | `Dina/` | Frontend & Backend Integration |
+
+Each person works inside their own folder. Stage outputs that other people consume go in `shared/`. Hand-off rules are in `TEAM_HANDOFF.md`.
+
+## Project Structure
+
+```text
+MeetingMind/
+├── Taqwa/              speech-to-text (code, tests, data/input, data/output)
+├── Farha/              speaker diarization
+├── Malak/  Manna/  Hend/  Fatma/  Dina/
+├── shared/             outputs passed between stages
+│   ├── stage1_transcripts/
+│   └── stage2_diarization/
+├── docs/
+├── pytest.ini          runs the tests of all folders
+├── requirements-all.txt
+├── README.md  TEAM_HANDOFF.md  TEAM_ROSTER.md
+└── .gitignore
+```
 
 ## Current Dataset Scope
 
-The team has selected the following 20 one-hour AMI recordings:
+The team's working subset is 20 AMI recordings (parts a-d of five meetings; each part is roughly 15-40 minutes):
 
-- ES2004a, ES2004b, ES2004c, ES2004d
-- ES2014a, ES2014b, ES2014c, ES2014d
-- IS1009a, IS1009b, IS1009c, IS1009d
-- TS3003a, TS3003b, TS3003c, TS3003d
-- TS3007a, TS3007b, TS3007c, TS3007d
+- ES2004a-d, ES2014a-d, IS1009a-d, TS3003a-d, TS3007a-d
 
-This is the team's selected working subset. It must not be described as the official AMI 16-meeting evaluation split. The official download page provides the session and stream selector; the exact selected IDs should remain consistent across all members.
+This is a team-selected working subset. It must not be described as the official AMI 16-meeting evaluation split. The corpus is released under CC BY 4.0; keep the AMI attribution.
 
 ## Dataset Download Protocol
 
 Official AMI download page: https://groups.inf.ed.ac.uk/ami/download/
 
-For the current shared baseline:
-1. Select sessions ES2004, ES2014, IS1009, TS3003, and TS3007.
-2. For each session, select parts a, b, c, and d.
-3. Under Audio-related media streams, select **Headset mix** only.
-4. Download **AMI Manual Annotations v1.6.2** from the annotations section.
-5. The **AMI Automatic Annotations v1.5.1** archive is optional for this project's current pipeline.
-6. Do not download videos, lapel streams, individual headsets, or microphone-array streams unless the team agrees to a specific additional experiment.
+Only Taqwa downloads from AMI (see `docs/WHO_DOWNLOADS_WHAT.md`):
+1. Sessions ES2004, ES2014, IS1009, TS3003, TS3007; parts a, b, c, d.
+2. Media streams: **Headset mix** only.
+3. Annotations: **Manual Annotations v1.6.2** (required for reference text); Automatic v1.5.1 is optional.
+4. Do not download videos, lapels, individual headsets or microphone arrays unless the team agrees on a specific experiment.
 
-The Headset mix is one mixed WAV file per meeting. Member 1 owns the initial download and validation. Member 2 should use the same files rather than downloading a duplicate copy. If Member 2's selected diarization approach specifically requires separate microphone channels, the team must agree on that extra download first.
+AMI Manual Annotations are distributed as an NXT archive. Converting them to per-recording reference text is not implemented yet, so do not report WER/DER against a reference until that is done.
 
-Members 3–7 do not need to download raw AMI audio from the website. See `docs/WHO_DOWNLOADS_WHAT.md`. They consume the outputs produced by earlier stages.
-
-### Important note about annotations
-
-AMI Manual Annotations are distributed separately as an archive in NXT format. The official page states that the archive includes orthographic transcription and other annotations. The current Member 1 code exports timestamped ASR JSON/TXT and computes WER/CER when a correctly matched plain-text reference is supplied. Automatic conversion of AMI NXT annotations into per-recording reference TXT files is not implemented in this starter package; do not claim WER results against an unrelated or automatically generated reference.
-
-## Member Responsibilities and Handoffs
-
-### Member 1 – Taqwa: Audio Processing & Speech-to-Text
-- Validate MP3/WAV inputs.
-- Preprocess audio for inference.
-- Run Faster-Whisper on CPU using INT8 by default.
-- Process all agreed Headset Mix recordings in batch mode.
-- Export transcript JSON and TXT with timestamps.
-- Provide a batch report and pass raw transcript JSON to Member 2.
-
-### Member 2 – Farha: Speaker Diarization
-- Detect speakers and assign stable speaker IDs within each meeting.
-- Add speaker labels while preserving original timestamps and recognized text.
-- Pass speaker-labelled transcripts to Member 3.
-- Confirm before requesting separate headset channels.
-
-### Member 3 – Malak: Text Preprocessing
-- Clean the transcript while preserving the raw version.
-- Tokenize and segment text.
-- Remove non-linguistic noise where appropriate.
-- Pass cleaned, structured transcripts to Members 4, 5, and 6.
-
-### Member 4 – Manna: Meeting Summarization
-- Generate concise, structured summaries.
-- Extract key topics.
-- Compare at least two summarization approaches.
-
-### Member 5 – Hend: Decision Extraction
-- Identify confirmed decisions rather than tentative discussion.
-- Preserve evidence and transcript references.
-- Classify and present decisions.
-
-### Member 6 – Fatma: Action Items & Deadlines
-- Extract tasks, owners, and deadlines.
-- Represent missing or uncertain owners/deadlines explicitly.
-- Preserve evidence references.
-
-### Member 7 – Dina: Frontend & Backend Integration
-- Build the user interface and backend integration.
-- Support meeting upload and pipeline execution.
-- Display transcript, summary, decisions, and action items.
-- Test the complete workflow using agreed sample data.
-
-## Member 1 – Run the Speech-to-Text Module
-
-### Requirements
-- Python 3.10 or 3.11 is recommended.
-- Internet access is required on the first run to download the Faster-Whisper model.
-- CPU mode is configured by default.
-
-### Windows setup
+## Quick Start (Windows, from the repository root)
 
 ```powershell
 py -3.11 -m venv .venv
-.venv\\Scripts\\Activate.ps1
+.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
-pip install -r requirements.txt
+pip install -r requirements-all.txt      # or only Taqwa\requirements.txt / Farha\requirements.txt
+pytest -q                                 # tests of every folder; no audio or model download needed
 ```
 
-If PowerShell blocks virtual-environment activation:
+If PowerShell blocks activation: `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`
 
-```powershell
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.venv\\Scripts\\Activate.ps1
-```
-
-### Download the audio (Member 1 only)
-
-```powershell
-python scripts/download_ami.py ES2004a   # test with one file first
-python scripts/download_ami.py           # then all 20 files
-```
-
-The files are saved directly into `data/input/`. Manual Annotations are downloaded from the AMI page as a ZIP and kept outside Git.
-
-### Input placement
-
-Copy the downloaded Headset Mix WAV files into `data/input/`. Nested folders are supported.
-
-### Batch processing
-
-```powershell
-python main.py data/input
-```
-
-### Single-file processing
-
-```powershell
-python main.py data/input/meeting.wav
-```
-
-### Evaluate with a matched reference transcript
-
-```powershell
-python main.py data/input/meeting.wav --reference data/input/meeting_reference.txt
-```
-
-The reference transcript must correspond to the exact audio recording and use consistent text normalization.
-
-## Member 1 Output Contract
-
-Each JSON transcript includes:
-- `meeting_id`
-- `source_file`
-- `audio_duration_seconds`
-- `language`
-- `language_probability`
-- `model`
-- `device`
-- `segments` with `start`, `end`, `text`, and word timestamps when available
-- `transcript`
-
-Each source recording receives a JSON and TXT output. A `batch_report.json` records successful and failed files.
-
-Member 2 may add `speaker_id` to each segment but must preserve `start`, `end`, and `text`. Member 3 must preserve the raw transcript and create cleaned outputs separately.
-
-## Project Structure
-
-```text
-MeetingMind_Member1/
-├── audio_processing/
-├── data/
-│   ├── input/
-│   └── output/
-├── docs/
-│   ├── AMI_DATASET_DOWNLOAD_GUIDE.md
-│   └── WHO_DOWNLOADS_WHAT.md
-├── tests/
-├── config.py
-├── main.py
-├── requirements.txt
-├── README.md
-├── TEAM_HANDOFF.md
-└── TEAM_ROSTER.md
-```
-
-## Tests
-
-```powershell
-pytest -q
-```
-
-The unit tests do not require downloaded AMI audio or a model download.
+Then run your own part:
+- Speech-to-text: see `Taqwa/README.md`
+- Speaker diarization: see `Farha/README.md`
 
 ## Git and Dataset Hygiene
 
-- Do not commit raw AMI WAV recordings, extracted annotation archives, processed audio, or large generated outputs to GitHub.
-- Keep the dataset locally or in an institution-approved shared storage location.
-- Share the official AMI download page and this exact meeting/stream selection with the team.
-- Keep code, schemas, documentation, and small synthetic/sample fixtures in Git.
-- Preserve AMI attribution and follow the dataset license terms when redistributing data.
+- Never commit raw AMI WAV files, extracted annotation archives, processed audio or large generated outputs.
+- Keep code, documentation, schemas and small stage outputs in Git. Audio is shared through the team's Drive folder.
+- Work on your own branch (for example `farha-diarization`) and open a Pull Request.
 
 ## Official References
 

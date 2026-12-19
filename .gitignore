@@ -1,12 +1,20 @@
+# Python / IDE
 .venv/
 __pycache__/
 .pytest_cache/
-.env
 *.pyc
-data/input/*
-data/output/*
-!data/input/.gitkeep
-!data/output/.gitkeep
+.env
+.idea/
+.vscode/
+
+# Local data: contents are never committed, the folders are kept via .gitkeep
+**/data/input/*
+**/data/output/*
+!**/data/input/.gitkeep
+!**/data/output/.gitkeep
+
+# Downloaded models
+models_cache/
 
 # AMI data - never commit
 amicorpus/
@@ -17,7 +25,3 @@ ami_annotations/
 *.zip
 *.wget.bat
 *.manifest.txt
-
-# IDE settings
-.idea/
-.vscode/

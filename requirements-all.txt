@@ -1,0 +1,2 @@
+-r Taqwa/requirements.txt
+-r Farha/requirements.txt
