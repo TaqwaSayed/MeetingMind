@@ -1,0 +1,17 @@
+{
+  "total": 1,
+  "success": 1,
+  "skipped": 0,
+  "failed": 0,
+  "results": [
+    {
+      "meeting_id": "ES2004a",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\ES2004a.json",
+      "num_speakers_found": 4,
+      "segments_total": 364,
+      "segments_short_filled": 59,
+      "processing_time_seconds": 172.08
+    }
+  ]
+}
