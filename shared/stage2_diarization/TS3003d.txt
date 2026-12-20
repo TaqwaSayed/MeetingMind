@@ -1,0 +1,472 @@
+[00:00:20] SPEAKER_00: Hello
+[00:00:22] SPEAKER_00: Good afternoon, sorry, I'm a little late. No problem. Got stuck in the traffic
+[00:00:31] SPEAKER_01: It's possible
+[00:00:33] SPEAKER_01: This time of day starts at three o'clock. Yeah
+[00:00:40] SPEAKER_01: Let me see our fourth and last meeting
+[00:00:47] SPEAKER_01: There he is. Yes
+[00:00:52] SPEAKER_01: Okay, this is our last meeting and this meeting we will discuss our final
+[00:01:01] SPEAKER_01: Design and we will do some evaluation about
+[00:01:06] SPEAKER_01: Not only the product, but also the project and then we're going to close the project today as well
+[00:01:14] SPEAKER_01: So after that you'll be
+[00:01:17] SPEAKER_01: free to go and spend all your money
+[00:01:20] SPEAKER_01: And this design detailed design meeting
+[00:01:24] SPEAKER_01: We will discuss
+[00:01:26] SPEAKER_01: the look and feel of the design
+[00:01:29] SPEAKER_01: The usability interface design and we will do the product evaluation
+[00:01:37] SPEAKER_01: In order to do that we have this agenda
+[00:01:41] SPEAKER_01: We will have the prototype presentation first, then we will set up some evaluation criteria
+[00:01:48] SPEAKER_01: Then we will look at the finance
+[00:01:51] SPEAKER_01: We will have to see if
+[00:01:52] SPEAKER_01: Everything we want to do is also possible within our budget
+[00:01:58] SPEAKER_01: Because everything costs money and the more functions you want to have the more money it will cost so we have to see if it
+[00:02:03] SPEAKER_01: fits within the 12 and a half euro per
+[00:02:08] SPEAKER_01: Remote, but we will see that later
+[00:02:10] SPEAKER_01: Then we will do the project evaluation and the closing after that. We've got 40 minutes
+[00:02:18] SPEAKER_01: So we will be finished at half past three
+[00:02:22] SPEAKER_01: But first
+[00:02:25] SPEAKER_01: We will do the
+[00:02:28] SPEAKER_01: This is prototype presentation, so
+[00:02:32] SPEAKER_01: Some somebody wants to forward. Well, this is what
+[00:02:39] SPEAKER_01: me and Richard came up with
+[00:02:42] SPEAKER_01: The default spot for the on-off button
+[00:02:45] SPEAKER_01: The mute button just below that
+[00:02:48] SPEAKER_01: Then there's the volume and channel selectors
+[00:02:52] SPEAKER_01: Simple plus minus button
+[00:02:56] SPEAKER_01: We thought of a help button if you hold it and you press another button
+[00:03:00] SPEAKER_01: the help
+[00:03:02] SPEAKER_01: goes to the LCD screen
+[00:03:04] SPEAKER_01: then there's the
+[00:03:07] SPEAKER_01: Zero to one to zero buttons a button for teletext a button for the subtitles and the company logo
+[00:03:16] SPEAKER_01: so
+[00:03:16] SPEAKER_01: It's rather simple prototype
+[00:03:20] SPEAKER_01: And we'll have to see from testing
+[00:03:23] SPEAKER_01: How the users take it?
+[00:03:26] SPEAKER_01: Okay
+[00:03:29] SPEAKER_00: It's just a moment where we ask where can I ask questions about the functionality sure just pop in at any time
+[00:03:37] SPEAKER_00: When you're in teletext, they're usually are buttons where you just you just press it and you go to the next teletext page
+[00:03:48] SPEAKER_02: that's just the normal
+[00:03:50] SPEAKER_02: as the normal remote controls so
+[00:03:55] SPEAKER_02: You push it you
+[00:03:57] SPEAKER_02: Came in page one hundred you can use the normal one to zero buttons, but you can also use the
+[00:04:08] SPEAKER_02: Better one for changing the
+[00:04:11] SPEAKER_02: Channel so the shifting better
+[00:04:15] SPEAKER_02: For yes shifting up in
+[00:04:19] SPEAKER_02: Teletext and shifting down
+[00:04:22] SPEAKER_02: Okay
+[00:04:29] SPEAKER_01: Okay, but I
+[00:04:33] SPEAKER_01: Thought in a few meetings earlier we
+[00:04:36] SPEAKER_01: Tried to keep it
+[00:04:39] SPEAKER_01: Simple just a few buttons and large buttons
+[00:04:43] SPEAKER_01: But I think these are all together
+[00:04:46] SPEAKER_01: Quite a quite a few buttons
+[00:04:50] SPEAKER_01: So I'm wondering if we if we really really need all of those buttons I
+[00:04:57] SPEAKER_01: Think if you look at
+[00:04:59] SPEAKER_01: Most controls they've got more buttons than this that's right and well the on-off button
+[00:05:05] SPEAKER_01: It's it's a necessity you can't drop that one the volume and channel buttons
+[00:05:10] SPEAKER_01: You need you obviously needs dode dose. Yeah, the mute button could be replaced
+[00:05:16] SPEAKER_01: By pressing the volume down button twice
+[00:05:19] SPEAKER_01: So we could cancel that one. I think the help button
+[00:05:25] SPEAKER_01: Really is necessary because there's no other way to know when someone wants to know what a button does
+[00:05:34] SPEAKER_02: Or you can build in when you press one button
+[00:05:38] SPEAKER_01: Long time. Yeah
+[00:05:41] SPEAKER_01: Yeah
+[00:05:42] SPEAKER_02: We just discussed it already, but we think all people don't know that option. So I just put in
+[00:05:50] SPEAKER_02: would press the bell and
+[00:05:54] SPEAKER_01: Yeah, okay
+[00:05:55] SPEAKER_01: Well, you can't
+[00:05:58] SPEAKER_01: Leave out the number buttons, I guess. Yeah, and
+[00:06:02] SPEAKER_01: Tata takes some subtitles. Yeah, that's yeah, okay, so it's rather basic already
+[00:06:07] SPEAKER_00: Yeah, I think so. That's what I pointed out earlier. You just make a control for just the TV
+[00:06:13] SPEAKER_00: There's just not much to gain here. Yeah
+[00:06:18] SPEAKER_01: Okay, so you had somebody but
+[00:06:20] SPEAKER_01: This is something about the design of the buttons there
+[00:06:22] SPEAKER_01: Yeah, there it's normal rather hard to draw on the whiteboard, but they're supposed to be equal sized round
+[00:06:30] SPEAKER_01: with
+[00:06:31] SPEAKER_01: with a little
+[00:06:33] SPEAKER_01: Logo on it for them for the volume the triangle and stuff just for recognition
+[00:06:39] SPEAKER_02: Yeah, and we don't need lead or no
+[00:06:44] SPEAKER_02: some remote controls
+[00:06:46] SPEAKER_02: Do it as so but because we use the little display we don't have to use it
+[00:06:52] SPEAKER_01: Yeah, okay, so and for the materials we've just chosen for rubber buttons
+[00:06:58] SPEAKER_01: With a different color than the case so they jump out
+[00:07:04] SPEAKER_01: Okay, that's about it
+[00:07:07] SPEAKER_01: It's nice then because we only have 30 minutes left. I
+[00:07:12] SPEAKER_01: Will move on to the finance part
+[00:07:15] SPEAKER_01: Which is pretty exciting to see if it's all possible what we want to do and
+[00:07:21] SPEAKER_01: I can tell you
+[00:07:24] SPEAKER_01: That we're going to have
+[00:07:28] SPEAKER_01: Pretty hard time producing this for 12 and a half euros
+[00:07:33] SPEAKER_01: If we see I don't know if I filled in correctly. So just correct me if you see
+[00:07:39] SPEAKER_01: Something wrong. I
+[00:07:41] SPEAKER_01: Counted two batteries, but maybe we can also use one. I don't know if it's possible to be chargeable
+[00:07:46] SPEAKER_01: It's rechargeable. That's right
+[00:07:51] SPEAKER_01: Okay, that's two euros off
+[00:07:55] SPEAKER_01: We need the advanced chip so there's not much to
+[00:08:01] SPEAKER_01: to save there
+[00:08:04] SPEAKER_01: Here we have the single curve
+[00:08:06] SPEAKER_01: We can see that the difference between uncurved and the single curve is one euro
+[00:08:13] SPEAKER_01: I
+[00:08:15] SPEAKER_01: Don't know but I think the single curve
+[00:08:17] SPEAKER_01: Is good for the design and also for the display to
+[00:08:22] SPEAKER_01: Have a prominent place on the remote control. Yes, I think we have to keep that
+[00:08:28] SPEAKER_01: Then we have the case material supplements. It's plastic. It's the cheapest one we need
+[00:08:35] SPEAKER_01: So that's not much to save either
+[00:08:38] SPEAKER_01: But then the biggest costs are the buttons
+[00:08:42] SPEAKER_01: so maybe we really should try to
+[00:08:47] SPEAKER_01: Discard some buttons to keep our cost low
+[00:08:50] SPEAKER_01: because we have to
+[00:08:53] SPEAKER_01: We will have to get the 12 and a half euros at the end
+[00:09:00] SPEAKER_01: So if we let's first count the buttons we have now because I
+[00:09:06] SPEAKER_01: 16 that will be even more than 18 euros so
+[00:09:18] SPEAKER_01: 17
+[00:09:21] SPEAKER_01: Okay, including the help. Yeah, I 17. I think we can
+[00:09:27] SPEAKER_01: Discard the help and the mute button
+[00:09:31] SPEAKER_01: By pressing down volume long or pressing down a number
+[00:09:36] SPEAKER_01: Yeah long that saves us one euro already
+[00:09:41] SPEAKER_01: Is then we have got 15 I think yeah
+[00:09:48] SPEAKER_01: wouldn't
+[00:09:48] SPEAKER_00: And this is I assume you count the volume and channel things for two buttons each, right? No, those are one. I think
+[00:09:57] SPEAKER_00: Well, I think actually there are two buttons
+[00:10:00] SPEAKER_02: It's just one better bit
+[00:10:06] SPEAKER_02: To one big bit but they are
+[00:10:10] SPEAKER_02: More expensive than the small ones I
+[00:10:12] SPEAKER_01: Yeah, but it's not stated in this just so maybe we can
+[00:10:18] SPEAKER_01: We can even make one button with the volume and the channel in one
+[00:10:24] SPEAKER_00: By pressing thinking maybe you could just integrate three of those numbers to one button
+[00:10:30] SPEAKER_01: That's a possibility as well
+[00:10:32] SPEAKER_00: Cut the costs
+[00:10:34] SPEAKER_01: So and it's good for the design as well. So you can make
+[00:10:40] SPEAKER_03: Let's see if you make this looks a bit like a
+[00:11:04] SPEAKER_03: Cross
+[00:11:10] SPEAKER_01: This mean
+[00:11:11] SPEAKER_02: But I don't don't know if it's yeah, yeah
+[00:11:19] SPEAKER_02: still got four buttons, but just
+[00:11:23] SPEAKER_01: So yeah, I think they can do the materials
+[00:11:28] SPEAKER_02: not a better better itself, but
+[00:11:31] SPEAKER_02: On the on the chip there. Yeah
+[00:11:35] SPEAKER_01: Still for that's right for better. So yeah, but I think because we have the advanced chip
+[00:11:41] SPEAKER_01: You can just count this as one button, but no, but I think I think this really is for buttons anyhow. Yes
+[00:11:51] SPEAKER_01: Yeah
+[00:11:53] SPEAKER_01: Maybe it is but then it seems to me that it's impossible to get the 12 and a half euros
+[00:12:00] SPEAKER_01: Also the LC display and that's I think it's because I think it's too expensive for the display we use I think they
+[00:12:10] SPEAKER_01: Try if we leave out the display we can also save money on the chip
+[00:12:17] SPEAKER_01: That's right. But what's the biggest advantage of our?
+[00:12:22] SPEAKER_01: remote then only the docking station, I guess yeah
+[00:12:29] SPEAKER_01: Which isn't the the docking station isn't even in this schematic
+[00:12:35] SPEAKER_01: No, it's not even taken into the price. That's extra. That's right
+[00:12:40] SPEAKER_00: Maybe we should move to a different supplier
+[00:12:43] SPEAKER_01: That's an option
+[00:12:45] SPEAKER_01: Poland something
+[00:12:48] SPEAKER_01: Polish player
+[00:12:50] SPEAKER_01: Don't you think we can if we can
+[00:12:53] SPEAKER_01: Count this as one button and integrate these buttons in three
+[00:12:59] SPEAKER_01: Then we save a lot of money as well. We could save money on it, but
+[00:13:05] SPEAKER_01: Would it make the remote more usable for elderly people?
+[00:13:11] SPEAKER_01: My mother can't even send send an SMS message
+[00:13:15] SPEAKER_01: So yeah, it's a point
+[00:13:17] SPEAKER_02: We kind of buy a remote control when you can use it so
+[00:13:25] SPEAKER_02: Yeah
+[00:13:28] SPEAKER_02: We must
+[00:13:30] SPEAKER_02: Stay below the low
+[00:13:35] SPEAKER_02: 1250 or yeah
+[00:13:36] SPEAKER_02: Can the
+[00:13:39] SPEAKER_00: No, well since the market research
+[00:13:44] SPEAKER_00: Indicated that older people
+[00:13:46] SPEAKER_00: Spend their money easier more easy. Maybe it's feasible to just put the price of the remote up a little
+[00:13:53] SPEAKER_00: Especially since we have those nice features
+[00:13:57] SPEAKER_01: Yeah, but we have to stick to the 12 and a half years. We don't have any more budget
+[00:14:04] SPEAKER_01: To the margins get too small
+[00:14:07] SPEAKER_01: Yeah
+[00:14:09] SPEAKER_02: But it's possible to make one for 1250. I don't think it is if you leave out the LC display
+[00:14:18] SPEAKER_01: And if you use less buttons
+[00:14:22] SPEAKER_01: Say
+[00:14:23] SPEAKER_01: Oh, you can you can't use a single chip. There it is. Yeah
+[00:14:34] SPEAKER_02: We want to make
+[00:14:37] SPEAKER_02: But then so fancy and
+[00:14:41] SPEAKER_02: Yeah
+[00:14:47] SPEAKER_02: Yeah, attractive option, so
+[00:14:52] SPEAKER_02: You can stay below 1250. So I think it's difficult as well. Basically becoming a choice between like
+[00:15:00] SPEAKER_00: either a good
+[00:15:02] SPEAKER_00: Remote and higher production costs are just
+[00:15:06] SPEAKER_01: No, any other remote control or we can leave out the ten buttons and take one scroll wheel for the program numbers
+[00:15:18] SPEAKER_01: Because then we save ten buttons and we have five and one
+[00:15:26] SPEAKER_01: And see if we have this one and we've got the advanced
+[00:15:33] SPEAKER_01: We're getting closer we're getting close how the scroll wheel work here, then you will maybe you can
+[00:15:53] SPEAKER_01: Scroll if you scroll you will see the numbers on the LCD display until you've got the right number then you push it
+[00:16:04] SPEAKER_01: All right
+[00:16:06] SPEAKER_01: Okay, but then you you can push
+[00:16:11] SPEAKER_01: Some other bits as well
+[00:16:13] SPEAKER_01: You could just not scroll for a half a second. Yeah, that's right
+[00:16:18] SPEAKER_01: So if you scroll to a number and then you wait a half second, then it turns to that channel
+[00:16:22] SPEAKER_00: I think that would be like the end of her usability
+[00:16:27] SPEAKER_01: It would definitely
+[00:16:30] SPEAKER_01: drop cost a lot
+[00:16:34] SPEAKER_01: And we need the battery
+[00:16:41] SPEAKER_01: and
+[00:16:41] SPEAKER_01: The regular chip is not possible it has to be advanced
+[00:16:46] SPEAKER_01: If you want to use an LCD screen you need an advanced chip
+[00:16:50] SPEAKER_01: And we can save a euro by a flat design
+[00:16:59] SPEAKER_01: That's an option we can
+[00:17:01] SPEAKER_01: Then we're almost there
+[00:17:05] SPEAKER_01: Yeah, if you could just
+[00:17:07] SPEAKER_01: Leave out one more button
+[00:17:10] SPEAKER_01: Yeah
+[00:17:11] SPEAKER_02: So if we or we have to skip the subtitle better
+[00:17:16] SPEAKER_01: Yeah, but I think that's yeah, that is a big advantage. Yeah, it's a big advantage, but
+[00:17:23] SPEAKER_01: Can we use can't we integrate the data text and the subtitles in one button?
+[00:17:28] SPEAKER_01: I think so. Yeah, if you push it pretty much three times
+[00:17:31] SPEAKER_00: Subtitles are right now. You just push the data text button go to page eight eight eight. Yeah
+[00:17:37] SPEAKER_00: And the text disappears, but the subtitles stay there
+[00:17:40] SPEAKER_02: But if you push the
+[00:17:43] SPEAKER_01: Right, what if you have to scroll to page 88 eight hundred eighty eight
+[00:17:51] SPEAKER_00: Scroll to the eight click scroll to eight click scroll to eight click. Yeah, okay
+[00:17:56] SPEAKER_00: But then again, there would be that is just pretty much not an option for all their people
+[00:18:02] SPEAKER_00: Know what a scroll wheel is
+[00:18:05] SPEAKER_00: holding a
+[00:18:07] SPEAKER_00: Remote with which they expect to have like ten buttons for the numbers one to zero
+[00:18:13] SPEAKER_00: With only five buttons on it and a scroll wheel. I
+[00:18:21] SPEAKER_01: think if you make a
+[00:18:23] SPEAKER_01: good advertisement
+[00:18:26] SPEAKER_01: on television and in the
+[00:18:29] SPEAKER_01: in the guide
+[00:18:31] SPEAKER_01: You can explain to the people how to use the scroll wheel
+[00:18:35] SPEAKER_01: You just make it real simple
+[00:18:40] SPEAKER_01: Because it saves it saves a lot of money and we can keep our LCD screen which can provide extra information
+[00:18:46] SPEAKER_01: how to use the scroll wheel how to use the other buttons as subtitles and it's good for the
+[00:18:54] SPEAKER_01: Innovative design as well
+[00:18:58] SPEAKER_01: If you would erase these
+[00:19:03] SPEAKER_01: erasing
+[00:19:18] SPEAKER_01: Looks a bit odd, maybe it's pretty big school
+[00:19:50] SPEAKER_01: Something like that then
+[00:19:55] SPEAKER_01: Yeah, we've got the scroll wheel one two three four five buttons if we
+[00:20:01] SPEAKER_01: Erase this one these are two buttons then we could wake two buttons out of that and just
+[00:20:33] SPEAKER_01: If you press the volume button you can control the volume with the scroll wheel
+[00:20:39] SPEAKER_01: So that would save two buttons if you do the same for the channel
+[00:20:43] SPEAKER_01: That's really a good good idea. I think and that will make the use of the scroll wheel
+[00:20:55] SPEAKER_01: More obvious more obvious indeed. So we make one
+[00:21:01] SPEAKER_01: for the volume one for the channel
+[00:21:12] SPEAKER_01: Scroll, so if we try so we've got one two three
+[00:21:18] SPEAKER_01: Yeah, we can leave the data text in if we want. Yeah, that's me. So it's better
+[00:21:25] SPEAKER_01: if we
+[00:21:26] SPEAKER_01: Leave out all those buttons perhaps you can go with the flat flat case and make it smaller overall
+[00:21:34] SPEAKER_01: So if you put the volume and
+[00:21:37] SPEAKER_01: Channel buttons on the same height as the on-off button
+[00:21:41] SPEAKER_01: Yeah, the screen right behind under that than the scroll button. Yeah, you get a much smaller remote. Yeah, that's right
+[00:21:49] SPEAKER_01: and
+[00:21:51] SPEAKER_01: so you can
+[00:21:53] SPEAKER_01: Decrease this one to four buttons
+[00:21:56] SPEAKER_02: Yeah, right now you can make a quite a big
+[00:22:02] SPEAKER_02: remote control for
+[00:22:04] SPEAKER_02: Just the same price as a small one. Yeah, just you have to pay for the double curved or single curved
+[00:22:11] SPEAKER_02: Yeah, it's a bit
+[00:22:13] SPEAKER_01: Yeah, it's more the malls in which they are being made. I think single curves is really easy to just fill in and
+[00:22:22] SPEAKER_01: Cases come right out of the machine and single curves. You have to have a different different machine
+[00:22:27] SPEAKER_01: Then a flat one. I
+[00:22:30] SPEAKER_01: Think this is a really easy one
+[00:22:34] SPEAKER_01: What does everybody think about a flat or a single curved design?
+[00:22:42] SPEAKER_01: Frank, what do you think?
+[00:22:44] SPEAKER_00: Well, I still think we should go for the single curve design. Yeah, then again, I mean Richard argument was very good
+[00:22:51] SPEAKER_00: Not really
+[00:22:53] SPEAKER_00: With me but since
+[00:22:56] SPEAKER_01: We have to cut costs
+[00:22:59] SPEAKER_00: Yeah, yeah, I'm gonna just go to the board and
+[00:23:04] SPEAKER_00: Also for morning 18 dollars a remote. Yeah, I'm agreeing with the use of research and see what the options are
+[00:23:13] SPEAKER_00: Yeah
+[00:23:15] SPEAKER_01: But I think we can then keep the single curved one just to
+[00:23:20] SPEAKER_01: Express our LCD screen a bit more. Yeah, so people will use it more and especially for the help functions
+[00:23:27] SPEAKER_01: It will be good if we have scroll bar scroll button
+[00:23:32] SPEAKER_01: Will be necessary to have a good help function as well
+[00:23:35] SPEAKER_01: So this is scroll. I think it was better to have this price this a bit earlier
+[00:24:00] SPEAKER_00: before we went on to the
+[00:24:01] SPEAKER_01: to the whole design
+[00:24:05] SPEAKER_01: but
+[00:24:06] SPEAKER_01: I'm glad we could make a bit
+[00:24:10] SPEAKER_01: Yeah, it's pretty different. So last one
+[00:24:13] SPEAKER_00: This is not really like
+[00:24:16] SPEAKER_00: For the group you were making a remote. This will really require a lot of marketing
+[00:24:22] SPEAKER_00: Yeah, and to get this to sell
+[00:24:25] SPEAKER_00: Yeah
+[00:24:27] SPEAKER_00: Other people like
+[00:24:30] SPEAKER_00: Familiar forms and familiar stuff. This is not familiar for them
+[00:24:35] SPEAKER_02: No, but I think I have to do a lot of convincing them think the most but they know the scroll buttons from old radios
+[00:24:42] SPEAKER_02: They could also buttons like that for changing
+[00:24:46] SPEAKER_01: So we can look maybe it's we can stick it out a bit like a old old buttons. Yeah
+[00:24:54] SPEAKER_01: Maybe that's recognizable for them as well. Yeah, that's a good one
+[00:24:59] SPEAKER_01: So I'm afraid we have to move on
+[00:25:02] SPEAKER_01: And it's it's less
+[00:25:06] SPEAKER_01: Frightening I think if they see this design and think oh, they're only five buttons
+[00:25:13] SPEAKER_00: But we will see might be confusing too. Yeah, that's the only five buttons. Yeah
+[00:25:21] SPEAKER_02: That's very special
+[00:25:22] SPEAKER_01: I would buy
+[00:25:26] SPEAKER_00: Yeah, but you're not 60. That's right. I would buy it if I was six
+[00:25:31] SPEAKER_01: No, I don't know
+[00:25:33] SPEAKER_01: Harder cast under 12 and a half euros. No
+[00:25:38] SPEAKER_01: Yes, they are no no, but we can go on with the project evaluation
+[00:25:49] SPEAKER_01: Let's see I can sit down. I think we still have 15 minutes left. So nice on schedule
+[00:25:58] SPEAKER_01: The project process so I like
+[00:26:02] SPEAKER_00: Set up all these criteria
+[00:26:06] SPEAKER_01: That's right. That was the thingy the point. I forgot
+[00:26:12] SPEAKER_01: There we are
+[00:26:15] SPEAKER_00: Thank you
+[00:26:18] SPEAKER_01: We've got five minutes. I think this criteria five more minutes
+[00:26:23] SPEAKER_03: No, we've got 15 minutes, but okay. Okay. So I did some literature study
+[00:26:44] SPEAKER_03: Study
+[00:26:45] SPEAKER_00: Analysis of the requirements we set up earlier. Yeah translated it into criteria
+[00:26:51] SPEAKER_00: Which would be these?
+[00:26:53] SPEAKER_00: Is the remote fancy the shape look and feel
+[00:26:57] SPEAKER_00: innovative
+[00:26:58] SPEAKER_00: What new functions are there?
+[00:27:01] SPEAKER_00: easy to use
+[00:27:03] SPEAKER_00: Learnability is a very important factor here
+[00:27:07] SPEAKER_00: Is it functional?
+[00:27:09] SPEAKER_00: Are there not too many functions?
+[00:27:12] SPEAKER_00: Amount of functions and are the those functions that are there are they useful?
+[00:27:17] SPEAKER_00: the cost the target group is the remote really for the group we're making it for and
+[00:27:26] SPEAKER_00: great cognizability if
+[00:27:30] SPEAKER_00: Our company is if it is easily recognizable their company made it
+[00:27:38] SPEAKER_00: So we're supposed to evaluate it right now
+[00:27:41] SPEAKER_00: Okay, let's see. Oh, I have to say this was a little
+[00:27:49] SPEAKER_00: Hard because the minutes of our last meeting
+[00:27:53] SPEAKER_01: We're not here. Yeah, that's because my pen failed to upload his data. Okay. I
+[00:27:59] SPEAKER_01: Try to but it's it's giving errors by downloading software
+[00:28:06] SPEAKER_00: Okay, it's the design fancy on a scale of one to seven. I think it's fancy
+[00:28:12] SPEAKER_00: Six, yeah, you'll go for six six
+[00:28:21] SPEAKER_00: Is the design innovative very
+[00:28:24] SPEAKER_01: So we've got 20 cents for our docking station
+[00:28:38] SPEAKER_00: Yeah, it's the design easy to use
+[00:28:43] SPEAKER_01: That's a bit
+[00:28:45] SPEAKER_01: Well
+[00:28:47] SPEAKER_00: Would be for us but
+[00:28:50] SPEAKER_01: I would say four or five four or five between four and go for four to
+[00:29:01] SPEAKER_00: Is it's functional? Is the design functional?
+[00:29:04] SPEAKER_00: Do we have all functions that we want to include?
+[00:29:07] SPEAKER_00: Yes, I think we do. Do we have too many functions? No, I don't think so. It's pretty slick. I think it's seven
+[00:29:16] SPEAKER_00: Seven oh and do we
+[00:29:21] SPEAKER_00: take care of the biggest frustrations of the remote control like it getting lost and
+[00:29:29] SPEAKER_01: We haven't thought of that one
+[00:29:31] SPEAKER_01: It was think we do I had them worked out
+[00:29:38] SPEAKER_01: They're ugly not very functional and getting lost
+[00:29:42] SPEAKER_00: At a production cost within the preset limits. Well, they are now
+[00:29:49] SPEAKER_00: Yeah, does the design fit the group of focus? I
+[00:29:58] SPEAKER_01: Think that's a free. Yeah
+[00:30:00] SPEAKER_01: No, I think with a new radio button. I think it's
+[00:30:05] SPEAKER_01: Think it's better
+[00:30:09] SPEAKER_01: Still I think it's I think too fancy
+[00:30:14] SPEAKER_00: Too too flashy but there's not exactly what older people expect of a remote control
+[00:30:23] SPEAKER_00: I will give it a four. I'm not sure. I think I'd go for two
+[00:30:31] SPEAKER_01: For three then we have to do it three
+[00:30:35] SPEAKER_00: Is the company company recognizable? Yes, it is the logo there
+[00:30:48] SPEAKER_01: So and they want to put fashion in their products
+[00:30:56] SPEAKER_01: In the slogan of the company and we have the
+[00:30:59] SPEAKER_01: removable front cases
+[00:31:02] SPEAKER_01: So I think it's very recognizable. Yeah
+[00:31:11] SPEAKER_00: I was also supposed to calculate the score but
+[00:31:18] SPEAKER_00: Thought we would have a lot of private
+[00:31:21] SPEAKER_00: We've got a thingy after this
+[00:31:25] SPEAKER_00: This is like after this are we done or we've got a value
+[00:31:30] SPEAKER_00: Well, anyhow, these are seven factors times seven is 40
+[00:31:36] SPEAKER_00: Something to
+[00:31:38] SPEAKER_01: No, no, you're gonna fit 49
+[00:31:42] SPEAKER_00: Minus one is three
+[00:31:48] SPEAKER_00: Mm-hmm
+[00:31:50] SPEAKER_00: Minus four will be minus eight
+[00:31:55] SPEAKER_00: 41 41 out of 49
+[00:31:59] SPEAKER_01: That's 80%
+[00:32:08] SPEAKER_01: Guess I'll just type that in the bottom here. That's 84 percent. I think that's a pretty nice score
+[00:32:38] SPEAKER_01: Okay, so that will be the evaluation. Okay. Thank you. So
+[00:32:47] SPEAKER_01: That brings us to the project evaluation
+[00:32:55] SPEAKER_01: Thank you
+[00:32:57] SPEAKER_01: Project process. Did we move through the right phases? You think along the process?
+[00:33:04] SPEAKER_01: Yes
+[00:33:06] SPEAKER_00: think we should have
+[00:33:08] SPEAKER_00: Should have had the finance thingy a lot earlier. Yeah, that's right
+[00:33:12] SPEAKER_00: In the design phase
+[00:33:15] SPEAKER_01: So lack of information about prices. Yeah
+[00:33:19] SPEAKER_01: That's totally okay. Okay
+[00:33:32] SPEAKER_01: Satisfaction was there room for creativity? No
+[00:33:37] SPEAKER_00: No, not too much no
+[00:33:39] SPEAKER_00: Because of the finance sheet. Yeah, yeah, there wasn't no room but the finance the room was yeah, and I would have liked to go for the
+[00:33:52] SPEAKER_00: younger users also
+[00:33:55] SPEAKER_00: And just to be able to access internet and
+[00:33:59] SPEAKER_00: Get something of your own
+[00:34:05] SPEAKER_01: restrictions internet access, okay
+[00:34:15] SPEAKER_01: Leadership was it clear what everybody had to do according to their roles and
+[00:34:22] SPEAKER_01: Functions
+[00:34:26] SPEAKER_01: Teamwork did it work out working together also you two of you with the yes was okay last phase
+[00:34:32] SPEAKER_01: Nice the tasks are very structured so you can just do step-by-step and it's very easy
+[00:34:50] SPEAKER_01: Okay
+[00:34:53] SPEAKER_01: We're the main sufficient for the tasks that we had to do or were they too much
+[00:34:59] SPEAKER_01: The smart board the drawing is just a pain in the ass, but
+[00:35:05] SPEAKER_01: The digital pen is very nice if it wants to download this
+[00:35:23] SPEAKER_01: SmartBoards was
+[00:35:25] SPEAKER_01: Hurtating so you rather wanted to have a flip over or
+[00:35:37] SPEAKER_01: Something over or a more precise
+[00:35:41] SPEAKER_01: Faster as well
+[00:35:43] SPEAKER_02: if you want to share of
+[00:35:52] SPEAKER_02: when you make a
+[00:35:56] SPEAKER_02: Picture like this on the presentation
+[00:35:59] SPEAKER_02: It's easier to share it with other people so you can save it and put it on the internet or
+[00:36:08] SPEAKER_02: In shared for folder
+[00:36:11] SPEAKER_00: I tried to open the file on my laptop, but no didn't work you need the smart board
+[00:36:19] SPEAKER_01: application I think
+[00:36:21] SPEAKER_01: But I think you can yeah should be possible. Yeah, you can export this image
+[00:36:28] SPEAKER_01: Best yeah, I must be
+[00:36:29] SPEAKER_01: So the sharing of information was was okay
+[00:36:37] SPEAKER_01: Pen is here. Yeah, it's work. Yeah, pen is here on the table. Yeah, you pay main pay. It's possible. Yeah
+[00:36:58] SPEAKER_02: Okay, okay
+[00:36:59] SPEAKER_01: It's nice if we found new ideas for
+[00:37:05] SPEAKER_01: Having this kind of meeting
+[00:37:10] SPEAKER_02: Yeah, maybe
+[00:37:13] SPEAKER_02: When we just gave the numbers of
+[00:37:20] SPEAKER_02: One of out of service, yeah, it's easier to do things like that on the computer
+[00:37:30] SPEAKER_02: Yeah
+[00:37:34] SPEAKER_01: University yeah, so everybody puts his own score and then
+[00:37:40] SPEAKER_01: It mediates the score and you can get one. Yeah, that's better
+[00:37:45] SPEAKER_01: So it's
+[00:38:05] SPEAKER_01: Okay
+[00:38:16] SPEAKER_01: Any more ideas or questions about the project or about the product? I think and that we
+[00:38:36] SPEAKER_01: Get to our last sheet
+[00:38:40] SPEAKER_01: articles within the budget
+[00:38:43] SPEAKER_00: Yeah, they are
+[00:38:46] SPEAKER_01: Considering we are not going to make a docking station docking station
+[00:38:51] SPEAKER_01: That's a good point, but maybe because of the docking station the
+[00:38:56] SPEAKER_01: Price of the remote can also be a little bit higher
+[00:39:00] SPEAKER_01: Yeah
+[00:39:01] SPEAKER_01: And I think you can compensate that as well
+[00:39:05] SPEAKER_01: So I think that shouldn't be the biggest problem because it's very cheap to make as well
+[00:39:10] SPEAKER_01: Do we think we're gonna get the twelve and a half million?
+[00:39:15] SPEAKER_01: What was it 15 15 million? I think we will
+[00:39:21] SPEAKER_01: If you're gonna export this product it's innovative
+[00:39:26] SPEAKER_01: Especially in America people are pretty take a dent
+[00:39:31] SPEAKER_00: Sometimes yeah, I still don't think I mean if we're gonna make a scroll button anyway
+[00:39:37] SPEAKER_00: You can do more for the younger people and for the older people
+[00:39:41] SPEAKER_00: Yeah, so maybe we should just refocus
+[00:39:44] SPEAKER_01: Just put it on the market for everybody
+[00:39:47] SPEAKER_01: You can specifically for you can change markets where by changing the front cover
+[00:39:53] SPEAKER_01: That's one thing you can change it with so you can also try to
+[00:39:59] SPEAKER_01: Reach the younger people by putting fancy covers on on the market
+[00:40:04] SPEAKER_01: Just as a test see how it works
+[00:40:07] SPEAKER_00: That's I think a good advantage. I think then it would be way more
+[00:40:14] SPEAKER_00: Popular with younger people than it is then we'll be with
+[00:40:18] SPEAKER_00: Older people. Yeah, even if it were there covers
+[00:40:25] SPEAKER_01: Then I think we can have our little celebration right now
+[00:40:29] SPEAKER_01: That's it. I think we still have to fill in one more questionnaire. Okay, I think I don't know I didn't get a message
+[00:40:40] SPEAKER_01: from the
+[00:40:42] SPEAKER_01: From ending of the oh, I think I have one five more minutes
+[00:40:48] SPEAKER_01: Then we serve some questions
+[00:40:54] SPEAKER_01: Somebody has some questions they can ask him now
+[00:40:57] SPEAKER_01: We can put these in the project folder as well
+[00:41:18] SPEAKER_01: Export
+[00:41:20] SPEAKER_01: Picture I think
+[00:41:22] SPEAKER_01: This is another that's work. I guess somebody see the project folder
+[00:41:53] SPEAKER_01: I don't
+[00:42:06] SPEAKER_01: Maybe yeah, they will save it. So yeah, I just put it in my documents and
+[00:42:12] SPEAKER_01: That's okay. I think I'm going to make our final presentation now
+[00:42:31] SPEAKER_00: Yeah, you're supposed to make
+[00:42:33] SPEAKER_01: And then I will be back in about 10 minutes to show you the final presentation
+[00:42:39] SPEAKER_01: Okay summary of the project
+[00:42:43] SPEAKER_00: Are we supposed to go
+[00:42:49] SPEAKER_01: Question I think you will get a questionnaire in in your room
+[00:42:52] SPEAKER_01: And then I'll meet you in think about 10 minutes. Okay, okay. Thank you
+[00:43:03] SPEAKER_01: Hopefully my panel download is software. Yeah or data
+[00:43:10] SPEAKER_00: Don't be nice

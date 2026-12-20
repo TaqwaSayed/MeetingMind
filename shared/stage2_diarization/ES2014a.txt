@@ -1,0 +1,116 @@
+[00:01:07] SPEAKER_00: Okay, so start of the first meeting right so agenda of the first meeting
+[00:01:23] SPEAKER_00: where we have 25 minutes for this meeting we are to get acquainted so does everyone
+[00:01:40] SPEAKER_00: want to say who they are see you sensible I'm Robin I'm the marketing
+[00:01:57] SPEAKER_00: all right okay so tool training project plan so does anyone have any thoughts as to the tool
+[00:02:13] SPEAKER_00: training that is required oh I see so we shouldn't really be okay so so we have the project team which
+[00:02:39] SPEAKER_00: is to basically to come up with a new remote control device we have the starting base was the
+[00:02:50] SPEAKER_00: original which has been in existence now for a period of time and our idea is to
+[00:03:01] SPEAKER_00: to make the new remote control device more user friendly than the previous one and to
+[00:03:08] SPEAKER_00: to be trendy or to be with it and therefore to to get a bigger market share and bigger audience
+[00:03:15] SPEAKER_00: so the method of doing this is split up as you can see into the functional design
+[00:03:28] SPEAKER_00: the conceptual design and the detailed design so and each of these phases will
+[00:03:41] SPEAKER_00: basically be handing over to yourselves the designers of this this device and having meetings
+[00:03:51] SPEAKER_00: so that we can during the course of today and come up with a better better and implement
+[00:04:01] SPEAKER_00: than we had before and therefore have a successful conclusion to the
+[00:04:06] SPEAKER_00: um and you'll be doing various designs throughout the day to meet this end so we've got tool training
+[00:04:19] SPEAKER_00: try out whiteboard
+[00:04:24] SPEAKER_00: so we'll right so basically everyone's to supposedly draw their favorite animal
+[00:04:32] SPEAKER_00: over on the whiteboard over there I guess this is uh make sure the whiteboard works so uh I don't
+[00:04:39] SPEAKER_00: know who wishes to go first you wish to go have a first bash at whatever
+[00:04:51] SPEAKER_00: and now you're you know you'll move out from the microphone and the camera I take it
+[00:04:57] SPEAKER_00: I would I would guess so or you've lost uh technical problems I mean you designers are
+[00:05:07] SPEAKER_00: meant to come up with things so
+[00:05:10] SPEAKER_01: that my favorite animal is the cat what's mine a cat and this would be
+[00:05:42] SPEAKER_01: because they're very independent uh they're very intelligent compared to dogs maybe
+[00:05:51] SPEAKER_01: and they can be very very affectionate some people don't think so but animal very affectionate cats
+[00:05:56] SPEAKER_01: um and they can look after themselves
+[00:06:08] SPEAKER_00: I don't see is there's any need to there's plenty of space I mean
+[00:06:23] SPEAKER_00: we've had more time to prepare over this site so we've all stuck our bits and pieces
+[00:06:27] SPEAKER_00: it didn't think that the three pens are an enemy I'll try the red pet
+[00:06:40] SPEAKER_00: I'm gonna go for the bear which I'm able to draw very well
+[00:06:50] SPEAKER_00: I'll have a bash of it you get marks for artistic impression
+[00:07:07] SPEAKER_00: so you're just doing the face
+[00:07:13] SPEAKER_00: it's a small bear bunny
+[00:07:24] SPEAKER_00: and I like my animal that looks nothing like a bear because
+[00:07:27] SPEAKER_00: I don't know maybe because there's so many cartoon characters made up out of the bear
+[00:07:33] SPEAKER_02: like the jungle blue cow I'm gonna go for the dog I'm gonna draw one badly as well
+[00:07:56] SPEAKER_02: it's like it's going to be a duck because there's my dog I like dogs because they're very loyal
+[00:08:27] SPEAKER_02: and they're always happy so whenever whenever you're feeling sort of a bit
+[00:08:32] SPEAKER_02: down or tired they're always coming up and they're always um quite excited so um you can always
+[00:08:38] SPEAKER_02: have a lot of fun with the dog and they're also good for exercises so they get out and they
+[00:08:43] SPEAKER_02: they sort of never get tired and when they're tired they're quite cute as well so
+[00:08:48] SPEAKER_02: okay that's why I like dogs
+[00:08:50] SPEAKER_00: all right um well I've not actually had too many pets over my time because to be honest with you
+[00:09:10] SPEAKER_00: to keen on them anyway not to worry so what my daughters have got at the moment is they've
+[00:09:15] SPEAKER_00: got a few fish and so hopefully um won't prove too difficult to draw
+[00:09:22] SPEAKER_00: as you can see that my artistic work is useless as well
+[00:09:41] SPEAKER_00: anyway and one of the best things about fish is that they don't really take
+[00:09:49] SPEAKER_00: too much looking after because with most of the animals if you're going to win holiday or whatever
+[00:09:55] SPEAKER_00: you've got to spend money or get a friend or whatever to look after them for you
+[00:10:01] SPEAKER_00: whereas if you got fish you just got to put the food in a dripper feed which feeds them over the
+[00:10:07] SPEAKER_00: couple of weeks that you're away and change the water every couple of months and
+[00:10:13] SPEAKER_00: buy in a few plants so other than the fact they keep dying uh fish are
+[00:10:20] SPEAKER_00: are not are are reasonable pets in that they are low maintenance right right okay so
+[00:10:41] SPEAKER_00: work has been done on this project where by 25 euros is the expected
+[00:10:54] SPEAKER_00: sound price that information has come from our marketing manager here
+[00:11:02] SPEAKER_00: so we're looking to sell internationally not just in europe we're looking at
+[00:11:08] SPEAKER_00: having our production costs limited to 12 and a half euro per unit and therefore making a
+[00:11:18] SPEAKER_00: profit margin of well not actually a profit margin it's
+[00:11:24] SPEAKER_00: because obviously you're going to have overheads and various other costs to take
+[00:11:29] SPEAKER_00: from from that to give you your profit margin per unit and so depending what the the overhead
+[00:11:39] SPEAKER_00: costs are will determine how many units we're looking to sell or projecting to sell
+[00:11:47] SPEAKER_00: at this point in time so experience with remote control first ideas
+[00:11:59] SPEAKER_00: you're remote so i guess we're looking at having a discussion at this point in time to help
+[00:12:09] SPEAKER_00: you um folks designer or new model as it were so any any thoughts
+[00:12:19] SPEAKER_00: um
+[00:12:20] SPEAKER_00: hello maybe from a certain mode controls the buttons are a little small they're quite hard to press
+[00:12:24] SPEAKER_00: so maybe we can look for something where they're easy to press but as i was the main function
+[00:12:31] SPEAKER_00: okay so so basically we're looking for some um we're looking for a device
+[00:12:39] SPEAKER_00: that is um robust and therefore uh won't get damaged too easily
+[00:12:49] SPEAKER_00: um we're looking for device that is uh what was the other thing you said there um so easy to
+[00:13:01] SPEAKER_00: easy to use
+[00:13:05] SPEAKER_00: this is easy to use and see and see okay
+[00:13:12] SPEAKER_01: just check is this just a television or not because our systems are kind of tv video combined now tv
+[00:13:21] SPEAKER_01: dvd combined among the most annoying things is having like five remotes in the house so if you've
+[00:13:26] SPEAKER_01: got a combined system it could be a combined remote or is it just the television that's supposed to be
+[00:13:32] SPEAKER_00: doing um basically i'll get back to you on that but it seems to me sensible because as you rightly said
+[00:13:40] SPEAKER_00: there's nothing more annoying than having three or four devices littered about the uh about the room
+[00:13:45] SPEAKER_00: and uh so a device for for all remotes so it's well obviously okay yeah um one of the things
+[00:14:03] SPEAKER_02: we found in the market research is that people often get confused by the number of buttons
+[00:14:07] SPEAKER_02: on them as well because there's quite often um sometimes uh they sort of remote controls
+[00:14:17] SPEAKER_02: defeat their own purpose because you're sat in the chair and the remote is somewhere else in the room
+[00:14:22] SPEAKER_02: so whereas in the past you'd have to get up to change the channel now you have to get up to
+[00:14:27] SPEAKER_02: sort of pick up the remote so so i don't we need to sort of maybe think about how
+[00:14:34] SPEAKER_02: we could maybe a developer remote control which moves around
+[00:14:42] SPEAKER_02: that's that's maybe something for the future when you talk to your television but
+[00:14:46] SPEAKER_00: that is in a sense it's through um mutually exclusive you can't have both the the one device
+[00:14:54] SPEAKER_00: and then have few buttons on it to because you want you want simplicity as well you want
+[00:15:01] SPEAKER_00: any idiot to be able to use it whilst at the same time you want as you rightly said
+[00:15:07] SPEAKER_00: one remote for all and so these are probably mutually exclusive options
+[00:15:17] SPEAKER_00: that you could argue that experience of using devices and similar devices as people get more
+[00:15:25] SPEAKER_00: and more used to using remotes therefore they're more all fair with handling them therefore you
+[00:15:28] SPEAKER_00: can make them more complicated as time goes on maybe we could then have better instructions with
+[00:15:33] SPEAKER_00: the remote are we just doing the design of the remote control itself for so the instructions
+[00:15:37] SPEAKER_02: well better instructions yeah i mean we've done some research um about sort of you know what the
+[00:15:49] SPEAKER_02: cutting edge sort of handheld devices are and a lot of them sort of use you know they're like
+[00:15:55] SPEAKER_02: they're like mini laptops so it's possible that we could device a system where where you're
+[00:16:00] SPEAKER_02: basically sort of holding a miniature computer which is controlling all your your sort of your
+[00:16:05] SPEAKER_02: television your stereo and where you know if you buy a new thing then it's sort of
+[00:16:11] SPEAKER_00: you can link it to that as well maybe okay um well we've got five minutes before the end of the
+[00:16:17] SPEAKER_00: meeting so we have to start winding up um is there next meeting in 30 minutes so um right so
+[00:16:35] SPEAKER_02: we've got id the come on with my you just click return it should be okay get rid of the message
+[00:16:44] SPEAKER_02: if you hit just hit return it should get rid of the message yeah that's what we're looking for right
+[00:17:11] SPEAKER_00: so we've got functional uh oh what happened to the
+[00:17:17] SPEAKER_01: the kind of
+[00:17:21] SPEAKER_03: sorry about that okay so we've got um the working design
+[00:17:49] SPEAKER_00: for id the ui d the technical functions design marketing the user requirements specification
+[00:17:57] SPEAKER_00: specific instructions sent to you about your person by your personal coach
+[00:18:04] SPEAKER_00: so we all clear what objectives we're looking to meet in the next 30 minutes and I guess I'll try and
+[00:18:11] SPEAKER_00: write up some minutes of this meeting to uh to give it to you for the next meeting
+[00:18:19] SPEAKER_01: clear on what we're designing the remote for is this a multi-functional one or do we decide that
+[00:18:26] SPEAKER_00: ourselves so that we'll work on it I think you just said at the start there's a television
+[00:18:30] SPEAKER_00: remote television remote control unless we get told otherwise that's true because during during
+[00:18:36] SPEAKER_00: the course of our day we might make decisions based on information or meetings that would change
+[00:18:43] SPEAKER_00: okay where we're going but at this point in time I think you're right that
+[00:18:47] SPEAKER_00: uh so we'll make it just a tv okay so we'll depart we will stay here and uh and break off
+[00:18:59] SPEAKER_00: and I'll do minutes and um we'll see you in half an hour okay okay right

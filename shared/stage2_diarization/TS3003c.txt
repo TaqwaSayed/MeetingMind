@@ -1,0 +1,240 @@
+[00:00:06] SPEAKER_00: She just received a little beep. I don't know what it was
+[00:00:20] SPEAKER_00: Okay, good afternoon. This is our third meeting already. I hope you enjoyed your lunch. I did anyway
+[00:00:42] SPEAKER_00: This is the second phase we're going to discuss today
+[00:00:48] SPEAKER_00: that's the conceptual design meeting and a few points of interest in this meeting
+[00:00:57] SPEAKER_00: are the conceptual specification of components, conceptual specification of design and also trend
+[00:01:04] SPEAKER_00: watching. These are hopefully the points you addressed in your presentations. You're going to
+[00:01:13] SPEAKER_00: show me in a few minutes but first I'll show you the agenda first the opening then we have
+[00:01:24] SPEAKER_00: three presentations after that we have to come to a decision on remote control concepts how we're
+[00:01:31] SPEAKER_00: going to make it and then we're closing we have about 40 minutes so I suggest let's get started
+[00:01:42] SPEAKER_00: Did someone encounter any problems during the preparation? No, everything fine, it's nice.
+[00:01:54] SPEAKER_00: Then a little thing about the last meeting these are the points we agreed on the requirements
+[00:02:05] SPEAKER_00: and the target market. Requirements are data text, docking station, audio signal, small screen
+[00:02:13] SPEAKER_00: with some extra button information and we're going to use default materials
+[00:02:22] SPEAKER_00: Does somebody have any comments on these requirements?
+[00:02:27] SPEAKER_00: No, these are just the things we thought of so maybe if you figured something else or
+[00:02:33] SPEAKER_00: thought of something else just let me know and maybe we can work it out and we're going to
+[00:02:39] SPEAKER_00: target the 60 to 80 year old customers so now everybody knows what we're doing and
+[00:02:50] SPEAKER_00: I suggest let's get started with the presentations so should we keep the same
+[00:02:58] SPEAKER_00: lineup as last time? Sure, I'll start off then. Good luck.
+[00:03:23] SPEAKER_01: Okay, I'm going to inform you about the trend watching I've done over the past few days.
+[00:03:30] SPEAKER_01: We've done some market research, we distributed some more enquests, questionnaires and besides that
+[00:03:40] SPEAKER_01: I deployed some trend watchers to Milan and Paris to well get a hold of the news trends
+[00:03:47] SPEAKER_01: and I've consulted some additional trend watchers after the original trend watchers return
+[00:03:54] SPEAKER_01: about what the best design would be. Okay, these are some overall findings.
+[00:04:06] SPEAKER_01: Most important thing is the fancy design. The research indicated that that was by far the
+[00:04:13] SPEAKER_01: most important factor. Innovativeness was about half as important as the fancy design.
+[00:04:22] SPEAKER_01: By innovativeness this means functions which are not featured in other remote controls.
+[00:04:29] SPEAKER_01: About half as important as the innovativeness was easy to use. For our group we're focusing
+[00:04:42] SPEAKER_01: on the people of 60 to 80 years old. These factors are slightly more equal.
+[00:04:55] SPEAKER_01: These are some more group specific findings. The older people prefer dark colors, they like
+[00:05:01] SPEAKER_01: recognizable shapes and familiar material and our surveys have indicated that especially wood is
+[00:05:10] SPEAKER_01: pretty much the material for older people. This image will give you a
+[00:05:20] SPEAKER_01: little bit of an impression about the look and feel that the remote should have.
+[00:05:31] SPEAKER_01: This leads us to some personal preferences. The remote control and the docking station should
+[00:05:37] SPEAKER_01: blend in the room. This would mean no eye-catching designs. Just keep it simple.
+[00:05:51] SPEAKER_01: The docking station and the small screen would be our main points of interest because
+[00:05:56] SPEAKER_01: these would be the innovativeness in the remote control. This would be very important
+[00:06:05] SPEAKER_01: that we at least include these features.
+[00:06:10] SPEAKER_01: Well the trend watchers I consulted advised that it should be the remote control and the docking
+[00:06:16] SPEAKER_01: station should be telephone shaped. You could imagine that the remote control would be standing
+[00:06:21] SPEAKER_01: up straight in the docking station. This is pretty much a new shape to older people.
+[00:06:30] SPEAKER_01: They would prefer a design where the remote control just lies flat in the docking station
+[00:06:39] SPEAKER_01: so it would be more telephone shaped. Besides that we would advise to bring two additions.
+[00:06:47] SPEAKER_01: One with a wood-like color and maybe feel and one with a gray-black color. The wood-like for the
+[00:06:54] SPEAKER_01: more exclusive people. People with more money. The gray-black color for people with less
+[00:07:06] SPEAKER_00: means. That would be all. Okay thank you. Any questions about the trends?
+[00:07:21] SPEAKER_02: Okay we're going to the next one. Okay yeah there's some research about designing of interface.
+[00:07:54] SPEAKER_03: Last meeting we had about using a few buttons so
+[00:08:02] SPEAKER_03: that's what I want to do in our design. Finding an attractive way to control the remote control.
+[00:08:17] SPEAKER_03: I found something about speech recognition so maybe we can use that.
+[00:08:28] SPEAKER_03: Yeah and using a little display. So findings. Just to focus on the primary functions.
+[00:08:42] SPEAKER_03: So only buttons for sound for on-off shifting up and down shifting down.
+[00:08:56] SPEAKER_03: Let's see. We need some new attractive functions
+[00:09:06] SPEAKER_03: which attract people for using it. So it's like speech recognition and a special button for
+[00:09:17] SPEAKER_03: selecting subtitles. Just what we mentioned last meeting. Overall user friendly so using large
+[00:09:29] SPEAKER_03: buttons. It's possible to make a quite cheap system for speech recognition. You can think about
+[00:09:43] SPEAKER_03: or when you lost your remote control you can call it and it's give a signal so
+[00:09:54] SPEAKER_03: and for shifting up a channel or for putting out the sound or something you can just give a sign say
+[00:10:07] SPEAKER_03: sound off or and yeah television put the sound off.
+[00:10:19] SPEAKER_03: Let's see. Yeah I was thinking about the special button for subtitles. Just one button
+[00:10:25] SPEAKER_03: to keep it simple. One push on the button you get small subtitles.
+[00:10:33] SPEAKER_03: Double push double click. So you get big subtitles for people
+[00:10:45] SPEAKER_03: which can read small subtitles. So
+[00:10:52] SPEAKER_03: yeah and we have to keep in general buttons. So we've got the buttons we have to use the
+[00:10:59] SPEAKER_03: sound on off sound higher lower and the numbers zero to nine.
+[00:11:08] SPEAKER_03: The general button more general one button for shifting up and shifting down.
+[00:11:15] SPEAKER_03: Also we want to use a little display for for displaying the functions of the buttons
+[00:11:25] SPEAKER_03: and we can build in a function which shows the channel or which the television is on so.
+[00:11:39] SPEAKER_03: Little picture of it.
+[00:11:42] SPEAKER_03: Let's see. Yeah just we can put on off button over in this corner. Almost all
+[00:12:01] SPEAKER_03: remote controls are using off button on that place so people will recognize
+[00:12:11] SPEAKER_03: the button so. Display of it. Just a small display.
+[00:12:20] SPEAKER_03: We can put it on top. It's the most
+[00:12:27] SPEAKER_03: yeah place where people most often look for it so.
+[00:12:34] SPEAKER_03: And a special button for shifting up and shifting down a channel.
+[00:12:41] SPEAKER_03: On place where the time of. So you can easily shift up or shift down.
+[00:12:51] SPEAKER_03: So quite. Any place so and other functions for subtitle one button for sound.
+[00:13:04] SPEAKER_03: And overall design we have to discuss about it I think so the form of it so.
+[00:13:13] SPEAKER_02: Okay and that's it. Thank you. Okay about the components design
+[00:13:36] SPEAKER_00: for the energy source we can use a basic battery or as an optional thing
+[00:13:42] SPEAKER_00: a kinetic energy like in a watch which you just shake and it produces energy but
+[00:13:48] SPEAKER_00: if we choose for that option the docking station would become obsolete so I don't think
+[00:13:54] SPEAKER_00: it's really an option for the casing the manufacturing department can deliver
+[00:14:01] SPEAKER_00: a flat casing single or double curved casing it's really up to the design that we're going to use
+[00:14:08] SPEAKER_00: it's doesn't imply any technical restrictions as a case supplement we could I thought of that
+[00:14:17] SPEAKER_00: later a rubber belt like anti-slip
+[00:14:23] SPEAKER_00: for the buttons we can use plastic or rubber and the chipset it says simple here but it
+[00:14:30] SPEAKER_00: should be advanced because we're using an LCD screen and as the trend watch here
+[00:14:37] SPEAKER_00: presentation showed people like wood but it raises the price and it doesn't really fit
+[00:14:42] SPEAKER_00: the image unless we would start to product lines form should follow function overall
+[00:14:51] SPEAKER_00: well the kinetic energy source is rather fancy but depends on what we want I think we should
+[00:14:58] SPEAKER_00: discuss that for the case the supplement and the buttons really depends on the designer
+[00:15:06] SPEAKER_00: and the chipset really should be advanced because otherwise it would really be a simple
+[00:15:12] SPEAKER_00: remote control that's it okay thank you so that brings us to the discussion about our concepts
+[00:15:44] SPEAKER_00: so these are the points we have to discuss
+[00:15:51] SPEAKER_00: first I think we can talk about the energy source since that's
+[00:16:01] SPEAKER_00: has a pretty big influence on production price and image so
+[00:16:10] SPEAKER_00: I think first of all we have to see it is possible to introduce kinetic energy
+[00:16:18] SPEAKER_00: there are four options we could use the basic normal battery a hand dynamo but I don't think
+[00:16:25] SPEAKER_00: that's really an option you don't want to swing before you can watch television a solar cells
+[00:16:32] SPEAKER_00: but not every room is very light so it's not a very good option or the kinetic energy
+[00:16:39] SPEAKER_01: yeah okay and how exactly does the kinetic energy works well you just you basically shake your
+[00:16:45] SPEAKER_01: remote and then it powers up yeah okay well personally I don't think that older people like
+[00:16:53] SPEAKER_01: to shake their remote control before they use it yeah that's true and besides that you mentioned
+[00:17:00] SPEAKER_01: it would make the docking station obsolete and I think our docking station could be one of the
+[00:17:09] SPEAKER_01: marketing issues with which we could get great popularity for a product yeah but
+[00:17:19] SPEAKER_03: what's the function yeah for for loading up the batteries but yeah you could load the batteries you
+[00:17:25] SPEAKER_01: could insert the find the lost remote control function in there okay but I won't use much
+[00:17:36] SPEAKER_03: energy I believe it's just a small display so I believe it will run on one battery for
+[00:17:46] SPEAKER_03: six months or more so I believe one battery is just enough so yeah well I think that's true elderly
+[00:17:56] SPEAKER_00: people just like to have everything in place and I don't think they they like remote just
+[00:18:05] SPEAKER_00: laying everywhere in their rooms so maybe a docking station will help them give the remote
+[00:18:10] SPEAKER_00: a place and also what you said you can introduce a voice recognition by finding back your remote
+[00:18:21] SPEAKER_00: but I think it's more efficient and cheaper to put it in the docking station so you have a button
+[00:18:30] SPEAKER_00: on your docking station which you can push and then it starts beeping okay and then we can we can
+[00:18:37] SPEAKER_00: still use the voice recognition but maybe then for only the channels I'm wondering
+[00:18:44] SPEAKER_01: what will the voice recognition mean for the production price yeah that's a good point I don't
+[00:18:52] SPEAKER_00: have any information on pricing so I'll have to ask the manufacturing department because in our
+[00:18:58] SPEAKER_01: earlier market research if you'd allow me to yeah go ahead so it was open here we also
+[00:19:18] SPEAKER_01: asked if they would if people would pay more for speed recognition in a remote control
+[00:19:23] SPEAKER_01: well you can see here our target group would not do that no so if they would increase the
+[00:19:30] SPEAKER_01: price for which we're selling our remote control I would greatly advise not to do it
+[00:19:36] SPEAKER_01: I think that would be better to insert in our other product that is meant for the younger people
+[00:19:44] SPEAKER_00: but that would also go for the LCD screen then I guess it's a bit higher percentage but
+[00:19:54] SPEAKER_01: well this is yeah but this is here the question was would you prefer it
+[00:19:58] SPEAKER_01: so that doesn't really mean they wouldn't pay extra for it and on top of that
+[00:20:03] SPEAKER_01: the LCD screen would help in making the remote control easier to use yeah and I think a voice
+[00:20:13] SPEAKER_01: recognition function would not make the remote control much easier to use no I think that's a
+[00:20:19] SPEAKER_03: good point but it's a research about a bit a large LCD display or just a small one we want to use
+[00:20:31] SPEAKER_01: well this was for like an LCD screen like you would have on the the most advanced mobile phones okay
+[00:20:38] SPEAKER_00: so pretty large yeah I personally think the LCD screen we want to use with the extra information
+[00:20:47] SPEAKER_00: I think nobody has anything against it because it's just some extra information it's easy to ignore
+[00:20:53] SPEAKER_00: as well so if you don't want to use it you just don't use it and yeah I think maybe we have to
+[00:21:06] SPEAKER_00: discard voice recognition because it will increase cost significantly and I don't think
+[00:21:15] SPEAKER_00: I don't think it will be a lot easier to use as well
+[00:21:19] SPEAKER_00: yeah so that brings us back to the energy if we don't have voice recognition
+[00:21:26] SPEAKER_00: it will it won't use a lot of energy to use
+[00:21:33] SPEAKER_00: so in that case we could use kinetic energy but I think just a simple battery which you can
+[00:21:40] SPEAKER_00: reload on a docking station is just as good and much cheaper as well and that's the best choice
+[00:21:47] SPEAKER_00: okay let me just choose for the battery that brings us to the chip well there isn't any choice there
+[00:21:56] SPEAKER_00: because we're using the the the display so it's got to be advanced okay that's
+[00:22:03] SPEAKER_00: advanced chip to the point of the case which brings us a little bit back to marketing as well
+[00:22:19] SPEAKER_00: well if you want to choose for wood or the black and gray or both
+[00:22:29] SPEAKER_00: as we saw there is not yeah wood is a lot more expensive to produce
+[00:22:37] SPEAKER_00: but I think it will attract elderly people who want to have something exclusive
+[00:22:45] SPEAKER_00: which they can show off to their grandkids look I've got a new remote control
+[00:22:53] SPEAKER_01: I think the most important factor there is the wooden color so it would actually have to be wood
+[00:23:00] SPEAKER_00: yeah if it's just that's right wood colored but wood color was a lot more expensive or I don't know
+[00:23:09] SPEAKER_00: you don't know I'll have to I think because yeah it's a lot more difficult to to handle and to
+[00:23:19] SPEAKER_03: to get in the right shape it's impossible to make a changeable case so you got
+[00:23:28] SPEAKER_03: yeah with mobile phones so like the Nokia mobile phones when you can change the case of it so
+[00:23:38] SPEAKER_03: it's the cases yeah maybe it's possible possibility so
+[00:23:43] SPEAKER_03: you have just to make one standard remote control and you can sell a few you can sell the case yeah
+[00:23:53] SPEAKER_00: yeah I think that's a very good option because then you can advertise as well with the give your
+[00:24:03] SPEAKER_00: grandfather a new case for his remote control or whatever because that's a it's something extras
+[00:24:10] SPEAKER_00: it's something other remotes don't have which we can get a great advantage point so and then
+[00:24:18] SPEAKER_00: you can make a mousse color black and gray all the colors as well yeah we would have to look
+[00:24:24] SPEAKER_01: carefully into the design though because we would have to make one work control which would
+[00:24:33] SPEAKER_01: fit in with a wooden cover and plastic cover yeah original one or the standard one
+[00:24:42] SPEAKER_00: yeah so you suggest we should design two different telephones
+[00:24:48] SPEAKER_00: on which you can apply remote control on which you can apply different case covers
+[00:24:56] SPEAKER_01: well no for example we should just we should then just design one
+[00:25:02] SPEAKER_01: remote but it would have to be fancy with either the wood cover or the yeah plastic one
+[00:25:09] SPEAKER_00: okay so but that shouldn't be too much of a problem so everybody is okay with the
+[00:25:15] SPEAKER_00: changing covers I think that's a good option changing case covers I heard our industrial
+[00:25:27] SPEAKER_01: designer talk about flat single and double curved yes yeah could you explain it a little more
+[00:25:33] SPEAKER_00: well the the general like most older remotes are flat just straight and are the manufacturing
+[00:25:42] SPEAKER_00: department can also deliver single curved or double curved curved cases and what would single curved
+[00:25:48] SPEAKER_00: and double curved mean it would just only affect the form for as far as I know so it's really
+[00:25:56] SPEAKER_00: just up to the design department what we're going to use it doesn't really matter for the price
+[00:26:01] SPEAKER_00: or the functionality so we can pretty much just pick one you like yes okay that's good
+[00:26:09] SPEAKER_00: but the form has to be it has to it's has to be possible to stand up or just only to lay down
+[00:26:20] SPEAKER_00: and the cover of the the docking station is also on top of the television then
+[00:26:27] SPEAKER_00: or not well besides it and you can just yeah click it in that's okay
+[00:26:34] SPEAKER_00: so the interface what type of interface do we want to use
+[00:26:43] SPEAKER_00: maybe we can make a little drawing of it and
+[00:26:48] SPEAKER_00: on the the board somebody have ideas for a form or
+[00:26:54] SPEAKER_03: we can just use the regular form of it but it's not quite fancy so
+[00:27:05] SPEAKER_01: you said you wanted to put the changing channels button on the right side so your thumb would
+[00:27:12] SPEAKER_01: be easily well I think that's a very good point because I pointed out earlier that
+[00:27:18] SPEAKER_01: a lot of remotes cause RSI so that would be great for that I thought maybe we could just
+[00:27:25] SPEAKER_01: make one of those buttons on both the left and the right side for left-handed users also
+[00:27:37] SPEAKER_03: it's possible to program it so you cut on the left side or on the right side buttons for
+[00:27:45] SPEAKER_03: shifting up and shifting up and on the other side buttons for shifting for the sound
+[00:27:58] SPEAKER_01: well that could yeah we could do that but I'm not sure if that would be very good for the
+[00:28:06] SPEAKER_00: ease of use yeah ease of use will be a lot more difficult than that
+[00:28:13] SPEAKER_01: but if we would make a changing channels and changing volume button on both sides that would
+[00:28:20] SPEAKER_01: certainly yield great options for the design of the remote because it could be made all symmetrical
+[00:28:28] SPEAKER_00: and stuff yeah but but you have extra buttons so people can get confused yeah that is true
+[00:28:36] SPEAKER_00: yeah especially if they have the same writings on it
+[00:28:42] SPEAKER_03: see um yeah or we have to make a left can't we make can't we make a remote which you can
+[00:28:50] SPEAKER_00: flip over and use on the same functions as the normal one you mean um then you have
+[00:29:00] SPEAKER_00: a blank one um then you get here's a little LCD screen
+[00:29:39] SPEAKER_02: now I have to think it's a plus and a min no it's not very handy I think because the plus
+[00:30:11] SPEAKER_00: and a min will be opposite and yeah all kinds of no that's not gonna work
+[00:30:19] SPEAKER_00: I guess maybe yeah but is it a problem that left-handed persons
+[00:30:28] SPEAKER_00: use a different hand I think the functions are that basic that nobody should have any
+[00:30:36] SPEAKER_03: problems with uh yeah choosing a channel yeah it's just uh using uh your thumb so um yeah
+[00:30:46] SPEAKER_00: I think we could just leave it the normal shape yeah but maybe we have to
+[00:30:55] SPEAKER_00: make it a bit more fancy one another way um I think we should start by by choosing a case
+[00:31:05] SPEAKER_00: because that's the basis you're building on yeah so I could draw them out let's get the flat case
+[00:31:22] SPEAKER_00: oh it's from the side so this is rather normal yeah the single curve so I'm not really sure what
+[00:31:37] SPEAKER_00: they're gonna look like but I think it's something like this so this type should be better for you
+[00:31:50] SPEAKER_00: or better should prevent repetitive strain injury a bit and the double curve
+[00:31:59] SPEAKER_00: looks something like this I guess so those are the three options we have okay
+[00:32:17] SPEAKER_00: I suggest the single curve because maybe the curve is pretty good to put the screen in
+[00:32:25] SPEAKER_00: uh so that elderly people can use the remote control and at the same time
+[00:32:33] SPEAKER_00: look easily at the screen because it's a bit it has a bit of an angle you say it's um
+[00:32:47] SPEAKER_03: you got like curves over I believe here so you want to put a display over here
+[00:32:58] SPEAKER_00: or not yeah I think so yeah but now it's can make it do you have an upside down or
+[00:33:08] SPEAKER_03: do you have a top this that's top this down okay um maybe it's possible to make this side like
+[00:33:19] SPEAKER_03: um
+[00:33:21] SPEAKER_03: color to make this side um like the right color a bit like so um in the form of your hand so
+[00:33:43] SPEAKER_03: uh it's yeah so so the remote control I have to lay in your hand so it's possible
+[00:33:53] SPEAKER_03: yeah for so get your mouse yeah and to put and the buttons for
+[00:34:02] SPEAKER_03: changing the channel over here yeah that's a good one but I think it's better to put the screen
+[00:34:12] SPEAKER_00: uh on top so just flip it 180 degrees around and you get this plate um that's about here
+[00:34:23] SPEAKER_00: if you can have this one you turn it like this and then flip it upside down
+[00:34:28] SPEAKER_00: I don't know um because maybe your hand is in the way if you have to display here
+[00:34:36] SPEAKER_00: it's more logical to have it on top as well because I think it's like on your mobile phone
+[00:34:40] SPEAKER_00: it's always above top yeah maybe you should just start on a blank page right yeah so then we get
+[00:34:52] SPEAKER_00: this the curve here the display and then buttons yeah and then we can have a little bit
+[00:35:28] SPEAKER_00: off here and here maybe just that's for left hand and right hand users and then the rest of the
+[00:35:38] SPEAKER_03: buttons over here but um the on-off button um still on the top yeah still here yeah I'd prefer the
+[00:35:47] SPEAKER_00: corners to be round yeah yeah I think that's a bit more a bit more friendly friendly on the eye okay
+[00:35:58] SPEAKER_00: supplements that's okay that's my mouse
+[00:36:04] SPEAKER_00: then we've got a general idea of the concepts and the materials we're going to use
+[00:36:14] SPEAKER_00: so now for the next meeting uh we'll have to look let's look at field design it's important
+[00:36:21] SPEAKER_00: that the corporate design image uh is going to be in the remote so check out the corporate website
+[00:36:27] SPEAKER_00: maybe the user interface design it's the same story and product evaluation so the industrial
+[00:36:36] SPEAKER_00: designer and user interface designer are going to work together on this one but you're going to get
+[00:36:43] SPEAKER_00: your instructions I think sent by the coach so just I will put these minutes on the in the folder
+[00:36:57] SPEAKER_00: okay and then we're going to try to finish our project and make a good design for all the
+[00:37:06] SPEAKER_00: grandfathers and grandmothers I think make sure let's see I'm not sure if you're going to
+[00:37:16] SPEAKER_00: start right away to work together or I think you're going to fill in the questionnaires first
+[00:37:21] SPEAKER_00: and then you'll get a message so that's basically it maybe this one
+[00:37:29] SPEAKER_00: and you can save this one in the folders group oh yeah it's here for smart boys there it is so
+[00:37:48] SPEAKER_00: if you want to have a look at it it's over there in the project folder and then I guess we'll start
+[00:37:55] SPEAKER_00: in 30 minutes again thank you okay right on time
+[00:42:24] SPEAKER_00: okay

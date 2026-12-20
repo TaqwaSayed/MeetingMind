@@ -1,0 +1,999 @@
+[00:00:00] SPEAKER_00: So we're not saved that.
+[00:00:03] SPEAKER_01: Now you have to open up the elsewhere.
+[00:00:09] SPEAKER_00: Already exists, do you want the places as different now?
+[00:00:18] SPEAKER_00: I should try to transfer it to my documents, but...
+[00:00:21] SPEAKER_01: Yeah, you have to close that window,
+[00:00:23] SPEAKER_01: because that's the saved one, isn't it?
+[00:00:25] SPEAKER_01: So we're going to find it.
+[00:00:33] SPEAKER_00: Okay, yes, spreadsheet.
+[00:00:47] SPEAKER_00: Yeah, but I'll take it out, right.
+[00:00:49] SPEAKER_00: I'll just redo it.
+[00:00:50] SPEAKER_00: It's the easiest way.
+[00:00:53] SPEAKER_02: I've thought I'd try bedding you.
+[00:01:19] SPEAKER_03: Have a good look at that.
+[00:01:21] SPEAKER_03: I'll pass it round.
+[00:01:23] SPEAKER_03: No, it's slightly curved on the side.
+[00:01:25] SPEAKER_03: Really?
+[00:01:26] SPEAKER_03: It's almost curved, like up to the main display as well.
+[00:01:32] SPEAKER_03: And the little line at the bottom indicates the bit,
+[00:01:35] SPEAKER_03: the panel that you pull down,
+[00:01:36] SPEAKER_03: and the extra actual buttons are below that panel,
+[00:01:39] SPEAKER_03: the little line,
+[00:01:41] SPEAKER_03: the stick on the bottom with the company no more.
+[00:01:44] SPEAKER_01: We also have an Apple slash Cherry design at the top.
+[00:01:48] SPEAKER_01: I can't help my butt.
+[00:01:49] SPEAKER_01: Yeah, Cherry will be all right, actually.
+[00:01:51] SPEAKER_03: Yeah, it's a bit more fun, isn't it?
+[00:01:52] SPEAKER_03: And it's kind of not related to kind of...
+[00:01:55] SPEAKER_03: You think Apple, you think computer is like Apple.
+[00:01:57] SPEAKER_01: Yeah, yeah, we might get a copy right here.
+[00:02:00] SPEAKER_01: What's this one?
+[00:02:02] SPEAKER_03: Oh, that's the mute.
+[00:02:04] SPEAKER_01: Oh, that's the M.
+[00:02:06] SPEAKER_03: It probably has to be labeled mute.
+[00:02:09] SPEAKER_03: Yeah, but it didn't have anything small in it, right?
+[00:02:11] SPEAKER_01: For the prototype model, it was hard to get the actual label on there.
+[00:02:16] SPEAKER_01: Which we'll buy now.
+[00:02:17] SPEAKER_01: Yeah.
+[00:02:19] SPEAKER_03: We'll just choose simple shapes for all of them.
+[00:02:22] SPEAKER_03: The important ones are the volume ones,
+[00:02:23] SPEAKER_03: we'll move them a bit bigger.
+[00:02:25] SPEAKER_03: The mute could possibly be a bit smaller.
+[00:02:27] SPEAKER_01: We'll separate off in colour the volume related buttons
+[00:02:31] SPEAKER_01: from the channel laid to buttons.
+[00:02:33] SPEAKER_01: So you've got the volume and orange on the design there
+[00:02:36] SPEAKER_01: and the channel one.
+[00:02:39] SPEAKER_01: Right.
+[00:02:40] SPEAKER_00: All these things have cost implications.
+[00:02:44] SPEAKER_00: And so when I'd done my thing on cost,
+[00:02:48] SPEAKER_00: I had assumed that the only button that would be a different colour
+[00:02:54] SPEAKER_00: would be the red Apple button.
+[00:02:59] SPEAKER_00: So, however, I've now lost fingers to it for that.
+[00:03:04] SPEAKER_00: But there would be a cost implication on that.
+[00:03:08] SPEAKER_00: And I suppose that whether I wanted to put in all these colours
+[00:03:13] SPEAKER_00: would be open to debate, I suppose.
+[00:03:23] SPEAKER_00: An important consideration.
+[00:03:27] SPEAKER_00: Right.
+[00:03:27] SPEAKER_00: And the second one underneath would be the idea for the...
+[00:03:35] SPEAKER_01: Yeah, slide away.
+[00:03:36] SPEAKER_01: Okay.
+[00:03:38] SPEAKER_00: So we've got detailed design meeting.
+[00:03:49] SPEAKER_00: So we've got prototype presentation,
+[00:03:52] SPEAKER_00: which we've just done,
+[00:03:55] SPEAKER_00: evaluation criteria and finance.
+[00:04:00] SPEAKER_00: So I guess we have to evaluate if that meets the various aspects
+[00:04:06] SPEAKER_00: that we're looking for from our previous meeting.
+[00:04:12] SPEAKER_00: So other than the fact that it doesn't have a second layer.
+[00:04:16] SPEAKER_00: But obviously it would.
+[00:04:21] SPEAKER_00: But other than that, we've got the red Apple, we've got the buttons.
+[00:04:24] SPEAKER_00: The only thing that has really changed is the colouration of the buttons.
+[00:04:34] SPEAKER_00: And after the evaluation criteria is the finance.
+[00:04:40] SPEAKER_00: And the cost implication, the only snag about this is that
+[00:04:44] SPEAKER_00: the cost is probably kind of important.
+[00:04:49] SPEAKER_00: And then the production evaluation as to how easy that would be
+[00:04:54] SPEAKER_00: to manufacture.
+[00:04:59] SPEAKER_00: And whether it would...
+[00:05:04] SPEAKER_01: So if you had to do a presentation,
+[00:05:06] SPEAKER_01: would you just make on the prototype?
+[00:05:12] SPEAKER_01: Right.
+[00:05:13] SPEAKER_00: So as far as the finance of it would be concerned,
+[00:05:17] SPEAKER_00: we would make sure that the cost, the production cost,
+[00:05:20] SPEAKER_00: because I remember that was one of the first considerations,
+[00:05:23] SPEAKER_00: was to be under 12.50 or 2.5, 12.5 Euros.
+[00:05:32] SPEAKER_00: So there's no redesign.
+[00:05:36] SPEAKER_00: So that should...
+[00:05:39] SPEAKER_00: Right.
+[00:05:39] SPEAKER_00: So it seems to me that the thing that I have to do is...
+[00:05:51] SPEAKER_00: We find that...
+[00:05:58] SPEAKER_01: Could we get this on the board just so we can see?
+[00:06:00] SPEAKER_01: Or do you have the figures?
+[00:06:03] SPEAKER_01: Plug it in.
+[00:06:04] SPEAKER_01: Right.
+[00:06:04] SPEAKER_01: Plug it in.
+[00:06:06] SPEAKER_01: Okay.
+[00:06:07] SPEAKER_01: We could do it as we go along the production cut.
+[00:06:21] SPEAKER_00: So by the fact that we've got the simple chip
+[00:06:26] SPEAKER_00: and the kinetic energy source,
+[00:06:30] SPEAKER_00: we've got a single curved case.
+[00:06:36] SPEAKER_00: We've got rubber case materials, supplements.
+[00:06:44] SPEAKER_00: So we had decided that we're having rubber buttons.
+[00:06:47] SPEAKER_00: And okay, button supplements.
+[00:07:01] SPEAKER_00: Well, originally I thought there would just be one in there
+[00:07:06] SPEAKER_00: because it was the one red apple.
+[00:07:10] SPEAKER_00: But so the real question then would come in,
+[00:07:16] SPEAKER_00: do you make all the buttons?
+[00:07:19] SPEAKER_01: Oh, do we do it on the prototype?
+[00:07:24] SPEAKER_00: So we've got one special button form, which was the apple.
+[00:07:27] SPEAKER_00: Everything else is going to be a standard.
+[00:07:30] SPEAKER_00: We've got special material, rubber, wood, titanium, et cetera.
+[00:07:34] SPEAKER_00: So I was originally thinking what rubber wasn't special,
+[00:07:38] SPEAKER_00: but according to this maybe it is.
+[00:07:43] SPEAKER_00: So, and I mean effectively we've got 16 buttons
+[00:07:47] SPEAKER_00: that we're going to have on there.
+[00:07:48] SPEAKER_01: Yeah, I think we just do one thing.
+[00:07:52] SPEAKER_01: What?
+[00:07:53] SPEAKER_01: I don't know.
+[00:07:54] SPEAKER_00: Is the sort of answer.
+[00:07:56] SPEAKER_00: There is that meant to be all 16 buttons and therefore,
+[00:08:01] SPEAKER_00: I mean what's the option was maybe not to have rubber buttons,
+[00:08:05] SPEAKER_00: but just to have the one that was soft and spongy
+[00:08:09] SPEAKER_00: and therefore whereas it would be the special color would be for the,
+[00:08:18] SPEAKER_00: so you would only have the one special button that was rubber,
+[00:08:21] SPEAKER_00: whereas the rest would be hard plastic.
+[00:08:26] SPEAKER_01: It's just a supplement for all the buttons.
+[00:08:27] SPEAKER_01: Time change.
+[00:08:47] SPEAKER_00: Okay, if we just had all the buttons as standard,
+[00:08:52] SPEAKER_00: except for the one red apple,
+[00:08:53] SPEAKER_00: then that would take care of that I guess.
+[00:08:56] SPEAKER_00: We'd have one special color and one special button form.
+[00:09:02] SPEAKER_00: And when I plugged that in last time,
+[00:09:06] SPEAKER_00: remember it has to be under 12 and a half.
+[00:09:10] SPEAKER_00: As far as I know that took care of the
+[00:09:16] SPEAKER_00: of the various supplements.
+[00:09:21] SPEAKER_00: And if...
+[00:09:27] SPEAKER_01: Up the window to the other one.
+[00:09:28] SPEAKER_01: It's on the top.
+[00:09:38] SPEAKER_03: If you just remove that one,
+[00:09:39] SPEAKER_03: then you have top right hand corner of the little button.
+[00:09:43] SPEAKER_03: No, right.
+[00:09:46] SPEAKER_00: Okay, so, but the point would be that if we,
+[00:09:51] SPEAKER_00: if we just did special,
+[00:09:53] SPEAKER_00: sorry you were saying that it would be that one
+[00:09:55] SPEAKER_00: that you would put in one there.
+[00:09:57] SPEAKER_00: Yeah.
+[00:10:00] SPEAKER_00: Okay.
+[00:10:04] SPEAKER_01: So that's 9.1 less.
+[00:10:05] SPEAKER_00: So it was, no, it's 9.7 I've got.
+[00:10:10] SPEAKER_00: Okay.
+[00:10:12] SPEAKER_00: So that would work out fine if assuming your correction
+[00:10:22] SPEAKER_00: or assuming that one change covers all the buttons,
+[00:10:26] SPEAKER_00: then that would be fine.
+[00:10:29] SPEAKER_00: And there's nothing else as far as I can see
+[00:10:31] SPEAKER_00: that we had planned to put on.
+[00:10:34] SPEAKER_01: Switching on those,
+[00:10:35] SPEAKER_01: on the electronics we've got the sample sensor.
+[00:10:38] SPEAKER_01: At the moment we've just got a simple chip which casts one.
+[00:10:42] SPEAKER_01: Uh-huh.
+[00:10:42] SPEAKER_01: And just the sample sensor,
+[00:10:43] SPEAKER_01: sample speaker would be the voice recognition thing.
+[00:10:46] SPEAKER_01: Yeah.
+[00:10:46] SPEAKER_01: Which puts up the four,
+[00:10:48] SPEAKER_01: which would be slightly over our budget,
+[00:10:49] SPEAKER_01: but we could gather something else
+[00:10:50] SPEAKER_01: that would be slightly lower standard.
+[00:10:52] SPEAKER_01: We could maybe gather the one of the special four buttons
+[00:10:54] SPEAKER_01: that we could have.
+[00:10:55] SPEAKER_00: Well, hold on.
+[00:10:57] SPEAKER_00: If we...
+[00:11:01] SPEAKER_00: Okay, that gives us 12.7.
+[00:11:03] SPEAKER_01: So maybe if we got rid of like the,
+[00:11:06] SPEAKER_01: maybe one of the special colors,
+[00:11:09] SPEAKER_01: Kevin will send color then we could have the voice.
+[00:11:12] SPEAKER_00: But remember that the idea was to keep it the color of the...
+[00:11:16] SPEAKER_00: Oh, I see.
+[00:11:16] SPEAKER_00: So just take out the special color for the apple and...
+[00:11:22] SPEAKER_03: Keep the simple chip there as well.
+[00:11:24] SPEAKER_03: You know how to turn that one into one of the chip.
+[00:11:28] SPEAKER_03: And the sample speaker would be separate things.
+[00:11:30] SPEAKER_03: Oh, possibly.
+[00:11:32] SPEAKER_01: Maybe we would be giving it the kinetic.
+[00:11:36] SPEAKER_00: And go for battery instead.
+[00:11:38] SPEAKER_00: That would give you one less.
+[00:11:39] SPEAKER_01: Yeah, that would save us one.
+[00:11:41] SPEAKER_00: But you reckon that...
+[00:11:43] SPEAKER_00: I mean, the thing is that you wanted to appeal to people
+[00:11:46] SPEAKER_00: and not have to replace batteries.
+[00:11:49] SPEAKER_00: Yeah, yeah.
+[00:11:50] SPEAKER_01: This is the whole technology type thing.
+[00:11:54] SPEAKER_01: You were saying in the market,
+[00:11:55] SPEAKER_01: there's people like, kind of, interesting gadgets.
+[00:11:59] SPEAKER_01: And whether they were the speaker,
+[00:12:02] SPEAKER_01: the sample sensor, the sample speaker,
+[00:12:05] SPEAKER_01: voice recognition would be sort of a worthwhile thing to have.
+[00:12:08] SPEAKER_01: And then start the batches or whether they would prefer not...
+[00:12:10] SPEAKER_01: You know what I mean?
+[00:12:11] SPEAKER_01: The problem was the batches running out
+[00:12:13] SPEAKER_01: and losing their...
+[00:12:15] SPEAKER_01: Yeah.
+[00:12:16] SPEAKER_01: Losing the emotes so that they decide which of those is more important.
+[00:12:19] SPEAKER_00: Which do you think or which do we think
+[00:12:22] SPEAKER_00: is the more important of the options?
+[00:12:25] SPEAKER_00: In a sense at the moment, we've got a total
+[00:12:27] SPEAKER_00: which we need to reduce down by 1.2.
+[00:12:30] SPEAKER_00: At least.
+[00:12:31] SPEAKER_00: Remember that was a minimum requirement.
+[00:12:33] SPEAKER_00: The other option, if we're planning on just going for something cheap
+[00:12:36] SPEAKER_00: and cheerful would be to make it...
+[00:12:40] SPEAKER_00: and originally we're going to make a simple product.
+[00:12:43] SPEAKER_01: Shall we evaluate the prototype as we've got it now first
+[00:12:48] SPEAKER_01: and then sort of make decisions about what needs to be changed after?
+[00:12:52] SPEAKER_01: Mm-hmm.
+[00:12:53] SPEAKER_01: Makes sense.
+[00:12:54] SPEAKER_01: Right.
+[00:12:56] SPEAKER_01: Have a little thing.
+[00:12:58] SPEAKER_01: So we've got a note.
+[00:13:00] SPEAKER_01: It's 13.7, isn't it, with everything we want on?
+[00:13:04] SPEAKER_01: Well...
+[00:13:10] SPEAKER_00: Sorry, do you want that back up?
+[00:13:12] SPEAKER_01: Yeah, I just had a presentation to...
+[00:13:14] SPEAKER_01: Right.
+[00:13:19] SPEAKER_01: Yeah, good.
+[00:13:20] SPEAKER_03: Our voice recognition thing would be more impressive
+[00:13:23] SPEAKER_03: than the fact that it's got your battery.
+[00:13:26] SPEAKER_00: Okay, but remember the main...
+[00:13:28] SPEAKER_00: the only reason we were planning on having the voice recognition
+[00:13:31] SPEAKER_00: was so that they could find the remote if it got lost.
+[00:13:36] SPEAKER_00: Right, okay.
+[00:13:38] SPEAKER_01: This is about the evaluation criteria that we used
+[00:13:41] SPEAKER_01: for the prototype we've got here.
+[00:13:43] SPEAKER_01: And so the method is that the design team makes a prototype
+[00:13:46] SPEAKER_01: and we evaluate the prototype against some criteria
+[00:13:50] SPEAKER_01: that we've formulated.
+[00:13:51] SPEAKER_01: And those ones are going to be in response
+[00:13:53] SPEAKER_01: to sort of market research and also finance, I guess.
+[00:13:59] SPEAKER_01: And do that on a scale from the true being one
+[00:14:02] SPEAKER_01: and the false being seven.
+[00:14:04] SPEAKER_01: So if it's neither true nor false, then that's four.
+[00:14:16] SPEAKER_01: I've got a set of criteria just based on the marketing
+[00:14:18] SPEAKER_01: that we need to add in a financial one as well at the end.
+[00:14:25] SPEAKER_01: So we have to say whether it's true or false
+[00:14:27] SPEAKER_01: that the product looks and feels fancy,
+[00:14:31] SPEAKER_01: whether the product demonstrates technical innovation,
+[00:14:35] SPEAKER_01: whether it's easy to use,
+[00:14:38] SPEAKER_01: whether it's incorporating sort of the fashion elements
+[00:14:40] SPEAKER_01: to track the buyer,
+[00:14:42] SPEAKER_01: and whether it's a sort of recognizable real reaction product.
+[00:14:45] SPEAKER_01: And I have to go up onto the whiteboard and do this apparently.
+[00:14:49] SPEAKER_01: So the first one is, does the product look and feel fancy?
+[00:15:09] SPEAKER_01: So if you do a sort of one.
+[00:15:12] SPEAKER_01: Yeah, well we have a single curve
+[00:15:19] SPEAKER_01: which was kind of maybe like the feel of the product.
+[00:15:25] SPEAKER_01: So we have the rubber kind of spongy field
+[00:15:30] SPEAKER_01: which we're in at the time.
+[00:15:33] SPEAKER_01: I don't know if I can see it fancy.
+[00:15:39] SPEAKER_01: I think what is one false or is one true?
+[00:15:44] SPEAKER_01: I forgot. One's true.
+[00:15:46] SPEAKER_01: And okay, seven is false.
+[00:15:48] SPEAKER_01: Four isn't true.
+[00:15:50] SPEAKER_01: So maybe two.
+[00:15:53] SPEAKER_03: Yeah, because we haven't got the double curve.
+[00:15:55] SPEAKER_03: So we can't go for one.
+[00:15:58] SPEAKER_03: Yeah.
+[00:16:02] SPEAKER_03: Okay.
+[00:16:03] SPEAKER_03: Okay.
+[00:16:03] SPEAKER_01: So I've got some more space.
+[00:16:09] SPEAKER_01: So false is seven.
+[00:16:11] SPEAKER_01: True is one.
+[00:16:16] SPEAKER_01: So I say about two for fancy.
+[00:16:19] SPEAKER_00: Yeah, we're not maybe nearer three.
+[00:16:24] SPEAKER_01: Two is three.
+[00:16:26] SPEAKER_00: Well, it's just that in a sense,
+[00:16:28] SPEAKER_00: remember that when you look down,
+[00:16:31] SPEAKER_00: we've got solar power,
+[00:16:32] SPEAKER_00: we've got various other things you could have
+[00:16:34] SPEAKER_00: and we're not going for these options.
+[00:16:37] SPEAKER_01: This is just for like the look.
+[00:16:38] SPEAKER_01: Does it sort of look fancy rather than functional?
+[00:16:43] SPEAKER_03: Yeah, I suppose that might be the technical innovation.
+[00:16:46] SPEAKER_03: Yeah.
+[00:16:47] SPEAKER_01: So shall we go for a two on that?
+[00:16:51] SPEAKER_01: Okay.
+[00:16:52] SPEAKER_01: I mean, how much does the product demonstrate
+[00:16:55] SPEAKER_01: technical innovation?
+[00:16:57] SPEAKER_01: I suppose we're deciding between the kinetic power
+[00:17:01] SPEAKER_01: or the speech recognition.
+[00:17:04] SPEAKER_01: And if we had either of those for our budget,
+[00:17:06] SPEAKER_01: they both showed the reason for the speech recognition.
+[00:17:10] SPEAKER_01: Okay.
+[00:17:11] SPEAKER_01: So what about the prototype as it is?
+[00:17:14] SPEAKER_01: We've got the speech recognition on it.
+[00:17:17] SPEAKER_01: But not the kinetic.
+[00:17:19] SPEAKER_01: But not the kinetic power.
+[00:17:21] SPEAKER_00: No, because you can't afford that.
+[00:17:22] SPEAKER_00: We took that out too.
+[00:17:24] SPEAKER_00: Yeah, we're careful.
+[00:17:26] SPEAKER_00: All right.
+[00:17:27] SPEAKER_01: So it's pretty, the prototype as it is
+[00:17:33] SPEAKER_01: isn't sort of fulfilling the...
+[00:17:38] SPEAKER_01: It's got something that it hasn't got.
+[00:17:40] SPEAKER_01: Okay.
+[00:17:41] SPEAKER_00: Well, in 13.7, we do have kinetic.
+[00:17:44] SPEAKER_00: The problem is we have to reduce down from there
+[00:17:47] SPEAKER_00: to get it down to 12.5.
+[00:17:50] SPEAKER_00: And one way of doing that would be to take out the kinetic.
+[00:17:52] SPEAKER_00: So it's very much dependent on what you do
+[00:17:56] SPEAKER_00: with your options.
+[00:18:00] SPEAKER_00: And if you're definitely going for the sample sensor
+[00:18:02] SPEAKER_00: and sample speaker, then...
+[00:18:05] SPEAKER_00: Because the other functions we've got in
+[00:18:09] SPEAKER_00: are more at the...
+[00:18:11] SPEAKER_00: the special material, the rubber wood titanium, et cetera.
+[00:18:18] SPEAKER_00: If you go for that, then that's at the high end
+[00:18:20] SPEAKER_00: because that's 0.6 whereas down at just special colour
+[00:18:23] SPEAKER_00: is 0.2.
+[00:18:25] SPEAKER_00: And you're trying to lose 1.2.
+[00:18:27] SPEAKER_00: So it seems to me that if you're going for the sample sensor speaker,
+[00:18:32] SPEAKER_00: you're basically then having to go for the cheaper options
+[00:18:35] SPEAKER_00: on everything else.
+[00:18:40] SPEAKER_00: And the simple way to do it would be to have a battery
+[00:18:43] SPEAKER_00: to have your sample sensor speaker.
+[00:18:47] SPEAKER_00: And then you're looking to take out 0.2,
+[00:18:51] SPEAKER_00: which would come from the button supplements category.
+[00:18:57] SPEAKER_01: I'm just going to check exactly what it said in the email.
+[00:19:00] SPEAKER_03: How much of a difference would it make
+[00:19:05] SPEAKER_03: if we moved the case in the plastic?
+[00:19:11] SPEAKER_03: Because we did say that would all follow the fashion too much.
+[00:19:14] SPEAKER_03: The buttons are up there.
+[00:19:16] SPEAKER_03: That might be a strange thing to know.
+[00:19:18] SPEAKER_00: Interface type.
+[00:19:20] SPEAKER_00: Well, plastic rather than rubber.
+[00:19:24] SPEAKER_00: That would make the cinema difference.
+[00:19:26] SPEAKER_00: You could either...
+[00:19:28] SPEAKER_00: If you have that in plastic rather than rubber,
+[00:19:32] SPEAKER_00: then that would enable you to get...
+[00:19:35] SPEAKER_00: You could keep kinetic then.
+[00:19:37] SPEAKER_00: You could keep your sample sensor.
+[00:19:39] SPEAKER_00: You could be looking to take out 0.2.
+[00:19:42] SPEAKER_00: So you could fiddle that down your special form at the bottom
+[00:19:46] SPEAKER_00: or your special colour at the bottom.
+[00:19:48] SPEAKER_00: And that would enable you to do it.
+[00:19:51] SPEAKER_01: So we make it slightly more fancy
+[00:19:53] SPEAKER_01: and then we use points of innovation.
+[00:19:55] SPEAKER_01: We make it more innovative.
+[00:19:58] SPEAKER_01: Then we use points of being fancy.
+[00:20:00] SPEAKER_01: I just read the email again.
+[00:20:01] SPEAKER_01: It says evaluate the design as it is, I think.
+[00:20:06] SPEAKER_01: So I think we need to think about finance
+[00:20:09] SPEAKER_01: after we've evaluated that design.
+[00:20:12] SPEAKER_01: I don't know whether we've done it in the wrong order or something.
+[00:20:17] SPEAKER_01: OK, but...
+[00:20:17] SPEAKER_03: I suppose it's rubber as it is, isn't it?
+[00:20:20] SPEAKER_00: It's rubber as it is, yes.
+[00:20:21] SPEAKER_01: So does this need to go up a bit or something?
+[00:20:25] SPEAKER_01: Because we've got both the...
+[00:20:32] SPEAKER_00: We've got 13.7 and we've got it in at the moment.
+[00:20:35] SPEAKER_00: And basically we're going to reduce down from that.
+[00:20:38] SPEAKER_00: But the current one, you'd say, would be fancy, would be too.
+[00:20:42] SPEAKER_01: Yeah, and for innovation.
+[00:20:44] SPEAKER_01: So we've got the speech thing.
+[00:20:49] SPEAKER_00: I would have said about a 2 as well.
+[00:20:53] SPEAKER_01: And the next one is...
+[00:20:59] SPEAKER_01: I'll have to get it back up now.
+[00:21:02] SPEAKER_00: Well, I can just sing about easy to use.
+[00:21:05] SPEAKER_00: I would have said, yes, I would have gone for a 1 on that.
+[00:21:17] SPEAKER_00: Corporate elements of fashion to attract buyer.
+[00:21:21] SPEAKER_00: Well, it certainly has some.
+[00:21:25] SPEAKER_00: Yeah.
+[00:21:28] SPEAKER_01: Say about a 3, maybe?
+[00:21:30] SPEAKER_01: I don't know.
+[00:21:31] SPEAKER_01: Yeah, it's doing it quite well.
+[00:21:34] SPEAKER_01: And we're going to have to do some of these.
+[00:21:36] SPEAKER_01: But the moment, as it stands...
+[00:21:37] SPEAKER_00: Yeah, I would have said 2 would seem reasonable.
+[00:21:42] SPEAKER_00: The product is a recognisable, real...
+[00:21:48] SPEAKER_00: reaction product.
+[00:21:49] SPEAKER_01: There's no sense for using all of this product, all of this fashion.
+[00:21:53] SPEAKER_01: It's got a fairly big label on the bottom saying...
+[00:21:56] SPEAKER_01: Yeah, absolutely.
+[00:21:57] SPEAKER_01: So this is about the corporate image of new...
+[00:22:02] SPEAKER_01: sort of sleek technology and all that sort of thing.
+[00:22:04] SPEAKER_01: As well as having the logo on and all that.
+[00:22:11] SPEAKER_01: Is it sort of a recognisable product?
+[00:22:12] SPEAKER_01: Does it fit in with our other products,
+[00:22:14] SPEAKER_01: which are sort of coffee makers and spacecraft?
+[00:22:20] SPEAKER_03: Yeah, it's got the same speech feature as the coffee machine.
+[00:22:25] SPEAKER_01: So it's kind of a sponge and rubberyness,
+[00:22:28] SPEAKER_01: and maybe the more kind of comfortable,
+[00:22:29] SPEAKER_01: then kind of sleek and light.
+[00:22:33] SPEAKER_01: It turns out just where you're looking at.
+[00:22:35] SPEAKER_00: Okay, so we're going for...
+[00:22:40] SPEAKER_00: 2...
+[00:22:42] SPEAKER_00: 3...
+[00:22:42] SPEAKER_03: Well, the logo would be more...
+[00:22:46] SPEAKER_03: recognisable on the actual thing.
+[00:22:48] SPEAKER_03: It's just that the pen wouldn't really write on that.
+[00:22:49] SPEAKER_03: But I think the logo would definitely be...
+[00:22:54] SPEAKER_03: recognisable, and it does have attributes
+[00:22:57] SPEAKER_03: that other products do.
+[00:22:58] SPEAKER_03: 2, 5, corporate...
+[00:23:00] SPEAKER_03: Right, okay.
+[00:23:04] SPEAKER_00: 2, right, come on. That's sad to say.
+[00:23:09] SPEAKER_02: Right, so...
+[00:23:10] SPEAKER_02: Right.
+[00:23:10] SPEAKER_00: So we're now on to changing it to get it
+[00:23:13] SPEAKER_00: to fit in with the budget requirements.
+[00:23:17] SPEAKER_01: And then...
+[00:23:18] SPEAKER_03: What are all the numbers mean?
+[00:23:20] SPEAKER_03: Do we add them up and rate ourselves or anything?
+[00:23:22] SPEAKER_01: Yeah, I think we sort of...
+[00:23:23] SPEAKER_01: add them up so sort of an average is going to be...
+[00:23:27] SPEAKER_01: About a 2.
+[00:23:29] SPEAKER_01: 2.
+[00:23:30] SPEAKER_01: 1.8, isn't it?
+[00:23:31] SPEAKER_01: I think anyway.
+[00:23:34] SPEAKER_01: So yeah, pretty close to a 2.
+[00:23:37] SPEAKER_01: Yeah, so it's...
+[00:23:38] SPEAKER_01: So I mean it's pretty good at the moment,
+[00:23:40] SPEAKER_01: but it's going to get worse, isn't it?
+[00:23:42] SPEAKER_01: Yep.
+[00:23:43] SPEAKER_01: Try and make sure it doesn't get too bad.
+[00:23:45] SPEAKER_01: 2 with 2 bad, yeah.
+[00:23:46] SPEAKER_01: Was it a 13.7?
+[00:23:49] SPEAKER_01: Yes.
+[00:23:53] SPEAKER_00: Well, you can lose 1.2
+[00:23:57] SPEAKER_00: and still meet the requirements.
+[00:24:00] SPEAKER_01: Get into yours so it can get up there.
+[00:24:03] SPEAKER_00: Okay, well, I'll put it back on.
+[00:24:04] SPEAKER_01: I guess this is the last stage,
+[00:24:06] SPEAKER_01: which we'll sort out the final results by now.
+[00:24:07] SPEAKER_01: I'm not sure.
+[00:24:11] SPEAKER_03: We'll probably have to review it, yeah.
+[00:24:13] SPEAKER_00: Yeah, so I'm going to thought so.
+[00:24:14] SPEAKER_01: Yeah, we'll maybe just...
+[00:24:17] SPEAKER_01: see how it relates to that.
+[00:24:20] SPEAKER_01: Okay, so...
+[00:24:20] SPEAKER_00: What was it? Control...
+[00:24:22] SPEAKER_00: F8, wasn't it?
+[00:24:25] SPEAKER_00: Oh, how kind.
+[00:24:28] SPEAKER_00: Right, okay.
+[00:24:28] SPEAKER_00: So you can see there that the...
+[00:24:31] SPEAKER_00: if you want to keep kinetic, right,
+[00:24:33] SPEAKER_00: you've got a choice there of going down
+[00:24:35] SPEAKER_00: to battery, which would save you 1.
+[00:24:38] SPEAKER_00: You've got the sample sensor
+[00:24:42] SPEAKER_00: and sample speaker, which is your big item.
+[00:24:47] SPEAKER_01: Why should we just have a plastic case
+[00:24:49] SPEAKER_01: that we lose 2?
+[00:24:50] SPEAKER_01: That's right.
+[00:24:55] SPEAKER_00: Which gets you...
+[00:24:56] SPEAKER_01: Like within the budget range?
+[00:24:58] SPEAKER_01: Yes.
+[00:24:59] SPEAKER_03: Yeah, I think that would be fine,
+[00:25:00] SPEAKER_03: because that was just a trend,
+[00:25:01] SPEAKER_03: and we do have other buttons anyway.
+[00:25:02] SPEAKER_03: Yeah.
+[00:25:06] SPEAKER_01: All right, different colours, yeah.
+[00:25:09] SPEAKER_01: Yeah, I was thinking that because
+[00:25:10] SPEAKER_01: maybe the rubber case
+[00:25:13] SPEAKER_01: is a bit less
+[00:25:14] SPEAKER_01: in the corporate identity
+[00:25:16] SPEAKER_01: than a sleek and plastic case.
+[00:25:20] SPEAKER_01: Yeah.
+[00:25:22] SPEAKER_01: Okay.
+[00:25:22] SPEAKER_01: I was allowed to have all the technical information,
+[00:25:24] SPEAKER_01: so we'd lose a little bit on...
+[00:25:27] SPEAKER_00: So we're going for plastic, yes?
+[00:25:29] SPEAKER_01: Lose a little bit on the fashion, yeah.
+[00:25:30] SPEAKER_01: Yep.
+[00:25:33] SPEAKER_01: Yeah, that's within the budget.
+[00:25:37] SPEAKER_01: Do we actually have...
+[00:25:38] SPEAKER_01: Do we just have one special?
+[00:25:41] SPEAKER_01: Only these special forms down here.
+[00:25:43] SPEAKER_01: Well,
+[00:25:44] SPEAKER_00: there was debate as to how you would count them.
+[00:25:47] SPEAKER_00: You got special colour.
+[00:25:48] SPEAKER_00: Well, originally I was assuming
+[00:25:50] SPEAKER_00: we had the red apple, and therefore
+[00:25:51] SPEAKER_00: that was the special colour.
+[00:25:53] SPEAKER_00: Yeah.
+[00:25:53] SPEAKER_01: But we've got enough for another...
+[00:25:57] SPEAKER_01: We've got 0.8 left, so we've got enough.
+[00:25:59] SPEAKER_00: Well, we've got special form.
+[00:26:01] SPEAKER_00: Now, that would be one button,
+[00:26:02] SPEAKER_00: and the question was, was that all buttons,
+[00:26:04] SPEAKER_00: or is that just one button?
+[00:26:06] SPEAKER_00: Because our plan really was to have one button only
+[00:26:09] SPEAKER_00: with the special...
+[00:26:12] SPEAKER_00: So no matter how you look at that,
+[00:26:13] SPEAKER_00: that would be the same.
+[00:26:14] SPEAKER_00: The other thing would then be special material rubber wood titanium.
+[00:26:17] SPEAKER_01: I think maybe the special colour,
+[00:26:18] SPEAKER_01: we've got three now just because
+[00:26:20] SPEAKER_01: the volume buttons are different.
+[00:26:22] SPEAKER_01: I guess we'd have the ones which are blue at the moment.
+[00:26:24] SPEAKER_01: All right.
+[00:26:24] SPEAKER_00: So a special colour, do you want three in there?
+[00:26:27] SPEAKER_01: I think you just need two for a special colour
+[00:26:32] SPEAKER_01: because it's just two supplements.
+[00:26:34] SPEAKER_01: One original colour,
+[00:26:36] SPEAKER_01: and then two supplements.
+[00:26:38] SPEAKER_01: I think maybe.
+[00:26:38] SPEAKER_01: That makes sense.
+[00:26:40] SPEAKER_01: So we only need two for that.
+[00:26:43] SPEAKER_01: Because these are moulded.
+[00:26:45] SPEAKER_01: The one colour is going to be moulded out of a piece of rubber.
+[00:26:49] SPEAKER_01: Okay.
+[00:26:49] SPEAKER_00: Yeah, I'd agree with that, I think.
+[00:26:51] SPEAKER_00: So special colours too.
+[00:26:54] SPEAKER_00: We've got special form.
+[00:26:57] SPEAKER_00: It's the one apple.
+[00:26:58] SPEAKER_00: The rest are all standard,
+[00:27:00] SPEAKER_00: although you could argue that should maybe be...
+[00:27:03] SPEAKER_00: You were making these buttons down the bottom.
+[00:27:05] SPEAKER_00: I was presuming bigger than the other ones.
+[00:27:07] SPEAKER_00: Or were you?
+[00:27:08] SPEAKER_00: Was that the idea?
+[00:27:10] SPEAKER_01: Maybe that would be a second sub.
+[00:27:12] SPEAKER_01: Yeah.
+[00:27:13] SPEAKER_01: A second special form.
+[00:27:16] SPEAKER_00: I would have thought that's probably about...
+[00:27:20] SPEAKER_00: Wow.
+[00:27:26] SPEAKER_00: Okay.
+[00:27:28] SPEAKER_00: Right.
+[00:27:30] SPEAKER_01: So we're still...
+[00:27:33] SPEAKER_01: Yeah.
+[00:27:35] SPEAKER_01: That makes sense.
+[00:27:38] SPEAKER_01: So we'd say we've lost a little bit on the fashion
+[00:27:40] SPEAKER_01: and lost a little bit on the fancy kind of...
+[00:27:42] SPEAKER_01: Yeah.
+[00:27:43] SPEAKER_01: But generally speaking, we've kept the other attributes to it.
+[00:27:46] SPEAKER_00: I would have said so.
+[00:27:47] SPEAKER_00: So you maybe put fashion...
+[00:27:50] SPEAKER_00: Fashion it three rather than...
+[00:27:53] SPEAKER_00: So shall we do it?
+[00:27:54] SPEAKER_00: Or should we do it?
+[00:27:55] SPEAKER_00: Well...
+[00:27:56] SPEAKER_01: It definitely fits the...
+[00:27:58] SPEAKER_01: the real product.
+[00:28:00] SPEAKER_01: What's the...
+[00:28:02] SPEAKER_00: Real reaction product.
+[00:28:06] SPEAKER_00: I'm not quite sure what is happening.
+[00:28:08] SPEAKER_01: But it still seems to definitely fit that up.
+[00:28:10] SPEAKER_01: So if that's some new age kind of...
+[00:28:15] SPEAKER_01: innovative...
+[00:28:15] SPEAKER_01: Yeah.
+[00:28:16] SPEAKER_01: So...
+[00:28:16] SPEAKER_01: Having the connected feature and the voice recognition.
+[00:28:21] SPEAKER_01: Yep.
+[00:28:21] SPEAKER_01: Yeah.
+[00:28:22] SPEAKER_01: So if we've put in for another special form
+[00:28:25] SPEAKER_01: on a button,
+[00:28:27] SPEAKER_01: then maybe they could be
+[00:28:28] SPEAKER_01: a different shape.
+[00:28:30] SPEAKER_01: Like we've got a cherry one.
+[00:28:32] SPEAKER_01: Maybe the other ones could be
+[00:28:34] SPEAKER_01: something else shaped.
+[00:28:36] SPEAKER_01: I don't know.
+[00:28:37] SPEAKER_01: That would be possible.
+[00:28:38] SPEAKER_01: As soon as it's cheaper to make them a different...
+[00:28:42] SPEAKER_01: As soon as we've got...
+[00:28:43] SPEAKER_01: We've made it a special form.
+[00:28:46] SPEAKER_01: And that would sort of maybe keep us
+[00:28:49] SPEAKER_01: close on the sort of
+[00:28:50] SPEAKER_01: fashion type one.
+[00:28:52] SPEAKER_01: And it would sort of keep it quite fancy as well.
+[00:28:55] SPEAKER_01: I don't know.
+[00:28:55] SPEAKER_00: You could argue you might do it once a year.
+[00:28:58] SPEAKER_00: You would change.
+[00:28:59] SPEAKER_00: Because at the moment you're making it a red apple.
+[00:29:02] SPEAKER_00: So next year you could make next year's
+[00:29:04] SPEAKER_00: model the same, but have it as a...
+[00:29:07] SPEAKER_00: Yeah.
+[00:29:08] SPEAKER_00: Yeah, whatever.
+[00:29:10] SPEAKER_00: A lemon lemon or something.
+[00:29:12] SPEAKER_01: Yeah, I mean the volume button could be lemon.
+[00:29:20] SPEAKER_01: So...
+[00:29:21] SPEAKER_01: Well, we've got rid of.
+[00:29:21] SPEAKER_01: We've got rid of the plastic.
+[00:29:25] SPEAKER_00: Yeah, the main thing we've changed
+[00:29:26] SPEAKER_00: really is the casing, isn't it?
+[00:29:28] SPEAKER_01: I think we've saved quite a bit
+[00:29:30] SPEAKER_01: because we've just got the push burn interface,
+[00:29:32] SPEAKER_01: which is quite mandatory.
+[00:29:33] SPEAKER_01: Yeah.
+[00:29:36] SPEAKER_01: So maybe in a sense not having that,
+[00:29:39] SPEAKER_01: maybe we've lost something
+[00:29:41] SPEAKER_01: on the innovation side.
+[00:29:44] SPEAKER_01: And it's precisely the most standard
+[00:29:47] SPEAKER_01: type of plastic.
+[00:29:48] SPEAKER_01: So I mean we've got rid of the rubber case
+[00:29:50] SPEAKER_01: but
+[00:29:52] SPEAKER_01: we've now sort of got
+[00:29:54] SPEAKER_01: an extra form and an extra colour
+[00:29:56] SPEAKER_01: for the buttons.
+[00:29:58] SPEAKER_01: So maybe in terms of sort of
+[00:30:00] SPEAKER_01: fanciness and fashionability
+[00:30:02] SPEAKER_01: we're pretty much the same.
+[00:30:04] SPEAKER_01: So we could maybe put two again
+[00:30:06] SPEAKER_01: on that.
+[00:30:09] SPEAKER_01: And anything else has stayed pretty much the same.
+[00:30:11] SPEAKER_00: Well, ease has certainly stayed.
+[00:30:13] SPEAKER_01: Yeah, because is there anything the special form
+[00:30:15] SPEAKER_01: makes it easier to...
+[00:30:17] SPEAKER_01: And what about the sort of innovation?
+[00:30:20] SPEAKER_01: Well, we've still got the kinetic energy.
+[00:30:23] SPEAKER_00: And the speech feature.
+[00:30:25] SPEAKER_01: Yeah, speech feature.
+[00:30:26] SPEAKER_01: And then the corporate identity.
+[00:30:29] SPEAKER_01: I think we've kind of just about the same
+[00:30:30] SPEAKER_01: as maybe we've lost.
+[00:30:33] SPEAKER_01: It's hard to tell how the rubber...
+[00:30:34] SPEAKER_00: How we play out.
+[00:30:37] SPEAKER_01: Yeah, whether that's
+[00:30:38] SPEAKER_01: considered to be sort of
+[00:30:42] SPEAKER_01: part of the corporate identity.
+[00:30:43] SPEAKER_01: I don't know.
+[00:30:45] SPEAKER_01: Maybe not.
+[00:30:46] SPEAKER_01: I think more of the features of the actual
+[00:30:49] SPEAKER_01: control would be more important
+[00:30:50] SPEAKER_01: maybe than the actual seconds.
+[00:30:55] SPEAKER_01: Either way, I think we've made
+[00:30:56] SPEAKER_01: it fairly close to what...
+[00:30:58] SPEAKER_01: Yeah, okay, but I mean...
+[00:30:59] SPEAKER_03: I don't think I'll be able to make it anymore.
+[00:31:02] SPEAKER_03: Apart from maybe
+[00:31:04] SPEAKER_03: doing the whole thing in the kind of light
+[00:31:06] SPEAKER_03: she would have put at the base.
+[00:31:10] SPEAKER_03: But then what colour would you make the arse?
+[00:31:14] SPEAKER_01: Is there just the logo?
+[00:31:16] SPEAKER_01: Maybe it's like air set design.
+[00:31:18] SPEAKER_00: Well, but you've got the company logo
+[00:31:20] SPEAKER_00: on there which would
+[00:31:21] SPEAKER_00: effectively be a stick-on badge.
+[00:31:23] SPEAKER_00: So in a sense, you're comparing the product
+[00:31:26] SPEAKER_00: without the company logo.
+[00:31:27] SPEAKER_00: But you've got the space for it
+[00:31:29] SPEAKER_00: to stick it on.
+[00:31:31] SPEAKER_01: What's the company colour?
+[00:31:32] SPEAKER_01: Did you get told that the company colour is on?
+[00:31:34] SPEAKER_01: I don't think so.
+[00:31:38] SPEAKER_00: But in the sense that
+[00:31:40] SPEAKER_00: as you saw with
+[00:31:41] SPEAKER_00: the Windows logo badge
+[00:31:43] SPEAKER_00: it doesn't really matter.
+[00:31:45] SPEAKER_00: There's virtually...
+[00:31:46] SPEAKER_00: the way that you frame
+[00:31:48] SPEAKER_00: the Windows badge on there
+[00:31:51] SPEAKER_00: it really doesn't matter
+[00:31:52] SPEAKER_00: what colour it is
+[00:31:54] SPEAKER_00: so long as our company's logo
+[00:31:56] SPEAKER_00: is framed in the same way
+[00:31:59] SPEAKER_00: as that with a black outline.
+[00:32:01] SPEAKER_00: In fact, they've got black and white
+[00:32:02] SPEAKER_00: or black and silver.
+[00:32:05] SPEAKER_00: So basically, even if you had
+[00:32:07] SPEAKER_00: a silver,
+[00:32:08] SPEAKER_00: the same colour of silver on your display
+[00:32:11] SPEAKER_00: because you've got effectively
+[00:32:12] SPEAKER_00: a double edging on the logo
+[00:32:15] SPEAKER_00: it means that it splits
+[00:32:16] SPEAKER_00: off what your logo is
+[00:32:18] SPEAKER_00: from the product.
+[00:32:21] SPEAKER_00: That's actually quite a sneaky way of doing it.
+[00:32:24] SPEAKER_01: Because you've got a set of
+[00:32:25] SPEAKER_01: got.2 to play with
+[00:32:27] SPEAKER_01: if you really wanted to.
+[00:32:28] SPEAKER_00: You could put in another colour.
+[00:32:30] SPEAKER_00: Well, in this one, you've actually got
+[00:32:32] SPEAKER_00: three colours of buttons.
+[00:32:33] SPEAKER_00: We decided that the blue ones were
+[00:32:36] SPEAKER_00: the standard colour.
+[00:32:39] SPEAKER_00: So you were talking about
+[00:32:41] SPEAKER_00: that
+[00:32:42] SPEAKER_00: we're assuming
+[00:32:43] SPEAKER_00: that all the buttons
+[00:32:45] SPEAKER_00: on the second panel
+[00:32:47] SPEAKER_00: the hidden away panel
+[00:32:49] SPEAKER_00: would all be standard.
+[00:32:52] SPEAKER_00: Which
+[00:32:55] SPEAKER_00: may or may not be the case.
+[00:32:57] SPEAKER_01: Should we save the .2
+[00:32:59] SPEAKER_01: for profitability then?
+[00:33:00] SPEAKER_00: Well, yeah, but
+[00:33:02] SPEAKER_00: was there not a button
+[00:33:04] SPEAKER_00: that you were thinking of
+[00:33:05] SPEAKER_00: on the other
+[00:33:08] SPEAKER_00: on the second
+[00:33:09] SPEAKER_00: page, as it were,
+[00:33:11] SPEAKER_00: that you were thinking of
+[00:33:13] SPEAKER_00: having as a different colour?
+[00:33:18] SPEAKER_03: It's more round blue.
+[00:33:21] SPEAKER_03: Maybe
+[00:33:24] SPEAKER_01: for the one they're going to see all the time
+[00:33:26] SPEAKER_01: we make it look good
+[00:33:28] SPEAKER_01: and fit the kind of idea of what they want
+[00:33:30] SPEAKER_01: and then for the more functional buttons
+[00:33:32] SPEAKER_01: they won't be much better.
+[00:33:34] SPEAKER_01: Because it's hidden away anyway.
+[00:33:37] SPEAKER_01: It's the sort of thing that
+[00:33:38] SPEAKER_01: you want to pick up the control end
+[00:33:40] SPEAKER_01: and just hit a button
+[00:33:41] SPEAKER_01: to change the channel or volume
+[00:33:43] SPEAKER_01: so if it's dead obvious then that's fine
+[00:33:46] SPEAKER_01: but if you're opening the panel
+[00:33:47] SPEAKER_01: and you're looking and you're tuning
+[00:33:48] SPEAKER_01: then you're paying a bit more attention
+[00:33:49] SPEAKER_01: so maybe sort of different colour buttons
+[00:33:52] SPEAKER_01: isn't so important.
+[00:33:55] SPEAKER_00: So we just add that to
+[00:33:57] SPEAKER_00: profitability in effect.
+[00:33:59] SPEAKER_01: We just drop the cost.
+[00:34:02] SPEAKER_00: Right, so we're meant to finish up in five minutes.
+[00:34:05] SPEAKER_01: Same sort of function
+[00:34:08] SPEAKER_01: criteria.
+[00:34:08] SPEAKER_01: It's alright.
+[00:34:22] SPEAKER_03: We lose a point on fashion for the three
+[00:34:24] SPEAKER_03: because we've lost the overalls mentioned.
+[00:34:28] SPEAKER_03: It doesn't seem right that it just hasn't changed at all.
+[00:34:31] SPEAKER_01: I think we said that
+[00:34:34] SPEAKER_01: because you got rid of the rubber
+[00:34:35] SPEAKER_01: we'd put an extra
+[00:34:37] SPEAKER_01: sort of root shape
+[00:34:39] SPEAKER_01: on one of the buttons.
+[00:34:41] SPEAKER_03: Can we decide what that was?
+[00:34:43] SPEAKER_03: With what it was?
+[00:34:44] SPEAKER_01: We could have lemon shaped ones
+[00:34:46] SPEAKER_01: for the volume ones also.
+[00:34:50] SPEAKER_01: I had an idea.
+[00:34:52] SPEAKER_00: You have to have a rubber case though
+[00:35:07] SPEAKER_00: for rubber buttons
+[00:35:08] SPEAKER_01: or was it the way around?
+[00:35:10] SPEAKER_01: You had the rubber, you had the rubber case.
+[00:35:13] SPEAKER_00: So we're okay this way round
+[00:35:19] SPEAKER_00: until the design team
+[00:35:20] SPEAKER_00: comes in and says,
+[00:35:21] SPEAKER_00: but you are on the design team.
+[00:35:24] SPEAKER_00: We say it's fine.
+[00:35:52] SPEAKER_00: So what bit are we on to?
+[00:36:01] SPEAKER_03: If that's a cherry on apple
+[00:36:02] SPEAKER_03: we would decide against the apple
+[00:36:04] SPEAKER_03: because of Apple Mac.
+[00:36:06] SPEAKER_00: Oh, right.
+[00:36:09] SPEAKER_00: Okay.
+[00:36:10] SPEAKER_01: Just in case we get that 0.2 for losses.
+[00:36:22] SPEAKER_02: Oh, right.
+[00:36:55] SPEAKER_01: One for all of them.
+[00:36:57] SPEAKER_01: But it really has to fit into the budget
+[00:36:59] SPEAKER_01: so I guess
+[00:37:01] SPEAKER_01: we just have to adjust things
+[00:37:02] SPEAKER_01: to get it in there.
+[00:37:06] SPEAKER_01: Which is fair enough.
+[00:37:07] SPEAKER_01: And we seem to madly sum from each criteria.
+[00:37:11] SPEAKER_01: Yeah.
+[00:37:11] SPEAKER_01: We haven't completely left anything out.
+[00:37:13] SPEAKER_01: Yeah, I think.
+[00:37:16] SPEAKER_01: That's a noble product which has to be quite cheap.
+[00:37:21] SPEAKER_02: So do we have anything else?
+[00:37:35] SPEAKER_02: What's on the agenda?
+[00:38:23] SPEAKER_02: Right.
+[00:38:23] SPEAKER_02: Okay.
+[00:38:28] SPEAKER_00: So we've done
+[00:38:32] SPEAKER_00: the finance bit
+[00:38:34] SPEAKER_00: and the Excel project
+[00:38:36] SPEAKER_00: and we've done the redesign.
+[00:38:37] SPEAKER_00: So we're now on to project process
+[00:38:41] SPEAKER_00: satisfaction with
+[00:38:42] SPEAKER_00: for example,
+[00:38:42] SPEAKER_00: room for creativity, leadership, teamwork
+[00:38:45] SPEAKER_00: means et cetera, whiteboard, digital plans et cetera.
+[00:38:48] SPEAKER_00: So we're actually now
+[00:38:50] SPEAKER_00: in a sense
+[00:38:51] SPEAKER_00: on to the evaluation of the course
+[00:38:53] SPEAKER_00: rather than the evaluation of the project
+[00:38:55] SPEAKER_00: is my understanding of it.
+[00:38:59] SPEAKER_00: So what did you
+[00:39:00] SPEAKER_00: and remembering that nobody's sister
+[00:39:02] SPEAKER_00: with a curtain.
+[00:39:06] SPEAKER_00: So
+[00:39:15] SPEAKER_00: so suppose the easiest way
+[00:39:20] SPEAKER_00: of doing it is to put some notes down
+[00:39:23] SPEAKER_00: which I will do.
+[00:39:26] SPEAKER_00: Okay.
+[00:39:27] SPEAKER_00: So
+[00:39:28] SPEAKER_00: I think I have to
+[00:39:30] SPEAKER_00: finish that page.
+[00:39:32] SPEAKER_00: Right. Okay. So
+[00:39:42] SPEAKER_00: from the devaluation.
+[00:39:43] SPEAKER_00: So creativity
+[00:39:49] SPEAKER_00: do you feel you've got a chance to express
+[00:39:53] SPEAKER_00: yourselves well enough?
+[00:39:55] SPEAKER_00: Yeah.
+[00:39:57] SPEAKER_01: I thought some of the divisions
+[00:39:59] SPEAKER_01: between sort of the individual meetings
+[00:40:01] SPEAKER_01: were a bit arbitrary.
+[00:40:04] SPEAKER_00: Individual meetings
+[00:40:05] SPEAKER_00: how do you mean? Yeah.
+[00:40:07] SPEAKER_01: Well we were finding out various things
+[00:40:09] SPEAKER_01: in
+[00:40:11] SPEAKER_01: on your own. In between the meetings
+[00:40:13] SPEAKER_01: they didn't
+[00:40:15] SPEAKER_01: the one meeting didn't always follow on for the other one
+[00:40:17] SPEAKER_01: you know sort of
+[00:40:19] SPEAKER_01: things thrown in at the second meeting
+[00:40:21] SPEAKER_01: where you know
+[00:40:22] SPEAKER_01: you'd looked at the remote controls and seen the
+[00:40:25] SPEAKER_01: coveness part in the first one you'd also looked
+[00:40:27] SPEAKER_01: at some remote controls and looked at the buttons
+[00:40:30] SPEAKER_01: and I don't understand why it would be
+[00:40:32] SPEAKER_01: in separate meetings that you'd do that
+[00:40:34] SPEAKER_01: you know you'd sort of
+[00:40:35] SPEAKER_01: you'd probably present it at one or something like that.
+[00:40:38] SPEAKER_00: Well the only thing
+[00:40:40] SPEAKER_00: you find is in a manufacturing process
+[00:40:42] SPEAKER_00: you would normally you go to a meeting
+[00:40:44] SPEAKER_00: you'd say right you do this you do that you do that
+[00:40:46] SPEAKER_00: then you go away
+[00:40:48] SPEAKER_00: you find out information
+[00:40:49] SPEAKER_00: you then come back you then discuss it
+[00:40:51] SPEAKER_00: you then go and change things around
+[00:40:53] SPEAKER_00: and then go back so
+[00:40:55] SPEAKER_01: you'd be going out
+[00:40:56] SPEAKER_01: finding more information
+[00:40:57] SPEAKER_00: this time you're really getting from a database
+[00:41:00] SPEAKER_00: or so it's not
+[00:41:02] SPEAKER_00: anyway so what do you want to
+[00:41:04] SPEAKER_00: put down
+[00:41:06] SPEAKER_00: I've put seemed okay creativity seemed okay
+[00:41:10] SPEAKER_00: flow
+[00:41:12] SPEAKER_00: of information
+[00:41:18] SPEAKER_00: on any given subject
+[00:41:21] SPEAKER_00: given
+[00:41:24] SPEAKER_00: subject
+[00:41:26] SPEAKER_00: sometimes disjointed
+[00:41:27] SPEAKER_01: yeah
+[00:41:28] SPEAKER_03: a slightly more creative project
+[00:41:34] SPEAKER_03: when a remote control
+[00:41:35] SPEAKER_03: isn't the most
+[00:41:38] SPEAKER_01: yeah the thing itself
+[00:41:40] SPEAKER_03: I can't think of a better example
+[00:41:44] SPEAKER_00: could have used
+[00:41:46] SPEAKER_00: a
+[00:41:48] SPEAKER_00: different
+[00:41:52] SPEAKER_00: example
+[00:41:54] SPEAKER_00: to increase
+[00:41:56] SPEAKER_01: yeah
+[00:41:57] SPEAKER_00: creativity
+[00:41:58] SPEAKER_00: just
+[00:42:01] SPEAKER_00: creativity
+[00:42:02] SPEAKER_01: something to kind of
+[00:42:03] SPEAKER_00: you have to do it within a set time frame
+[00:42:06] SPEAKER_00: as the other thing so
+[00:42:08] SPEAKER_01: I always think like it's a bit restrictive
+[00:42:10] SPEAKER_01: just to say that you have to design a television remote control
+[00:42:13] SPEAKER_01: in a way
+[00:42:14] SPEAKER_01: I mean it depends what sort of business you're in I guess
+[00:42:16] SPEAKER_01: I mean this one seems to be one
+[00:42:18] SPEAKER_01: on the website it looks like it's quite innovative
+[00:42:20] SPEAKER_01: but we're coming out with some
+[00:42:22] SPEAKER_01: bucket-shot product on
+[00:42:24] SPEAKER_01: you know
+[00:42:24] SPEAKER_01: that's just one of the things
+[00:42:26] SPEAKER_01: like a range of products
+[00:42:34] SPEAKER_00: but the other thing is that
+[00:42:36] SPEAKER_00: I mean they're I'm gazing
+[00:42:38] SPEAKER_00: that they're trying to use this
+[00:42:42] SPEAKER_00: software
+[00:42:42] SPEAKER_00: to
+[00:42:45] SPEAKER_00: demonstrate
+[00:42:46] SPEAKER_00: how you could
+[00:42:48] SPEAKER_00: do a project I mean my wife at the moment
+[00:42:51] SPEAKER_00: for instance is
+[00:42:53] SPEAKER_00: acting as a computer
+[00:42:56] SPEAKER_00: for
+[00:42:58] SPEAKER_00: normally you got a problem so you go to your tutor
+[00:43:00] SPEAKER_00: and find out
+[00:43:02] SPEAKER_00: information to see how to get it fixed
+[00:43:04] SPEAKER_00: so what she's doing is she's
+[00:43:07] SPEAKER_00: having to spend
+[00:43:08] SPEAKER_00: a day
+[00:43:09] SPEAKER_00: at the computer terminal at one end
+[00:43:12] SPEAKER_00: so that any student that comes along
+[00:43:14] SPEAKER_00: can ask whatever
+[00:43:16] SPEAKER_00: question
+[00:43:17] SPEAKER_00: and then you are the idea is that
+[00:43:20] SPEAKER_00: whichever
+[00:43:22] SPEAKER_00: persons at the other end
+[00:43:24] SPEAKER_00: can point them in the right direction
+[00:43:26] SPEAKER_00: show them where to either
+[00:43:28] SPEAKER_00: give them directly give them help
+[00:43:29] SPEAKER_00: or secondly point them in the right direction
+[00:43:32] SPEAKER_00: either at the library or
+[00:43:35] SPEAKER_00: or come back
+[00:43:36] SPEAKER_00: or go and see job logs or whatever
+[00:43:38] SPEAKER_00: so
+[00:43:40] SPEAKER_00: and that was a project
+[00:43:41] SPEAKER_00: I suspect similar to this
+[00:43:44] SPEAKER_00: because they were
+[00:43:46] SPEAKER_00: actually trying to debug the
+[00:43:47] SPEAKER_00: computer software
+[00:43:49] SPEAKER_00: to enable
+[00:43:50] SPEAKER_00: to enable it to work
+[00:43:53] SPEAKER_00: and of course you had
+[00:43:55] SPEAKER_00: machine crashing and
+[00:43:56] SPEAKER_00: various things going wrong
+[00:43:59] SPEAKER_00: so
+[00:44:01] SPEAKER_00: alright so we've got
+[00:44:02] SPEAKER_01: I mean if you look at their products on their website here
+[00:44:07] SPEAKER_01: real reaction
+[00:44:08] SPEAKER_01: it's all pretty high tech
+[00:44:10] SPEAKER_01: cutting edge
+[00:44:11] SPEAKER_00: new ideas found did we find anything
+[00:44:14] SPEAKER_00: new
+[00:44:20] SPEAKER_00: leadership
+[00:44:20] SPEAKER_00: teamwork
+[00:44:32] SPEAKER_00: you've got voice recognition
+[00:44:34] SPEAKER_00: computers that's not
+[00:44:35] SPEAKER_00: remote control
+[00:44:37] SPEAKER_03: what's a different application
+[00:44:39] SPEAKER_03: okay
+[00:44:44] SPEAKER_00: so how do you reckon teamwork went
+[00:44:58] SPEAKER_00: to
+[00:45:01] SPEAKER_00: reason
+[00:45:03] SPEAKER_00: well
+[00:45:05] SPEAKER_01: okay
+[00:45:06] SPEAKER_01: I don't think the budget
+[00:45:11] SPEAKER_01: allowed us to do anything
+[00:45:12] SPEAKER_01: bit arbitrary
+[00:45:13] SPEAKER_01: I just don't think it fitted
+[00:45:16] SPEAKER_01: with the rest of their products
+[00:45:17] SPEAKER_01: I've got all these
+[00:45:19] SPEAKER_01: high definition
+[00:45:22] SPEAKER_01: dbd
+[00:45:24] SPEAKER_01: portable 7 inch
+[00:45:27] SPEAKER_01: lightweight
+[00:45:28] SPEAKER_01: computer screens
+[00:45:30] SPEAKER_01: one cheap remote control
+[00:45:36] SPEAKER_00: we're meant to comment on leadership
+[00:45:38] SPEAKER_00: and it means
+[00:45:39] SPEAKER_00: e.g. whiteboard digital pens etc
+[00:45:42] SPEAKER_00: and new
+[00:45:45] SPEAKER_00: new ideas found was the other thing
+[00:45:48] SPEAKER_03: well it's fairly common on leadership
+[00:45:54] SPEAKER_03: because we were the project manager
+[00:45:56] SPEAKER_03: so our experience of leadership
+[00:46:00] SPEAKER_03: wasn't really
+[00:46:00] SPEAKER_03: as much as yours
+[00:46:05] SPEAKER_03: no
+[00:46:05] SPEAKER_01: and much more
+[00:46:07] SPEAKER_01: but
+[00:46:11] SPEAKER_00: I certainly didn't get this
+[00:46:14] SPEAKER_00: computer to work as well
+[00:46:15] SPEAKER_00: as I would have liked
+[00:46:17] SPEAKER_00: however
+[00:46:20] SPEAKER_00: right
+[00:46:21] SPEAKER_00: means so whiteboard
+[00:46:22] SPEAKER_00: really it's equipment
+[00:46:25] SPEAKER_00: yeah
+[00:46:26] SPEAKER_00: it worked
+[00:46:29] SPEAKER_01: computers could be a bit difficult
+[00:46:31] SPEAKER_01: at times
+[00:46:32] SPEAKER_03: I'm not sure I see the value in these
+[00:46:39] SPEAKER_03: they record what you're writing
+[00:46:41] SPEAKER_03: and then what do you do with it
+[00:46:43] SPEAKER_03: where do you get the recording
+[00:46:44] SPEAKER_03: do you plug in the computer
+[00:46:47] SPEAKER_01: there's a little
+[00:46:49] SPEAKER_01: there's not just for us
+[00:46:51] SPEAKER_01: there's a little chip
+[00:46:53] SPEAKER_01: I think you must plug it into something
+[00:46:55] SPEAKER_01: and produce
+[00:46:56] SPEAKER_03: a video of it
+[00:46:58] SPEAKER_01: I don't know
+[00:46:59] SPEAKER_01: whether it just produces a big image of everything you've written
+[00:47:02] SPEAKER_01: or something
+[00:47:02] SPEAKER_00: new ideas found so one or two
+[00:47:06] SPEAKER_01: yeah
+[00:47:08] SPEAKER_01: kinetic powered remote control
+[00:47:10] SPEAKER_01: what was it
+[00:47:13] SPEAKER_01: the one
+[00:47:14] SPEAKER_01: voice
+[00:47:15] SPEAKER_01: yeah
+[00:47:31] SPEAKER_00: voice activated
+[00:47:34] SPEAKER_01: voice recognition
+[00:47:36] SPEAKER_01: recognition
+[00:47:46] SPEAKER_01: so
+[00:47:51] SPEAKER_00: are the costs within budget yes
+[00:47:53] SPEAKER_00: is the project evaluated
+[00:47:55] SPEAKER_00: yes
+[00:47:56] SPEAKER_00: don't forget to complete the final question
+[00:47:58] SPEAKER_00: in the summary then the celebration
+[00:48:02] SPEAKER_01: that's good sir
+[00:48:05] SPEAKER_01: I think
+[00:48:06] SPEAKER_01: we've got two questionnaires
+[00:48:07] SPEAKER_01: and a report on the last meeting
+[00:48:09] SPEAKER_00: I tried to save this last time
+[00:48:21] SPEAKER_00: at 12.3 and it doesn't seem
+[00:48:23] SPEAKER_00: to have saved anywhere
+[00:48:24] SPEAKER_00: mind you the figure last time
+[00:48:27] SPEAKER_00: was different but it should be
+[00:48:31] SPEAKER_00: posted

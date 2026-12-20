@@ -1,0 +1,401 @@
+[00:00:14] SPEAKER_00: Hi.
+[00:00:15] SPEAKER_00: Hello.
+[00:00:17] SPEAKER_00: Good morning.
+[00:00:42] SPEAKER_00: Good morning.
+[00:00:43] SPEAKER_00: Good morning.
+[00:00:44] SPEAKER_01: Before I start with the meeting, I have a few things to tell you about the setting we're in,
+[00:00:50] SPEAKER_01: because we're being watched by Big Brother.
+[00:00:54] SPEAKER_02: By Big Brother?
+[00:00:56] SPEAKER_02: Yeah.
+[00:00:57] SPEAKER_02: Okay.
+[00:00:58] SPEAKER_01: These are cameras, so are these.
+[00:01:02] SPEAKER_01: This thing that looks like a pie are actually all microphones.
+[00:01:07] SPEAKER_01: Okay.
+[00:01:07] SPEAKER_01: So you must be careful with all this.
+[00:01:11] SPEAKER_01: And as I can see, you have placed your laptops exactly on the place where it must be.
+[00:01:17] SPEAKER_01: And that has to do with the camera setting, so we don't have our laptops in front of the cameras.
+[00:01:22] SPEAKER_01: Of our faces.
+[00:01:24] SPEAKER_01: And indeed, so they can see our faces.
+[00:01:28] SPEAKER_01: Okay.
+[00:01:45] SPEAKER_01: Welcome at the kickoff meeting.
+[00:01:48] SPEAKER_01: My name is Danny Wolves.
+[00:01:51] SPEAKER_01: This is the agenda for today.
+[00:01:53] SPEAKER_01: First, a little opening.
+[00:01:55] SPEAKER_01: I will introduce myself, and I think it's very good to introduce yourself.
+[00:02:02] SPEAKER_01: Then a little bit of acquaintance, acquaintance to ourselves, so we get to know each other.
+[00:02:09] SPEAKER_01: That will be done with a tool training from these two smart boards.
+[00:02:14] SPEAKER_01: Then the project plan, what we're going to do, and how we're going to do it.
+[00:02:17] SPEAKER_01: And discussion about that in a little closing at the end.
+[00:02:22] SPEAKER_01: Okay.
+[00:02:23] SPEAKER_01: My name is Danny Wolves.
+[00:02:25] SPEAKER_01: I'm the project manager.
+[00:02:27] SPEAKER_01: What's your name?
+[00:02:28] SPEAKER_01: I'm Iroen Topps.
+[00:02:29] SPEAKER_01: I'm the user interface designer.
+[00:02:30] SPEAKER_01: User interface?
+[00:02:32] SPEAKER_03: My name is Jan van Vuren.
+[00:02:34] SPEAKER_03: I'm the industrial designer.
+[00:02:36] SPEAKER_03: Industrial.
+[00:02:37] SPEAKER_02: I'm Tim Van Die.
+[00:02:39] SPEAKER_02: My function is a marketing expert.
+[00:02:42] SPEAKER_02: Okay.
+[00:02:42] SPEAKER_02: Thank you.
+[00:02:44] SPEAKER_01: First, a little about the project aim.
+[00:02:46] SPEAKER_01: The aim is to make a new remote control.
+[00:02:50] SPEAKER_01: Maybe you have read the website.
+[00:02:53] SPEAKER_01: It's a very ambitious company.
+[00:02:59] SPEAKER_01: They want to do something else.
+[00:03:01] SPEAKER_01: So there must be a new remote control.
+[00:03:04] SPEAKER_01: First of all, it must be original and trendy.
+[00:03:08] SPEAKER_01: It's two things really close to each other.
+[00:03:11] SPEAKER_01: But at the same time, user friendly.
+[00:03:15] SPEAKER_01: That's very important for them.
+[00:03:20] SPEAKER_01: There are three stages.
+[00:03:21] SPEAKER_01: There's functional design.
+[00:03:23] SPEAKER_01: So what are we going to do?
+[00:03:26] SPEAKER_01: What are we going to make kind of functions in the remote?
+[00:03:32] SPEAKER_01: And why are we going to do it?
+[00:03:34] SPEAKER_01: Then the conceptual design.
+[00:03:35] SPEAKER_01: How are we going to do it?
+[00:03:37] SPEAKER_01: And that's really global.
+[00:03:41] SPEAKER_01: Because at the detailed design, how part two.
+[00:03:45] SPEAKER_01: We go to dig in really about how the technical,
+[00:03:50] SPEAKER_01: if it's possible, technical wise.
+[00:03:54] SPEAKER_01: Each stage is broken up into two stages.
+[00:04:02] SPEAKER_01: Individual work and a meeting.
+[00:04:04] SPEAKER_01: So it's very straightforward.
+[00:04:08] SPEAKER_01: Okay, the tool training.
+[00:04:09] SPEAKER_01: We have two smart boards.
+[00:04:11] SPEAKER_01: This one is for the presentations.
+[00:04:14] SPEAKER_01: The PowerPoint presentations or word presentation.
+[00:04:17] SPEAKER_01: Whatever you have.
+[00:04:20] SPEAKER_01: And this is only for drawing.
+[00:04:24] SPEAKER_01: So we must let it stand on this program.
+[00:04:29] SPEAKER_01: This is called a smart board thing.
+[00:04:33] SPEAKER_01: It speaks for itself.
+[00:04:34] SPEAKER_01: Yeah, it speaks for itself.
+[00:04:37] SPEAKER_01: And as you may have heard the documents in the shared folder
+[00:04:41] SPEAKER_01: can be showed on this screen.
+[00:04:44] SPEAKER_01: Not in my documents.
+[00:04:45] SPEAKER_01: So if you want to show something, put it in the shared folder.
+[00:04:52] SPEAKER_01: This is also very straightforward with the save, the print, the undo,
+[00:04:56] SPEAKER_01: the blank, the select, the pen.
+[00:04:58] SPEAKER_01: Well, I'm not going to explain it all
+[00:05:00] SPEAKER_01: because I think you know how it works.
+[00:05:04] SPEAKER_01: We must not forget everything we draw on here
+[00:05:09] SPEAKER_01: almost be saved.
+[00:05:11] SPEAKER_01: We may not delete anything.
+[00:05:13] SPEAKER_01: So if you have drawn something, save it.
+[00:05:16] SPEAKER_01: Never delete it.
+[00:05:17] SPEAKER_01: That's a very important thing.
+[00:05:21] SPEAKER_01: Okay.
+[00:05:23] SPEAKER_01: A little kind of exercise to know each other.
+[00:05:29] SPEAKER_01: At the whiteboard on the left.
+[00:05:33] SPEAKER_01: Every one of us must draw our favorite animal
+[00:05:38] SPEAKER_01: and tell us why we had chosen that animal.
+[00:05:44] SPEAKER_01: Important is that we use different colors
+[00:05:47] SPEAKER_01: and different pen widths.
+[00:05:51] SPEAKER_01: I have a question.
+[00:05:54] SPEAKER_02: This exercise, did the company board tell you to do it
+[00:05:59] SPEAKER_02: or did you just make it up yourself?
+[00:06:01] SPEAKER_02: No, no, no.
+[00:06:03] SPEAKER_01: It's part of the internet.
+[00:06:06] SPEAKER_01: Because we really don't know each other
+[00:06:08] SPEAKER_01: and it's kind of new.
+[00:06:09] SPEAKER_01: So getting used to each other we can have a little fun
+[00:06:13] SPEAKER_01: and before we dig in really to the hard stuff.
+[00:06:16] SPEAKER_01: That kind of thing.
+[00:06:17] SPEAKER_01: Would you start with drawing your favorite animal?
+[00:06:20] SPEAKER_02: I don't know really how it works.
+[00:06:23] SPEAKER_02: Maybe you can show us first.
+[00:06:26] SPEAKER_01: Drawing goes with this thing.
+[00:06:29] SPEAKER_01: Do not touch your hand on this little thingy here.
+[00:06:32] SPEAKER_01: That's important.
+[00:06:34] SPEAKER_01: All it's like this.
+[00:06:36] SPEAKER_02: You get electrocuted.
+[00:06:37] SPEAKER_01: Yeah, kind of.
+[00:06:43] SPEAKER_01: You must push a little good.
+[00:06:47] SPEAKER_01: Wait a few seconds.
+[00:06:49] SPEAKER_01: It's not fully real time so watch it.
+[00:07:01] SPEAKER_01: I'm going to paint in red.
+[00:07:06] SPEAKER_01: Oh, that's the background color.
+[00:07:11] SPEAKER_01: Well, undo.
+[00:07:15] SPEAKER_01: One minute please.
+[00:07:41] SPEAKER_01: That's the one.
+[00:07:49] SPEAKER_01: Okay, my favorite animal.
+[00:07:57] SPEAKER_02: It's like Pictionary.
+[00:08:00] SPEAKER_01: Yeah, you can guess what it is.
+[00:08:01] SPEAKER_02: The one who says first gets a raise.
+[00:08:06] SPEAKER_01: May I paint next?
+[00:08:14] SPEAKER_02: It's a pork?
+[00:08:16] SPEAKER_01: No, it's not an orc.
+[00:08:19] SPEAKER_01: You don't see it at the years?
+[00:08:22] SPEAKER_02: No, I have it at home.
+[00:08:26] SPEAKER_01: You have an orc at home.
+[00:08:27] SPEAKER_01: Very artistic.
+[00:08:29] SPEAKER_01: Thank you.
+[00:08:32] SPEAKER_01: So it's a cat.
+[00:08:34] SPEAKER_02: What's it called?
+[00:08:36] SPEAKER_02: Simba.
+[00:08:37] SPEAKER_01: Because we have a cat at home and he's called Simba.
+[00:08:40] SPEAKER_01: Because he looks like the lion from the Lion King.
+[00:08:44] SPEAKER_01: So we have some kind of cool to name it after the lion.
+[00:08:59] SPEAKER_01: He's happy with us.
+[00:09:02] SPEAKER_01: He's smiling.
+[00:09:05] SPEAKER_01: He does have a body here.
+[00:09:07] SPEAKER_01: No, only the face because we have 25 minutes.
+[00:09:10] SPEAKER_02: So we have to speed up.
+[00:09:15] SPEAKER_02: Remember you use different colors and different pen widths.
+[00:09:21] SPEAKER_01: Okay, who wants to go next?
+[00:09:27] SPEAKER_01: So choose a color, choose a pen width.
+[00:09:31] SPEAKER_01: You don't have to change the color on the pen width.
+[00:09:33] SPEAKER_01: Save it.
+[00:09:34] SPEAKER_02: You have to save it.
+[00:09:36] SPEAKER_02: Save it, okay.
+[00:09:38] SPEAKER_02: I've done it.
+[00:09:38] SPEAKER_02: Nope.
+[00:09:43] SPEAKER_01: You have to push hard on the pen?
+[00:09:52] SPEAKER_01: Wow.
+[00:09:54] SPEAKER_01: Not really.
+[00:09:57] SPEAKER_02: That one?
+[00:10:09] SPEAKER_02: Yeah?
+[00:10:12] SPEAKER_02: Okay.
+[00:10:17] SPEAKER_02: Open.
+[00:10:19] SPEAKER_02: Which one is it?
+[00:10:25] SPEAKER_02: Smartboard?
+[00:10:26] SPEAKER_02: Okay.
+[00:10:27] SPEAKER_02: And now?
+[00:10:38] SPEAKER_02: Okay, thanks.
+[00:10:40] SPEAKER_02: Okay, I have to speed up.
+[00:10:46] SPEAKER_02: Yeah, it's fine.
+[00:10:50] SPEAKER_03: By the way, why was your cat red?
+[00:10:52] SPEAKER_01: Because my cat is red.
+[00:10:54] SPEAKER_01: And I've red hair.
+[00:10:57] SPEAKER_01: Must be red.
+[00:10:59] SPEAKER_01: It's a frog.
+[00:11:01] SPEAKER_01: That's a turtle.
+[00:11:04] SPEAKER_01: It's an apple.
+[00:11:07] SPEAKER_02: Not an apple.
+[00:11:09] SPEAKER_03: Must be a dog.
+[00:11:11] SPEAKER_03: A dog.
+[00:11:21] SPEAKER_02: Something like this.
+[00:11:23] SPEAKER_03: Oh, it is a turtle.
+[00:11:32] SPEAKER_01: Why a turtle, Tim?
+[00:11:36] SPEAKER_02: Because we're like teenage mutant heroes.
+[00:11:40] SPEAKER_01: You watched it a lot.
+[00:11:42] SPEAKER_01: You watched it a lot.
+[00:11:44] SPEAKER_01: It's inside the shell, you'll be finished soon.
+[00:11:48] SPEAKER_01: It's a scared turtle.
+[00:11:50] SPEAKER_01: No, no, no.
+[00:11:51] SPEAKER_01: It's coming out.
+[00:12:11] SPEAKER_01: Okay, thank you.
+[00:12:14] SPEAKER_02: I'm very artistic.
+[00:12:17] SPEAKER_01: You want to go next?
+[00:12:19] SPEAKER_01: Yes.
+[00:12:20] SPEAKER_01: Thank you.
+[00:12:25] SPEAKER_01: There you go.
+[00:12:33] SPEAKER_01: How did it work?
+[00:12:35] SPEAKER_01: Form it.
+[00:12:36] SPEAKER_01: Then you have the current color.
+[00:12:39] SPEAKER_01: You can change.
+[00:12:41] SPEAKER_01: So, red or green.
+[00:12:44] SPEAKER_01: And line width.
+[00:12:47] SPEAKER_01: I had five Tim at some kind of line width.
+[00:12:52] SPEAKER_02: The big lines were like nine.
+[00:12:56] SPEAKER_01: Okay, it's a dog.
+[00:12:58] SPEAKER_01: Well, very good.
+[00:12:59] SPEAKER_01: I just thought I'd pick the easiest one.
+[00:13:03] SPEAKER_01: Why a dog? You have a dog at home?
+[00:13:04] SPEAKER_01: Well, we had a dog.
+[00:13:05] SPEAKER_01: A few years ago.
+[00:13:07] SPEAKER_01: When it died, we didn't get a new one.
+[00:13:11] SPEAKER_02: It's pretty good.
+[00:13:14] SPEAKER_01: We have an artistic
+[00:13:16] SPEAKER_01: in our middle.
+[00:13:18] SPEAKER_02: An artist.
+[00:13:21] SPEAKER_01: A graphical user designer.
+[00:13:25] SPEAKER_02: Thank you.
+[00:13:27] SPEAKER_02: I picked the wrong function.
+[00:13:30] SPEAKER_02: Wrong job.
+[00:13:32] SPEAKER_02: Oh.
+[00:13:34] SPEAKER_02: No.
+[00:13:35] SPEAKER_02: It worked.
+[00:13:35] SPEAKER_01: So I think you can see it's a really easy program to use.
+[00:13:45] SPEAKER_01: Not difficult at all.
+[00:13:53] SPEAKER_01: Okay, thank you.
+[00:13:55] SPEAKER_02: That's enough, thanks.
+[00:13:57] SPEAKER_02: Yeah, sure.
+[00:13:58] SPEAKER_02: The last one.
+[00:14:04] SPEAKER_02: I wonder.
+[00:14:05] SPEAKER_01: Yeah, after a cat, a turtle and a dog.
+[00:14:11] SPEAKER_01: I think it's going to draw an elephant.
+[00:14:13] SPEAKER_03: I figure it should do something like that.
+[00:14:16] SPEAKER_03: But I'm going to do something much more difficult.
+[00:14:19] SPEAKER_03: Uh-oh.
+[00:14:20] SPEAKER_01: He is the artistic way.
+[00:14:24] SPEAKER_02: I'm going to design a remote control animal.
+[00:14:29] SPEAKER_02: Exactly.
+[00:14:33] SPEAKER_02: Sorry.
+[00:14:38] SPEAKER_01: With the interface, it might be easier to draw here.
+[00:14:41] SPEAKER_01: Yeah.
+[00:14:46] SPEAKER_02: That might be easier.
+[00:14:48] SPEAKER_02: But at the other hand,
+[00:14:51] SPEAKER_02: a pen like that is easy to hold in your hand.
+[00:14:55] SPEAKER_02: Yeah.
+[00:14:56] SPEAKER_02: I think it's easier to draw.
+[00:14:58] SPEAKER_02: With a pen and with a mouse.
+[00:15:01] SPEAKER_01: Yeah, I mean like here.
+[00:15:03] SPEAKER_01: Drawing.
+[00:15:04] SPEAKER_01: Oh, okay.
+[00:15:06] SPEAKER_02: With this paper, it's too expensive.
+[00:15:09] SPEAKER_02: Is it a rabbit?
+[00:15:11] SPEAKER_02: Yes.
+[00:15:12] SPEAKER_01: Do you have a rabbit at home?
+[00:15:14] SPEAKER_01: No.
+[00:15:14] SPEAKER_02: Is a rabbit with broken legs?
+[00:15:17] SPEAKER_02: No.
+[00:15:19] SPEAKER_01: It's the white rabbit from the Matrix.
+[00:15:20] SPEAKER_03: Yeah, exactly.
+[00:15:27] SPEAKER_01: He said a little bit of stone there.
+[00:15:31] SPEAKER_03: I think this is a pretty good impression of a rabbit.
+[00:15:35] SPEAKER_03: Yeah.
+[00:15:36] SPEAKER_02: It will do.
+[00:15:38] SPEAKER_02: Okay.
+[00:15:39] SPEAKER_01: Finishing touch and then we go further.
+[00:15:44] SPEAKER_01: Project manager.
+[00:15:46] SPEAKER_02: With a spingo, just counting the time.
+[00:15:51] SPEAKER_02: Yeah, a little.
+[00:15:52] SPEAKER_02: Okay.
+[00:15:56] SPEAKER_02: Let's go on then.
+[00:16:01] SPEAKER_01: Well, I think the dog is the most...
+[00:16:03] SPEAKER_03: I figured a rabbit was actually the most impressive.
+[00:16:07] SPEAKER_01: Don't choose for yourself.
+[00:16:09] SPEAKER_01: Okay, now we're going to dig into the serious stuff.
+[00:16:16] SPEAKER_01: The selling price for the remote will be 25 euro
+[00:16:19] SPEAKER_01: and the production cost may not be more than 20 and a half euro.
+[00:16:25] SPEAKER_01: So from my point of view, I don't think it's going to be
+[00:16:29] SPEAKER_01: a very, very high definition, ultra-modern kind of remote
+[00:16:36] SPEAKER_01: for 12 and a half euro.
+[00:16:41] SPEAKER_01: The profit we must make with the new remote is 50 million euro.
+[00:16:49] SPEAKER_01: So that's a lot.
+[00:16:49] SPEAKER_01: We have to sell a lot of...
+[00:16:51] SPEAKER_02: Like how much?
+[00:16:52] SPEAKER_01: 100 million remotes?
+[00:16:54] SPEAKER_01: I think when the selling price is 25.
+[00:16:58] SPEAKER_01: 20 million?
+[00:16:59] SPEAKER_01: 2 million remotes.
+[00:17:02] SPEAKER_01: But our marketing rate is international.
+[00:17:06] SPEAKER_01: So we have virtually the whole world we can sell our remotes to.
+[00:17:12] SPEAKER_01: At least that countries which have a television.
+[00:17:21] SPEAKER_01: So now it's time for us to discuss a little things.
+[00:17:27] SPEAKER_01: You can think about experience with remote control yourself at home.
+[00:17:32] SPEAKER_01: But you think might be a useful new future.
+[00:17:36] SPEAKER_01: What can distinguish our new trendy remote control from all the others?
+[00:17:45] SPEAKER_01: So let's discuss a little.
+[00:17:47] SPEAKER_01: I'm going to join you at the table.
+[00:17:52] SPEAKER_01: Well, what's the most important thing at remote control?
+[00:17:57] SPEAKER_01: Well, I think the most important thing of remote control is that you can switch channels.
+[00:18:03] SPEAKER_01: And my opinion is you should keep it as basic as possible.
+[00:18:07] SPEAKER_01: So not a remote control which can be used for television and DVD and radio and just only...
+[00:18:17] SPEAKER_02: I think so. But I have some points. Can I show them on the big screen?
+[00:18:22] SPEAKER_01: If you have them on...
+[00:18:24] SPEAKER_02: Yeah, I can fine.
+[00:18:26] SPEAKER_01: Okay. In case you wanted.
+[00:18:41] SPEAKER_01: This is that kind of fly between the...
+[00:18:46] SPEAKER_01: Screen?
+[00:18:48] SPEAKER_01: Is it possible to open pen drawings in this?
+[00:18:51] SPEAKER_01: No, no, no. Only all the drawings go there at the left.
+[00:18:58] SPEAKER_01: Which ones we made on there?
+[00:19:00] SPEAKER_01: Oh, that pen drawings. No, I think when it is in Word and you have saved it in the shared documents folder, you can show it there.
+[00:19:08] SPEAKER_01: Only in Word, okay.
+[00:19:10] SPEAKER_02: Okay, I have some points from marketing point of view.
+[00:19:14] SPEAKER_02: Just a standard thing. Things like intuitive, small, fairly cheap.
+[00:19:20] SPEAKER_02: It's pretty cheap, 25 euros.
+[00:19:23] SPEAKER_02: Brand independent, I think.
+[00:19:26] SPEAKER_02: It doesn't have to matter which brand your TV or whatever thing is.
+[00:19:32] SPEAKER_01: Okay, five minutes.
+[00:19:35] SPEAKER_02: Five minutes? Okay, I'll wrap it up quickly.
+[00:19:38] SPEAKER_02: I personally think it has to be multi-purpose.
+[00:19:42] SPEAKER_02: Most of the remote controls are just for one purpose.
+[00:19:46] SPEAKER_02: And by making it multi-purpose, it adds a new feature to the market and distinguished from current products.
+[00:19:58] SPEAKER_02: Maybe some other technology than infrared.
+[00:20:01] SPEAKER_02: I rather find it very annoying.
+[00:20:05] SPEAKER_02: Like when someone is standing in front of the TV that you can switch it.
+[00:20:10] SPEAKER_02: Think about sending it over the radio waves or Bluetooth.
+[00:20:15] SPEAKER_02: That might be a little bit of expensive.
+[00:20:20] SPEAKER_02: And something like an LCD screen.
+[00:20:24] SPEAKER_01: For what purpose?
+[00:20:26] SPEAKER_02: Like it said here, maybe it's easy.
+[00:20:31] SPEAKER_02: It's nice as another feature that when you're on a certain channel,
+[00:20:38] SPEAKER_02: you can see on the LCD screen what programs are coming up.
+[00:20:42] SPEAKER_01: So it would be a multi-purpose, very technically high...
+[00:20:49] SPEAKER_02: From my point of view, yeah.
+[00:20:51] SPEAKER_01: It must be really innovative, technical-wise.
+[00:20:55] SPEAKER_02: Yeah, it has to be...
+[00:20:58] SPEAKER_02: Our company is very good at making new, innovative things.
+[00:21:07] SPEAKER_01: I agree with you.
+[00:21:09] SPEAKER_01: So we must focus on things that really add something to the current market.
+[00:21:16] SPEAKER_02: Look, you've got some cheap remote controls.
+[00:21:24] SPEAKER_02: You've got a dozen of them.
+[00:21:27] SPEAKER_02: But when you enter a new market with remote control and want to gain market share,
+[00:21:35] SPEAKER_02: you have to do something special, I think.
+[00:21:39] SPEAKER_01: But we have to keep an eye that at the beginning of such a project,
+[00:21:44] SPEAKER_01: it's very cool to talk about, well, this would be cool, that would be cool.
+[00:21:50] SPEAKER_01: But we must not lose sight of the user, frankly.
+[00:21:56] SPEAKER_01: Yeah, of course.
+[00:21:58] SPEAKER_02: But this is just from marketing aspect.
+[00:22:01] SPEAKER_02: I don't know anything about user interface or design.
+[00:22:06] SPEAKER_01: And that's because we have him.
+[00:22:08] SPEAKER_01: And him.
+[00:22:12] SPEAKER_01: Okay, next meeting.
+[00:22:14] SPEAKER_01: We'll start in 30 minutes.
+[00:22:16] SPEAKER_01: So you will have individual actions where I presume there will be some feedback via the mail.
+[00:22:28] SPEAKER_01: The industrial designer has to look at the working design.
+[00:22:35] SPEAKER_01: The user interface designer has to look at the technical functions.
+[00:22:40] SPEAKER_01: So that's the thing we discussed.
+[00:22:42] SPEAKER_01: One thing we must first agree on what we're going to make the way.
+[00:22:47] SPEAKER_01: Are we going to use it for multiple systems?
+[00:22:50] SPEAKER_01: Or we should have some agreement on that.
+[00:22:53] SPEAKER_01: Okay.
+[00:22:55] SPEAKER_02: I don't think we have to agree on that.
+[00:23:02] SPEAKER_02: I think that's a phase.
+[00:23:04] SPEAKER_03: Next meeting, actually.
+[00:23:05] SPEAKER_02: Yeah, that's a phase further.
+[00:23:09] SPEAKER_02: Just make some mock-ups, some general ideas.
+[00:23:14] SPEAKER_02: And then we can plan further, I think.
+[00:23:23] SPEAKER_01: But maybe because you are working on the user requirements,
+[00:23:28] SPEAKER_01: you are working on the technical functions,
+[00:23:29] SPEAKER_01: we must have a little kind of, how do you call it?
+[00:23:38] SPEAKER_01: A little plan on what we're going to do.
+[00:23:42] SPEAKER_01: So you don't come over the user requirements.
+[00:23:46] SPEAKER_01: We don't fit the technical functions at all.
+[00:23:49] SPEAKER_01: Some basic things we want to go into do.
+[00:23:54] SPEAKER_01: I think that's what we'll come in handy.
+[00:23:59] SPEAKER_02: I don't know. You decide.
+[00:24:04] SPEAKER_02: You're the project manager.
+[00:24:07] SPEAKER_01: If the technical functions have to be designed,
+[00:24:10] SPEAKER_01: I've got to know for what kind of machine it will be.
+[00:24:13] SPEAKER_01: Or do we use a text screen?
+[00:24:15] SPEAKER_01: Or will it be with Bluetooth?
+[00:24:19] SPEAKER_01: That's really a step further.
+[00:24:20] SPEAKER_01: But if you say, is it one-way or multi-purpose?
+[00:24:26] SPEAKER_02: That's the same step further.
+[00:24:28] SPEAKER_03: Yeah, actually it is.
+[00:24:31] SPEAKER_03: They're looking at individual components,
+[00:24:33] SPEAKER_03: so it's actually a step further.
+[00:24:35] SPEAKER_02: Like we all have a list of things that have to be in it
+[00:24:40] SPEAKER_02: or how it has to be like.
+[00:24:42] SPEAKER_02: And then in the next meeting, we decide what it's going to be.
+[00:24:47] SPEAKER_03: I agree. We can take it from there.
+[00:24:49] SPEAKER_02: And then you can delete the obsolete details.
+[00:24:56] SPEAKER_01: So each individual, individually,
+[00:24:59] SPEAKER_01: must think on what, at his point of view,
+[00:25:03] SPEAKER_01: is the most important.
+[00:25:05] SPEAKER_01: And then we're going to fit all the pieces together
+[00:25:10] SPEAKER_01: at the next meeting.
+[00:25:11] SPEAKER_01: I must finish up now, so it's over.
+[00:25:13] SPEAKER_01: You will receive specific instructions by your personal coach.
+[00:25:18] SPEAKER_01: And I'll see you in 30 minutes.
+[00:25:19] SPEAKER_01: Thank you.
+[00:25:21] SPEAKER_00: Be careful.
+[00:25:43] SPEAKER_00: Success.

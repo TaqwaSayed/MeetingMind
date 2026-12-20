@@ -1,17 +1,183 @@
 {
-  "total": 1,
-  "success": 1,
-  "skipped": 0,
+  "total": 20,
+  "success": 19,
+  "skipped": 1,
   "failed": 0,
   "results": [
     {
       "meeting_id": "ES2004a",
+      "status": "skipped"
+    },
+    {
+      "meeting_id": "ES2004b",
       "status": "success",
-      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\ES2004a.json",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\ES2004b.json",
       "num_speakers_found": 4,
-      "segments_total": 364,
-      "segments_short_filled": 59,
-      "processing_time_seconds": 172.08
+      "segments_total": 924,
+      "segments_short_filled": 74,
+      "processing_time_seconds": 505.69
+    },
+    {
+      "meeting_id": "ES2004c",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\ES2004c.json",
+      "num_speakers_found": 4,
+      "segments_total": 877,
+      "segments_short_filled": 61,
+      "processing_time_seconds": 497.29
+    },
+    {
+      "meeting_id": "ES2004d",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\ES2004d.json",
+      "num_speakers_found": 4,
+      "segments_total": 805,
+      "segments_short_filled": 131,
+      "processing_time_seconds": 403.88
+    },
+    {
+      "meeting_id": "ES2014a",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\ES2014a.json",
+      "num_speakers_found": 4,
+      "segments_total": 116,
+      "segments_short_filled": 1,
+      "processing_time_seconds": 196.95
+    },
+    {
+      "meeting_id": "ES2014b",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\ES2014b.json",
+      "num_speakers_found": 4,
+      "segments_total": 284,
+      "segments_short_filled": 3,
+      "processing_time_seconds": 422.33
+    },
+    {
+      "meeting_id": "ES2014c",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\ES2014c.json",
+      "num_speakers_found": 4,
+      "segments_total": 849,
+      "segments_short_filled": 86,
+      "processing_time_seconds": 432.63
+    },
+    {
+      "meeting_id": "ES2014d",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\ES2014d.json",
+      "num_speakers_found": 4,
+      "segments_total": 999,
+      "segments_short_filled": 170,
+      "processing_time_seconds": 511.41
+    },
+    {
+      "meeting_id": "IS1009a",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\IS1009a.json",
+      "num_speakers_found": 4,
+      "segments_total": 117,
+      "segments_short_filled": 9,
+      "processing_time_seconds": 148.71
+    },
+    {
+      "meeting_id": "IS1009b",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\IS1009b.json",
+      "num_speakers_found": 4,
+      "segments_total": 724,
+      "segments_short_filled": 68,
+      "processing_time_seconds": 418.53
+    },
+    {
+      "meeting_id": "IS1009c",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\IS1009c.json",
+      "num_speakers_found": 4,
+      "segments_total": 467,
+      "segments_short_filled": 46,
+      "processing_time_seconds": 342.28
+    },
+    {
+      "meeting_id": "IS1009d",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\IS1009d.json",
+      "num_speakers_found": 4,
+      "segments_total": 685,
+      "segments_short_filled": 176,
+      "processing_time_seconds": 343.4
+    },
+    {
+      "meeting_id": "TS3003a",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\TS3003a.json",
+      "num_speakers_found": 4,
+      "segments_total": 255,
+      "segments_short_filled": 37,
+      "processing_time_seconds": 182.07
+    },
+    {
+      "meeting_id": "TS3003b",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\TS3003b.json",
+      "num_speakers_found": 4,
+      "segments_total": 615,
+      "segments_short_filled": 51,
+      "processing_time_seconds": 408.01
+    },
+    {
+      "meeting_id": "TS3003c",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\TS3003c.json",
+      "num_speakers_found": 4,
+      "segments_total": 240,
+      "segments_short_filled": 2,
+      "processing_time_seconds": 429.35
+    },
+    {
+      "meeting_id": "TS3003d",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\TS3003d.json",
+      "num_speakers_found": 4,
+      "segments_total": 472,
+      "segments_short_filled": 30,
+      "processing_time_seconds": 436.1
+    },
+    {
+      "meeting_id": "TS3007a",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\TS3007a.json",
+      "num_speakers_found": 4,
+      "segments_total": 401,
+      "segments_short_filled": 77,
+      "processing_time_seconds": 245.52
+    },
+    {
+      "meeting_id": "TS3007b",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\TS3007b.json",
+      "num_speakers_found": 4,
+      "segments_total": 477,
+      "segments_short_filled": 25,
+      "processing_time_seconds": 468.63
+    },
+    {
+      "meeting_id": "TS3007c",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\TS3007c.json",
+      "num_speakers_found": 4,
+      "segments_total": 480,
+      "segments_short_filled": 25,
+      "processing_time_seconds": 459.22
+    },
+    {
+      "meeting_id": "TS3007d",
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\TS3007d.json",
+      "num_speakers_found": 4,
+      "segments_total": 1135,
+      "segments_short_filled": 375,
+      "processing_time_seconds": 499.4
     }
   ]
 }

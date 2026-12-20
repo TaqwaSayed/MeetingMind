@@ -1,0 +1,1135 @@
+[00:00:00] SPEAKER_00: Mr. Big.
+[00:00:16] SPEAKER_00: You still have some minutes left, don't we?
+[00:00:19] SPEAKER_00: Sorry?
+[00:00:21] SPEAKER_00: We still have some time left for the meeting.
+[00:00:25] SPEAKER_00: Yeah, like a minute.
+[00:00:26] SPEAKER_00: Do whatever you want.
+[00:00:28] SPEAKER_01: Yeah, that's what I called.
+[00:00:31] SPEAKER_00: Maybe you can display it on the screen if that's not necessary.
+[00:00:35] SPEAKER_01: No, this is just about to...
+[00:00:37] SPEAKER_00: I have some shiok over here.
+[00:00:40] SPEAKER_00: It tastes funny.
+[00:00:41] SPEAKER_02: What if you don't?
+[00:00:44] SPEAKER_00: It's like mixed chocolate milk and coffee or something.
+[00:00:50] SPEAKER_00: Nasty.
+[00:00:51] SPEAKER_00: Pictures of each other in the...
+[00:00:54] SPEAKER_00: Nasty.
+[00:00:56] SPEAKER_00: Yeah, that would be nice.
+[00:00:58] SPEAKER_00: Maybe easier with opening and closing.
+[00:01:02] SPEAKER_01: Did you put it in the shed holder?
+[00:01:05] SPEAKER_00: We can again move to the meeting room and bring your net.
+[00:01:08] SPEAKER_00: Thank you.
+[00:01:09] SPEAKER_00: That stayed too.
+[00:01:18] SPEAKER_00: Welcome to the...
+[00:01:19] SPEAKER_00: Sorry?
+[00:01:20] SPEAKER_00: Maybe good for a presentation if I just...
+[00:01:24] SPEAKER_00: Not sure if yet.
+[00:01:26] SPEAKER_00: But welcome to the fourth meeting, the details design meeting,
+[00:01:32] SPEAKER_00: where we have to read the decision on the details of the remote control.
+[00:01:37] SPEAKER_00: Presented by your...
+[00:01:39] SPEAKER_00: What am I going to do?
+[00:01:42] SPEAKER_00: What are we going to do?
+[00:01:45] SPEAKER_00: Once again, I'm going to take a minute.
+[00:01:48] SPEAKER_00: No presentation for me.
+[00:01:50] SPEAKER_00: First we have a prototype presentation by G&G.
+[00:01:58] SPEAKER_00: Afterward some...
+[00:02:01] SPEAKER_00: Evaluation criteria.
+[00:02:03] SPEAKER_00: Sorry.
+[00:02:04] SPEAKER_00: Evaluation criteria.
+[00:02:07] SPEAKER_00: In combination with finance,
+[00:02:09] SPEAKER_00: I received an Excel file,
+[00:02:17] SPEAKER_00: which we have to fill in later on.
+[00:02:21] SPEAKER_00: You see.
+[00:02:23] SPEAKER_00: And then we must see if we stay under the 12.5 euro.
+[00:02:28] SPEAKER_00: So that's...
+[00:02:31] SPEAKER_00: Cool. That's going to be a problem.
+[00:02:33] SPEAKER_00: We must have some time for that,
+[00:02:38] SPEAKER_00: because it will be quite a lot of mathematics.
+[00:02:43] SPEAKER_00: And after that,
+[00:02:45] SPEAKER_00: an evaluation of the process,
+[00:02:48] SPEAKER_00: how we have done it here with the smart board,
+[00:02:51] SPEAKER_00: with our laptops, with all this.
+[00:02:55] SPEAKER_00: And afterwards we're closing.
+[00:02:57] SPEAKER_00: Once again, 40 minutes.
+[00:02:59] SPEAKER_00: Let's start.
+[00:03:00] SPEAKER_00: I will give the word to G&G for the prototype presentation.
+[00:03:04] SPEAKER_00: And then...
+[00:03:06] SPEAKER_00: G&G.
+[00:03:07] SPEAKER_00: G&G.
+[00:03:09] SPEAKER_00: G&G.
+[00:03:13] SPEAKER_00: Okay, guys.
+[00:03:14] SPEAKER_00: Take it away.
+[00:03:23] SPEAKER_00: This was our first concept.
+[00:03:24] SPEAKER_00: We decided to use a single touch screen.
+[00:03:28] SPEAKER_00: So we worked out these concepts,
+[00:03:30] SPEAKER_00: how to hold it, where to put the buttons and stuff.
+[00:03:34] SPEAKER_00: And well, we began with the form of shape,
+[00:03:38] SPEAKER_00: but it's easy to hold in one hand,
+[00:03:41] SPEAKER_00: left or right-handed.
+[00:03:42] SPEAKER_00: So we made a little bit less thick.
+[00:03:45] SPEAKER_00: And it has some artistic meaning.
+[00:03:48] SPEAKER_00: Nope.
+[00:03:51] SPEAKER_00: Maybe.
+[00:03:54] SPEAKER_00: That's better.
+[00:03:57] SPEAKER_00: Well, during the meeting,
+[00:03:59] SPEAKER_00: I showed you the concept of placing the buttons on top,
+[00:04:02] SPEAKER_00: usable with your thumb,
+[00:04:04] SPEAKER_00: and the menu structure,
+[00:04:05] SPEAKER_00: if necessary, with your other hand.
+[00:04:07] SPEAKER_00: So it's just going to hold it easily.
+[00:04:10] SPEAKER_00: And it has to be accessible with your other hand, too, of course.
+[00:04:15] SPEAKER_00: So we began working on the concept.
+[00:04:17] SPEAKER_01: Yeah, well, as you saw,
+[00:04:19] SPEAKER_01: we would just have the basic remote with the panel LCD screen.
+[00:04:25] SPEAKER_01: Well, these would be the main buttons.
+[00:04:26] SPEAKER_01: You could change them later on in your own profile, if you want to.
+[00:04:30] SPEAKER_01: But, well, standard, they will be delivered with this kind of setup.
+[00:04:33] SPEAKER_01: With the more advanced menu sitting right here,
+[00:04:37] SPEAKER_01: with the submenus and stuff.
+[00:04:40] SPEAKER_01: We made a top or front view, just like you want a back view.
+[00:04:45] SPEAKER_01: As you can see, there are two weird bumps in it.
+[00:04:50] SPEAKER_01: This is for the added effect of, well, youth and dynamic.
+[00:04:57] SPEAKER_01: And this is for artistic effect.
+[00:04:59] SPEAKER_01: Well, what we figured is,
+[00:05:01] SPEAKER_01: we'll show you a picture later on.
+[00:05:02] SPEAKER_01: You'll have a better idea after that.
+[00:05:05] SPEAKER_01: But the idea is for it to stay in balance with these two.
+[00:05:10] SPEAKER_01: So when you put it on the table, it will just lay down.
+[00:05:13] SPEAKER_01: It won't roll around and stuff.
+[00:05:16] SPEAKER_01: But it will lie more in your hand like an old telephone, maybe.
+[00:05:19] SPEAKER_01: Or like these old phones.
+[00:05:21] SPEAKER_01: You may get the idea.
+[00:05:23] SPEAKER_01: So this is about how we figured it should be.
+[00:05:27] SPEAKER_01: The panel you would hide with some more rubber layers,
+[00:05:32] SPEAKER_01: like we discussed earlier on.
+[00:05:34] SPEAKER_01: You wouldn't see a straight panel, but more fluidly and round.
+[00:05:40] SPEAKER_00: The panel goes like this.
+[00:05:43] SPEAKER_00: But the overlaying layer is a little bit curved and stuff.
+[00:05:50] SPEAKER_01: In these bumps, you could actually put some electronics.
+[00:05:55] SPEAKER_01: So that you could make a more thinner design.
+[00:05:59] SPEAKER_01: And that would actually look very nice.
+[00:06:02] SPEAKER_01: And about the color.
+[00:06:05] SPEAKER_00: This can be held with your hands.
+[00:06:07] SPEAKER_00: So this maximum is one and a half centimeters.
+[00:06:11] SPEAKER_00: So you have room here for your battery.
+[00:06:14] SPEAKER_00: And maybe even other electronic chips.
+[00:06:17] SPEAKER_00: So you can just be the layer of the touch screen
+[00:06:20] SPEAKER_00: and some wires underneath to make it as clean as possible in the middle.
+[00:06:28] SPEAKER_01: As colors, do you have a picture in there?
+[00:06:33] SPEAKER_01: This is the idea about the bumps.
+[00:06:36] SPEAKER_01: You can see there's a very useful dynamic exterior.
+[00:06:42] SPEAKER_01: You just want to hold it if you are young and dynamic like us.
+[00:06:46] SPEAKER_00: It's like an Easter egg.
+[00:06:47] SPEAKER_01: But this is for children. We want a more adult version.
+[00:06:50] SPEAKER_01: But this is like remote control for children.
+[00:06:53] SPEAKER_00: It's called a Wiimote.
+[00:06:55] SPEAKER_00: Wiimote.
+[00:06:57] SPEAKER_01: That's actually a brilliant marketing stunt.
+[00:07:01] SPEAKER_00: Wait, what I got in mind?
+[00:07:04] SPEAKER_01: So this is actually basically the idea.
+[00:07:06] SPEAKER_01: We just want to build a more adult version of this.
+[00:07:11] SPEAKER_00: I can imagine that.
+[00:07:12] SPEAKER_01: And for colors, we figured starting with basic colors like white or metallic gray.
+[00:07:19] SPEAKER_01: Those are the technological colors actually.
+[00:07:22] SPEAKER_00: It would be best to appeal to a broad public and make the covers exchangeable.
+[00:07:28] SPEAKER_00: So the young people will buy an orange and a red and a blue or whatever.
+[00:07:33] SPEAKER_00: But when all our people go in the shop and see an orange remote control
+[00:07:40] SPEAKER_00: it would be less appealing than a white one.
+[00:07:43] SPEAKER_00: And young people we think are a little bit more flexible.
+[00:07:45] SPEAKER_00: I'll buy for a couple of euros.
+[00:07:48] SPEAKER_00: A nice hit.
+[00:07:49] SPEAKER_00: Maybe it's an idea to sell it without a cover
+[00:07:51] SPEAKER_00: so that you can pick a cover in the shop.
+[00:07:54] SPEAKER_00: I think a cover is necessary.
+[00:07:56] SPEAKER_00: Because otherwise you'll just have the LCD screen.
+[00:07:59] SPEAKER_00: So there must be some cheap standard cover.
+[00:08:02] SPEAKER_00: Maybe white or something that comes with it.
+[00:08:05] SPEAKER_00: And you can buy it so we can make extra money.
+[00:08:07] SPEAKER_00: You mustn't forget that our target aim is younger people.
+[00:08:14] SPEAKER_00: We had decided to put some flashy fruity colors in it.
+[00:08:19] SPEAKER_00: And in the survey from Milan and Paris
+[00:08:25] SPEAKER_00: it came out that the older people are more willing to spend money on extra futures.
+[00:08:37] SPEAKER_00: So I think it will be a better idea to have some flashy fruity colors as standard
+[00:08:44] SPEAKER_00: and for the people who really want a more sophisticated, more traditional look
+[00:08:50] SPEAKER_00: they are willing to pay that.
+[00:08:53] SPEAKER_00: They want more luxury stuff but they have the money to do it
+[00:08:57] SPEAKER_00: and they want to buy that.
+[00:08:59] SPEAKER_00: So maybe it's an idea to put that as an extra.
+[00:09:02] SPEAKER_00: That's a standard.
+[00:09:03] SPEAKER_01: Yeah, perhaps.
+[00:09:05] SPEAKER_01: I would actually agree with the sounds logical.
+[00:09:08] SPEAKER_00: Another idea.
+[00:09:11] SPEAKER_00: Maybe we could develop a cover with wood style.
+[00:09:16] SPEAKER_00: They would please the elder users as well.
+[00:09:19] SPEAKER_00: Well yeah, a color of wood style, a white one.
+[00:09:22] SPEAKER_00: And a couple of pretty colors.
+[00:09:26] SPEAKER_00: Delivered standard with a fruity color but not too much.
+[00:09:31] SPEAKER_00: This is banana and mango.
+[00:09:33] SPEAKER_00: Not purple, orange and yellow.
+[00:09:36] SPEAKER_00: But I think the standard must be some kind of attractive, flashy colors.
+[00:09:45] SPEAKER_00: Not too, but a little.
+[00:09:47] SPEAKER_01: Like this, this isn't too much is it?
+[00:09:52] SPEAKER_00: Well, the buttons.
+[00:09:56] SPEAKER_00: Except for the buttons it could be a standard model.
+[00:10:00] SPEAKER_01: Yeah, something like this would be nice.
+[00:10:03] SPEAKER_01: That's it for us.
+[00:10:04] SPEAKER_01: Thank you.
+[00:10:05] SPEAKER_00: Okay, it's my time now.
+[00:10:09] SPEAKER_00: The marketing expert.
+[00:10:13] SPEAKER_00: Uh oh.
+[00:10:21] SPEAKER_00: Okay.
+[00:10:24] SPEAKER_00: During the design life cycle we made a lot of requirements and trend analysis and stuff.
+[00:10:39] SPEAKER_00: Now is the time to evaluate our prototype concept to the past requirements.
+[00:10:49] SPEAKER_00: So we are going to evaluate the design according to the past user requirements and trends analysis.
+[00:10:58] SPEAKER_00: We're going to do that with a seven point scale.
+[00:11:02] SPEAKER_00: Opening a Word document now.
+[00:11:12] SPEAKER_00: Okay.
+[00:11:16] SPEAKER_00: One.
+[00:11:17] SPEAKER_00: Oh, okay.
+[00:11:18] SPEAKER_00: I have to explain something.
+[00:11:21] SPEAKER_00: We have to be consensive about things.
+[00:11:30] SPEAKER_00: So it has to be a group decision.
+[00:11:33] SPEAKER_00: Okay.
+[00:11:34] SPEAKER_00: So we're going to evaluate the prototype.
+[00:11:38] SPEAKER_00: The thing we net sold.
+[00:11:40] SPEAKER_00: Okay.
+[00:11:40] SPEAKER_00: Just sold.
+[00:11:40] SPEAKER_00: Okay.
+[00:11:41] SPEAKER_00: One.
+[00:11:42] SPEAKER_00: The remote controls designed for people with age below 40.
+[00:11:46] SPEAKER_00: Yeah.
+[00:11:47] SPEAKER_00: Seven.
+[00:11:49] SPEAKER_00: Seven is false.
+[00:11:49] SPEAKER_00: Yes.
+[00:11:50] SPEAKER_00: True.
+[00:11:51] SPEAKER_00: Yeah.
+[00:11:51] SPEAKER_00: One.
+[00:11:53] SPEAKER_00: Yeah.
+[00:11:54] SPEAKER_00: One.
+[00:11:55] SPEAKER_00: I think.
+[00:11:55] SPEAKER_00: Most true.
+[00:11:57] SPEAKER_00: Yeah.
+[00:11:57] SPEAKER_01: It's not just designed for people under the age of 40.
+[00:12:00] SPEAKER_01: It's also designed for people above 40.
+[00:12:03] SPEAKER_01: Yeah.
+[00:12:03] SPEAKER_00: So one is appropriate?
+[00:12:05] SPEAKER_00: No.
+[00:12:06] SPEAKER_00: Or like a four?
+[00:12:07] SPEAKER_00: No.
+[00:12:07] SPEAKER_00: Three or yeah.
+[00:12:09] SPEAKER_01: Two or three because it's not just the question is aimed at is it designed
+[00:12:14] SPEAKER_01: for people with age below 40.
+[00:12:16] SPEAKER_01: But it's also designed for people.
+[00:12:18] SPEAKER_01: Yeah.
+[00:12:18] SPEAKER_01: Age above 40.
+[00:12:19] SPEAKER_01: Exactly.
+[00:12:20] SPEAKER_01: Also age above 40.
+[00:12:22] SPEAKER_01: Yeah.
+[00:12:22] SPEAKER_00: It will be primarily appealing to minus 40.
+[00:12:25] SPEAKER_00: Yeah.
+[00:12:26] SPEAKER_00: But also appealing to.
+[00:12:27] SPEAKER_00: Also for.
+[00:12:28] SPEAKER_00: Yeah.
+[00:12:28] SPEAKER_00: Okay.
+[00:12:28] SPEAKER_00: The second.
+[00:12:29] SPEAKER_00: The remote control is beautiful.
+[00:12:31] SPEAKER_00: Yeah.
+[00:12:32] SPEAKER_00: Wow.
+[00:12:33] SPEAKER_00: Yeah.
+[00:12:34] SPEAKER_00: According to us it's one.
+[00:12:36] SPEAKER_00: Yeah.
+[00:12:37] SPEAKER_00: Yeah.
+[00:12:37] SPEAKER_00: It's a marketing angle.
+[00:12:39] SPEAKER_00: Yeah.
+[00:12:40] SPEAKER_02: We have a wonderful.
+[00:12:41] SPEAKER_00: Of course you have to be very positive and enthusiastic about your own product.
+[00:12:47] SPEAKER_00: Well, it's also three.
+[00:12:50] SPEAKER_00: The remote control looks fancy.
+[00:12:52] SPEAKER_00: Yeah.
+[00:12:53] SPEAKER_00: One.
+[00:12:54] SPEAKER_00: Yes.
+[00:12:55] SPEAKER_00: Perfect.
+[00:12:56] SPEAKER_00: Good.
+[00:12:57] SPEAKER_00: For the remote control has big clear channel switching buttons.
+[00:13:03] SPEAKER_00: Yeah.
+[00:13:04] SPEAKER_00: They have to be.
+[00:13:05] SPEAKER_00: Yes.
+[00:13:06] SPEAKER_00: It's the user face.
+[00:13:07] SPEAKER_00: User interface.
+[00:13:08] SPEAKER_00: Expert.
+[00:13:09] SPEAKER_00: Data text buttons and volume buttons.
+[00:13:12] SPEAKER_00: No data text buttons.
+[00:13:14] SPEAKER_00: Data text is in the menu.
+[00:13:15] SPEAKER_00: False.
+[00:13:16] SPEAKER_00: False.
+[00:13:19] SPEAKER_00: Volume.
+[00:13:19] SPEAKER_00: Volume.
+[00:13:20] SPEAKER_00: Volume is true.
+[00:13:22] SPEAKER_00: Yeah.
+[00:13:22] SPEAKER_00: Big and clear.
+[00:13:24] SPEAKER_00: Yeah.
+[00:13:26] SPEAKER_00: Big and clear.
+[00:13:26] SPEAKER_00: Yeah.
+[00:13:27] SPEAKER_00: Big and clear.
+[00:13:27] SPEAKER_00: But you could make a teletext button six.
+[00:13:30] SPEAKER_00: Otherwise.
+[00:13:30] SPEAKER_00: People who read this are going to think we have no teletext button.
+[00:13:34] SPEAKER_00: Yeah.
+[00:13:34] SPEAKER_01: But the teletext button.
+[00:13:36] SPEAKER_01: Yeah.
+[00:13:36] SPEAKER_01: You could.
+[00:13:36] SPEAKER_01: It's in the menu.
+[00:13:37] SPEAKER_01: So it's.
+[00:13:38] SPEAKER_01: Yeah.
+[00:13:39] SPEAKER_01: It isn't entirely unclear.
+[00:13:41] SPEAKER_01: But so I wouldn't give it a seven.
+[00:13:42] SPEAKER_01: I would give it more of five or a six.
+[00:13:44] SPEAKER_01: Five.
+[00:13:45] SPEAKER_01: Okay.
+[00:13:45] SPEAKER_01: I don't know.
+[00:13:46] SPEAKER_01: What do you think?
+[00:13:47] SPEAKER_01: Okay.
+[00:13:48] SPEAKER_00: Well, I agree.
+[00:13:50] SPEAKER_00: I was thinking very black and white.
+[00:13:53] SPEAKER_00: Yeah.
+[00:13:53] SPEAKER_00: Black and red.
+[00:13:56] SPEAKER_00: Thank you, Jay.
+[00:13:59] SPEAKER_00: Red.
+[00:14:00] SPEAKER_00: Okay.
+[00:14:01] SPEAKER_00: I forget to say.
+[00:14:02] SPEAKER_00: Volume.
+[00:14:04] SPEAKER_00: The remote control is easy to be found.
+[00:14:07] SPEAKER_00: Well, when we put fancy colors.
+[00:14:10] SPEAKER_01: It has all these fruity colors and it has a strange shape.
+[00:14:15] SPEAKER_01: So if you have trouble finding it.
+[00:14:17] SPEAKER_00: It's not making any sound.
+[00:14:19] SPEAKER_00: No.
+[00:14:20] SPEAKER_00: Okay.
+[00:14:20] SPEAKER_00: But so look.
+[00:14:22] SPEAKER_00: If you put your normal remote control under your bed.
+[00:14:28] SPEAKER_00: Or you throw this remote control under your bed.
+[00:14:31] SPEAKER_00: Is a better final make a difference.
+[00:14:33] SPEAKER_00: We have the better.
+[00:14:35] SPEAKER_00: I don't know.
+[00:14:36] SPEAKER_00: Yeah.
+[00:14:36] SPEAKER_00: I think so.
+[00:14:37] SPEAKER_00: My remote controls black.
+[00:14:38] SPEAKER_00: A little bit.
+[00:14:39] SPEAKER_00: Maybe a little bit.
+[00:14:40] SPEAKER_00: Yeah.
+[00:14:41] SPEAKER_00: We can do it glow in the dark.
+[00:14:43] SPEAKER_00: So in the dark place you feel.
+[00:14:45] SPEAKER_00: Yeah.
+[00:14:46] SPEAKER_00: I think five.
+[00:14:48] SPEAKER_00: It doesn't really make a lot of.
+[00:14:52] SPEAKER_01: Well, then I'll go for four.
+[00:14:54] SPEAKER_01: Four?
+[00:14:54] SPEAKER_01: Because four is between three and between three.
+[00:14:58] SPEAKER_01: Okay.
+[00:14:59] SPEAKER_01: You're right.
+[00:14:59] SPEAKER_01: So I'll go for five.
+[00:15:00] SPEAKER_00: Are you going to see this between four and six?
+[00:15:03] SPEAKER_00: What?
+[00:15:04] SPEAKER_00: According to the other remote controls.
+[00:15:08] SPEAKER_00: There may be there in your TV room.
+[00:15:11] SPEAKER_00: I think this one will stand out.
+[00:15:13] SPEAKER_00: Yeah.
+[00:15:13] SPEAKER_01: That's a better question.
+[00:15:14] SPEAKER_00: I think that's what it's about.
+[00:15:18] SPEAKER_00: If this lying on your couch.
+[00:15:20] SPEAKER_00: You think what's that for kind of orange thing.
+[00:15:23] SPEAKER_00: But the survey of the users was that they really lost it.
+[00:15:30] SPEAKER_00: Yeah.
+[00:15:30] SPEAKER_00: That's stupid.
+[00:15:31] SPEAKER_00: Like not seeing it.
+[00:15:35] SPEAKER_00: But lost it in the house or something.
+[00:15:37] SPEAKER_00: Okay.
+[00:15:37] SPEAKER_01: Well, if you see a strange shape lying somewhere.
+[00:15:41] SPEAKER_01: Then you'd recognize it as, whoa, that is strange.
+[00:15:44] SPEAKER_01: Yeah.
+[00:15:44] SPEAKER_00: That's a remote control.
+[00:15:46] SPEAKER_01: What is that?
+[00:15:47] SPEAKER_01: I agree.
+[00:15:50] SPEAKER_00: The remote control has fresh fruity colors.
+[00:15:53] SPEAKER_00: I would call it choose two.
+[00:15:54] SPEAKER_00: Because we decided not to make two fresh colors.
+[00:15:58] SPEAKER_00: Not too fresh.
+[00:15:59] SPEAKER_00: The remote control is made of soft material.
+[00:16:03] SPEAKER_00: Yeah.
+[00:16:03] SPEAKER_01: Rubber is kind of soft.
+[00:16:04] SPEAKER_01: Kind of soft.
+[00:16:04] SPEAKER_00: Yeah, but not too soft.
+[00:16:05] SPEAKER_00: Not too soft.
+[00:16:06] SPEAKER_00: Three.
+[00:16:07] SPEAKER_00: Three.
+[00:16:10] SPEAKER_00: Yeah.
+[00:16:10] SPEAKER_00: Easy to use.
+[00:16:11] SPEAKER_00: Easy to use one.
+[00:16:12] SPEAKER_00: Easy to use.
+[00:16:13] SPEAKER_00: Yeah.
+[00:16:13] SPEAKER_00: Can it be zero?
+[00:16:14] SPEAKER_01: Well, yeah.
+[00:16:16] SPEAKER_00: Top easy to use.
+[00:16:18] SPEAKER_00: It's not the most easy to use.
+[00:16:20] SPEAKER_00: You can do two.
+[00:16:21] SPEAKER_00: Because it can be easier.
+[00:16:22] SPEAKER_00: It can be easier.
+[00:16:23] SPEAKER_00: Just with 10 buttons.
+[00:16:25] SPEAKER_00: Yeah.
+[00:16:26] SPEAKER_00: But then you'll lose our functionality and our fancy look.
+[00:16:31] SPEAKER_00: Yeah.
+[00:16:32] SPEAKER_00: But the most easy to use.
+[00:16:34] SPEAKER_00: It's just with one button.
+[00:16:36] SPEAKER_00: It's rather easy to use.
+[00:16:37] SPEAKER_00: Because you have primary buttons always visible.
+[00:16:40] SPEAKER_00: Yeah.
+[00:16:40] SPEAKER_00: Okay.
+[00:16:40] SPEAKER_00: But not the most easy to use.
+[00:16:43] SPEAKER_01: I'll go for two.
+[00:16:45] SPEAKER_01: My vote's on two.
+[00:16:45] SPEAKER_01: Okay.
+[00:16:46] SPEAKER_01: Two.
+[00:16:47] SPEAKER_01: Yeah.
+[00:16:47] SPEAKER_01: Two.
+[00:16:48] SPEAKER_00: We also have to compare it to the remote controls on the market nowadays.
+[00:16:54] SPEAKER_00: Yeah.
+[00:16:54] SPEAKER_00: Wait.
+[00:16:55] SPEAKER_00: Just a minute.
+[00:16:57] SPEAKER_00: Inspiration.
+[00:17:00] SPEAKER_00: What's the time?
+[00:17:00] SPEAKER_00: We also have to do the evaluation.
+[00:17:02] SPEAKER_00: These are the regular remotes.
+[00:17:04] SPEAKER_00: Yeah.
+[00:17:05] SPEAKER_00: Yeah.
+[00:17:05] SPEAKER_00: I'm hurrying.
+[00:17:06] SPEAKER_00: Okay.
+[00:17:07] SPEAKER_00: 11.
+[00:17:08] SPEAKER_00: The remote control is innovative.
+[00:17:09] SPEAKER_00: Yes.
+[00:17:10] SPEAKER_00: Two.
+[00:17:11] SPEAKER_00: One.
+[00:17:12] SPEAKER_00: You agree Tim?
+[00:17:13] SPEAKER_00: Of course.
+[00:17:14] SPEAKER_00: You haven't seen a more innovative thing in the parents?
+[00:17:17] SPEAKER_00: The remote controls are removable.
+[00:17:20] SPEAKER_00: Yes.
+[00:17:21] SPEAKER_00: One.
+[00:17:23] SPEAKER_00: Very multifunctional.
+[00:17:26] SPEAKER_00: Nope.
+[00:17:27] SPEAKER_00: The remote control.
+[00:17:29] SPEAKER_00: It has speech recognition.
+[00:17:31] SPEAKER_00: Yes.
+[00:17:33] SPEAKER_00: This is used with speech recognition.
+[00:17:35] SPEAKER_00: The remote control has built-in games?
+[00:17:37] SPEAKER_00: Yes.
+[00:17:38] SPEAKER_00: But maybe make it two because the games are in the sub-menu and not...
+[00:17:43] SPEAKER_00: Yeah, but they are built-in, so it's one.
+[00:17:45] SPEAKER_01: They are built-in.
+[00:17:46] SPEAKER_01: Yeah.
+[00:17:46] SPEAKER_01: Okay.
+[00:17:48] SPEAKER_01: Okay.
+[00:17:48] SPEAKER_01: The last one.
+[00:17:51] SPEAKER_01: Perrantos.
+[00:17:52] SPEAKER_01: Perrantos.
+[00:17:52] SPEAKER_01: Perrantos.
+[00:17:53] SPEAKER_01: Perrantos.
+[00:17:54] SPEAKER_01: Perrantos.
+[00:17:56] SPEAKER_01: You really like the parental advice.
+[00:17:59] SPEAKER_01: Yes.
+[00:18:00] SPEAKER_00: Did you make this or the safe house?
+[00:18:03] SPEAKER_01: Yeah, he made it.
+[00:18:06] SPEAKER_00: He changed it.
+[00:18:08] SPEAKER_00: Okay.
+[00:18:09] SPEAKER_00: I will do the math.
+[00:18:15] SPEAKER_00: Oh dear.
+[00:18:16] SPEAKER_00: How is your turn?
+[00:18:17] SPEAKER_00: Okay, thank you.
+[00:18:47] SPEAKER_00: Okay, we have now to calculate the production cost.
+[00:18:53] SPEAKER_00: If it's under 12.5 euro, then it's okay.
+[00:18:59] SPEAKER_00: But if it is...
+[00:19:02] SPEAKER_00: Uh-huh.
+[00:19:02] SPEAKER_00: No, this is right.
+[00:19:04] SPEAKER_00: Okay.
+[00:19:05] SPEAKER_00: No.
+[00:19:05] SPEAKER_00: Redesign.
+[00:19:06] SPEAKER_00: If they're under 15.
+[00:19:08] SPEAKER_00: If they're under...
+[00:19:09] SPEAKER_00: Yeah.
+[00:19:10] SPEAKER_00: Tomorrow.
+[00:19:12] SPEAKER_00: Oh yeah.
+[00:19:12] SPEAKER_00: Yeah?
+[00:19:13] SPEAKER_00: It's good.
+[00:19:13] SPEAKER_00: Yeah, it's...
+[00:19:14] SPEAKER_00: Sorry.
+[00:19:15] SPEAKER_00: If the costs are under 12.5 euro, then we can move on to the project evaluation
+[00:19:24] SPEAKER_00: as we have experienced it.
+[00:19:26] SPEAKER_00: Otherwise, we have to do a little redesign thingy.
+[00:19:31] SPEAKER_00: So, we have to fill in the numbers of the components.
+[00:19:37] SPEAKER_00: We have to want to do it in and see if we stay under the 12.5 euro.
+[00:19:47] SPEAKER_00: So, do we have a hand dynamo?
+[00:19:50] SPEAKER_00: No.
+[00:19:51] SPEAKER_00: That's zero.
+[00:19:54] SPEAKER_00: Yes.
+[00:19:55] SPEAKER_00: Battery, one?
+[00:19:56] SPEAKER_00: Yeah.
+[00:19:56] SPEAKER_00: Okay.
+[00:19:58] SPEAKER_00: Kinetic.
+[00:19:58] SPEAKER_00: Kinetic, one?
+[00:20:00] SPEAKER_00: Yeah.
+[00:20:00] SPEAKER_00: Okay.
+[00:20:00] SPEAKER_00: Solar cells, zero.
+[00:20:02] SPEAKER_00: Yeah.
+[00:20:02] SPEAKER_00: Okay.
+[00:20:03] SPEAKER_00: Simple chip on print?
+[00:20:05] SPEAKER_00: No.
+[00:20:06] SPEAKER_00: No?
+[00:20:07] SPEAKER_00: No.
+[00:20:08] SPEAKER_00: On sponge chip.
+[00:20:09] SPEAKER_00: On sponge chip.
+[00:20:10] SPEAKER_00: Sample sensor, sample speaker?
+[00:20:12] SPEAKER_00: No.
+[00:20:12] SPEAKER_00: On fast chip, it's three.
+[00:20:15] SPEAKER_00: Three?
+[00:20:16] SPEAKER_00: Three euros.
+[00:20:17] SPEAKER_01: Yeah, but it's one thing.
+[00:20:19] SPEAKER_01: Okay, one piece.
+[00:20:20] SPEAKER_01: Three euro.
+[00:20:21] SPEAKER_01: No, zero.
+[00:20:22] SPEAKER_00: What's a sample sensor?
+[00:20:23] SPEAKER_01: Well, that's...
+[00:20:25] SPEAKER_01: Speech recognition.
+[00:20:25] SPEAKER_00: Yeah, speech recognition.
+[00:20:27] SPEAKER_00: Oh, okay.
+[00:20:27] SPEAKER_00: One.
+[00:20:28] SPEAKER_00: Zero.
+[00:20:30] SPEAKER_00: Uncurved flat?
+[00:20:31] SPEAKER_00: No.
+[00:20:32] SPEAKER_00: Zero.
+[00:20:32] SPEAKER_00: But is it...
+[00:20:34] SPEAKER_00: No.
+[00:20:34] SPEAKER_00: It's not made from a single uncurved thingy and then...
+[00:20:38] SPEAKER_00: Thingy.
+[00:20:39] SPEAKER_00: And then...
+[00:20:40] SPEAKER_00: No?
+[00:20:40] SPEAKER_00: Okay.
+[00:20:41] SPEAKER_00: So, it's only once double curved.
+[00:20:45] SPEAKER_00: Yeah.
+[00:20:45] SPEAKER_00: Yeah, because the layer around it fits around the bubbles on the back.
+[00:20:51] SPEAKER_00: We're now in a problem because we have reached 11 euro.
+[00:20:57] SPEAKER_00: Yeah.
+[00:20:57] SPEAKER_00: We don't have anything else.
+[00:20:58] SPEAKER_00: Okay, go on.
+[00:20:59] SPEAKER_00: Okay, but...
+[00:21:00] SPEAKER_00: Just go on then.
+[00:21:01] SPEAKER_01: We'll see how much we are over budget.
+[00:21:04] SPEAKER_01: Okay.
+[00:21:05] SPEAKER_00: Could you step a little to the right?
+[00:21:07] SPEAKER_00: Yeah.
+[00:21:07] SPEAKER_00: Oh, sorry.
+[00:21:09] SPEAKER_00: So...
+[00:21:10] SPEAKER_00: Rubber?
+[00:21:12] SPEAKER_00: Zero.
+[00:21:13] SPEAKER_00: Titanium, no.
+[00:21:15] SPEAKER_00: Special color?
+[00:21:16] SPEAKER_00: Special color?
+[00:21:17] SPEAKER_01: I don't think so.
+[00:21:18] SPEAKER_01: No, it's a standard color.
+[00:21:21] SPEAKER_01: Yes, this is a special color.
+[00:21:23] SPEAKER_00: We want to make the wood colors.
+[00:21:26] SPEAKER_00: Yeah, if you're honest, we don't have a special color.
+[00:21:29] SPEAKER_00: But Daniel, that's another brand.
+[00:21:33] SPEAKER_00: That's another article to sell.
+[00:21:36] SPEAKER_00: Yeah.
+[00:21:37] SPEAKER_00: Yeah, but we can't...
+[00:21:39] SPEAKER_00: Yeah, that's true.
+[00:21:41] SPEAKER_00: It doesn't account for this.
+[00:21:43] SPEAKER_00: Maybe we'll finish this list first and then look back.
+[00:21:46] SPEAKER_00: Push button, no.
+[00:21:47] SPEAKER_00: No.
+[00:21:47] SPEAKER_00: Scroll wheel, no.
+[00:21:49] SPEAKER_00: Scroll wheel, no.
+[00:21:50] SPEAKER_00: Indicate wheel, no.
+[00:21:51] SPEAKER_00: No.
+[00:21:51] SPEAKER_00: Oh, no.
+[00:21:52] SPEAKER_00: Oh.
+[00:21:53] SPEAKER_00: Yes, one.
+[00:21:54] SPEAKER_00: One.
+[00:21:55] SPEAKER_00: Button, no.
+[00:21:56] SPEAKER_00: No.
+[00:21:57] SPEAKER_00: No.
+[00:21:58] SPEAKER_00: We don't have...
+[00:21:59] SPEAKER_00: No.
+[00:22:00] SPEAKER_01: Oh, we're only four here over budget.
+[00:22:02] SPEAKER_01: Okay.
+[00:22:03] SPEAKER_00: So, what's the thing we can change?
+[00:22:06] SPEAKER_01: Well, other case.
+[00:22:07] SPEAKER_01: We can make it single curved or uncurved.
+[00:22:10] SPEAKER_01: Can I...
+[00:22:11] SPEAKER_01: Single curved?
+[00:22:12] SPEAKER_01: Yeah.
+[00:22:13] SPEAKER_01: Of course.
+[00:22:13] SPEAKER_01: Can I say something?
+[00:22:15] SPEAKER_00: As project manager?
+[00:22:17] SPEAKER_00: Just...
+[00:22:17] SPEAKER_00: The kinetic thing.
+[00:22:18] SPEAKER_00: Can we just skip it?
+[00:22:20] SPEAKER_00: Because you have to shake it, but that's not really enough.
+[00:22:23] SPEAKER_00: Yeah, we just put a big battery in it.
+[00:22:25] SPEAKER_00: Mobile phones nowadays.
+[00:22:26] SPEAKER_00: Daniel.
+[00:22:27] SPEAKER_00: Yo.
+[00:22:28] SPEAKER_00: What are you talking about?
+[00:22:28] SPEAKER_00: Yes.
+[00:22:29] SPEAKER_00: Here.
+[00:22:29] SPEAKER_00: What do you think about putting a battery in it?
+[00:22:33] SPEAKER_00: Yeah.
+[00:22:33] SPEAKER_00: But also selling, like the covers, a docking station.
+[00:22:38] SPEAKER_00: Just apart from the thing.
+[00:22:41] SPEAKER_00: So that you can put rechargeable batteries in it.
+[00:22:48] SPEAKER_00: Okay.
+[00:22:48] SPEAKER_00: Just...
+[00:22:48] SPEAKER_00: What you can use rechargeable batteries in a way, this is just rechargeable.
+[00:22:53] SPEAKER_00: Yeah, okay.
+[00:22:53] SPEAKER_00: But we forget about the kinetic.
+[00:22:56] SPEAKER_00: Yeah, sure.
+[00:22:57] SPEAKER_00: Well, if we do that, we'll sell you a 30 and a half.
+[00:23:00] SPEAKER_01: Okay, well, you can go from double curved to single curved.
+[00:23:04] SPEAKER_01: Yeah.
+[00:23:05] SPEAKER_01: Of course.
+[00:23:05] SPEAKER_01: And that would solve the budget problem.
+[00:23:08] SPEAKER_00: So we have to make the back flat.
+[00:23:10] SPEAKER_00: But the single curved is just all...
+[00:23:13] SPEAKER_01: Yeah, well, the single curved...
+[00:23:15] SPEAKER_00: It's just one curve.
+[00:23:16] SPEAKER_00: And not the back curved, I think.
+[00:23:18] SPEAKER_00: Yeah, okay.
+[00:23:20] SPEAKER_00: So that's one option.
+[00:23:23] SPEAKER_00: And then, yeah, then we could have it.
+[00:23:26] SPEAKER_00: But it's a main point of the looks.
+[00:23:30] SPEAKER_00: Yeah, but we'll have to cut out.
+[00:23:33] SPEAKER_00: We can't skip it.
+[00:23:34] SPEAKER_02: It's a little bit of a problem.
+[00:23:35] SPEAKER_00: No, that can be done.
+[00:23:38] SPEAKER_00: So...
+[00:23:38] SPEAKER_00: Although, can we make it with the back?
+[00:23:40] SPEAKER_00: Okay.
+[00:23:40] SPEAKER_00: A little less conversation.
+[00:23:43] SPEAKER_00: Hey, those...
+[00:23:45] SPEAKER_00: Art.
+[00:23:45] SPEAKER_00: Art.
+[00:23:46] SPEAKER_00: What are those for?
+[00:23:47] SPEAKER_00: Sorry?
+[00:23:48] SPEAKER_00: The blue fill in the memory.
+[00:23:52] SPEAKER_00: Just...
+[00:23:53] SPEAKER_00: Explanation.
+[00:23:54] SPEAKER_00: Explanation.
+[00:23:55] SPEAKER_00: I can delete it for you if you want.
+[00:23:56] SPEAKER_00: Oh, no, no.
+[00:23:57] SPEAKER_00: So if we do this, we are on 12 and a half euro.
+[00:24:03] SPEAKER_00: And we're done?
+[00:24:04] SPEAKER_00: Yeah, but does it fit with our design?
+[00:24:08] SPEAKER_00: Well, the only thing that don't...
+[00:24:11] SPEAKER_00: It's single curved.
+[00:24:12] SPEAKER_00: Yeah, it's single curved, but there's a curve in it.
+[00:24:14] SPEAKER_00: We just make the bubbles cut off the back and then we're...
+[00:24:18] SPEAKER_01: Yeah, we just make it flat.
+[00:24:20] SPEAKER_01: Okay.
+[00:24:20] SPEAKER_01: But you do...
+[00:24:22] SPEAKER_00: Look, what is the...
+[00:24:24] SPEAKER_00: If you make it double curved.
+[00:24:27] SPEAKER_00: It costs one euro more.
+[00:24:29] SPEAKER_00: Yeah.
+[00:24:30] SPEAKER_00: Make it optional.
+[00:24:32] SPEAKER_00: No, but does it have a lot of extra...
+[00:24:38] SPEAKER_00: Function.
+[00:24:38] SPEAKER_00: Function more like...
+[00:24:40] SPEAKER_01: Does it have added worth?
+[00:24:41] SPEAKER_01: Yeah.
+[00:24:41] SPEAKER_00: Aesthetic value, but not functional.
+[00:24:43] SPEAKER_00: Yeah, it's really aesthetic value.
+[00:24:44] SPEAKER_00: Aesthetic.
+[00:24:45] SPEAKER_00: Yeah.
+[00:24:46] SPEAKER_00: I mean, you make like 11 and a half euros a profit instead of 12 and a half.
+[00:24:54] SPEAKER_00: But I don't know if 12 and a half is a fixed price.
+[00:25:00] SPEAKER_01: Yeah, well, let's assume it is.
+[00:25:02] SPEAKER_01: We should assume that it is.
+[00:25:05] SPEAKER_01: Yeah.
+[00:25:05] SPEAKER_01: But I figured the kinetic would be a marketing promotion.
+[00:25:09] SPEAKER_01: If you promote kinetic remote control, I mean, that would sell better than a normal remote control.
+[00:25:19] SPEAKER_01: Yeah.
+[00:25:20] SPEAKER_01: Do you think?
+[00:25:21] SPEAKER_01: Yeah.
+[00:25:21] SPEAKER_00: Well, now you can shake your remote control.
+[00:25:23] SPEAKER_01: No, well, I mean, you can come to your neighbor and tell them,
+[00:25:26] SPEAKER_01: Ha, my remote control is kinetic.
+[00:25:29] SPEAKER_01: You have standard old battery control remote control.
+[00:25:32] SPEAKER_00: What about all the environment freaks?
+[00:25:35] SPEAKER_00: Yeah, but it doesn't fit in our cost profile.
+[00:25:38] SPEAKER_00: No.
+[00:25:39] SPEAKER_00: I think it's...
+[00:25:42] SPEAKER_00: I would like this one.
+[00:25:44] SPEAKER_00: You make a specialised extra gold version.
+[00:25:47] SPEAKER_00: Because if you want to go to kinetic, you're on 13 and a half and you must go to flat.
+[00:25:53] SPEAKER_00: And I think now it's more of a compromise thing.
+[00:26:00] SPEAKER_00: And if you make the single curve, just a big curve, then it's one big good curve.
+[00:26:12] SPEAKER_00: I was going to say nasty words, but I didn't.
+[00:26:16] SPEAKER_00: This is strange, by the way.
+[00:26:18] SPEAKER_00: Wood is cheaper than rubber.
+[00:26:21] SPEAKER_00: We thought that wood would be more expensive.
+[00:26:24] SPEAKER_00: American figures just cut down some trees.
+[00:26:27] SPEAKER_00: Yeah, maybe.
+[00:26:28] SPEAKER_00: But this is it?
+[00:26:31] SPEAKER_00: Yeah, this is it.
+[00:26:32] SPEAKER_00: Whoever makes a remote control of titanium.
+[00:26:36] SPEAKER_00: Yeah.
+[00:26:38] SPEAKER_01: It is possible, but you can't use double curves for titanium.
+[00:26:43] SPEAKER_01: That's one of the functionality.
+[00:26:44] SPEAKER_00: Okay, well, considering we have...
+[00:26:50] SPEAKER_00: Oh, no.
+[00:26:51] SPEAKER_00: We have to do all those hours again.
+[00:26:54] SPEAKER_00: One back.
+[00:26:56] SPEAKER_00: One back?
+[00:26:58] SPEAKER_00: Because on...
+[00:26:59] SPEAKER_00: No, redesigned.
+[00:27:02] SPEAKER_00: Well, we were above.
+[00:27:04] SPEAKER_00: So we did a little redesign.
+[00:27:07] SPEAKER_00: Yeah, we'll start to all over again.
+[00:27:11] SPEAKER_00: Now it's about time to talk about this project, some things.
+[00:27:18] SPEAKER_00: Was there a room for creativity in our meetings or in your individual meetings?
+[00:27:25] SPEAKER_00: I didn't think so.
+[00:27:27] SPEAKER_00: There was a lot of room for it.
+[00:27:30] SPEAKER_00: But that's mainly because of the information that was delivered to us.
+[00:27:35] SPEAKER_00: Yeah.
+[00:27:35] SPEAKER_00: It was just fixed information and get your stuff from there.
+[00:27:39] SPEAKER_00: And I couldn't go on the internet and switch my own stuff.
+[00:27:45] SPEAKER_00: That's true.
+[00:27:46] SPEAKER_00: I agree with that.
+[00:27:48] SPEAKER_01: Well, I think you two, especially you and Daniel, you both had the less creative roles in the project.
+[00:27:58] SPEAKER_01: That's true.
+[00:27:59] SPEAKER_01: For us, there was a lot of creativity.
+[00:28:00] SPEAKER_00: You could just sign up and remote if you like.
+[00:28:03] SPEAKER_00: Yeah.
+[00:28:04] SPEAKER_00: Yeah, that's true.
+[00:28:06] SPEAKER_01: I think you and I, we had more design.
+[00:28:09] SPEAKER_01: We had more room for creativity than YouTube.
+[00:28:13] SPEAKER_00: Yeah, that's true.
+[00:28:16] SPEAKER_00: How about the leadership?
+[00:28:19] SPEAKER_00: Leadership was crappy?
+[00:28:22] SPEAKER_01: The leadership wasn't crappy, it was the leader that was crappy.
+[00:28:26] SPEAKER_01: Okay, thank you very much.
+[00:28:29] SPEAKER_01: Leadership was okay.
+[00:28:35] SPEAKER_00: I thought the first meeting was a little bit of unstructured meeting.
+[00:28:41] SPEAKER_00: You could have, but it was your first no disrespect or something, but you could have structured
+[00:28:48] SPEAKER_00: a little bit more.
+[00:28:50] SPEAKER_00: I was talking most of the time, the first meeting.
+[00:28:54] SPEAKER_00: Shut up.
+[00:28:56] SPEAKER_00: Yeah.
+[00:28:56] SPEAKER_00: I noticed it too.
+[00:28:59] SPEAKER_00: I was also very unhappy, very unsatisfied about the first meeting.
+[00:29:06] SPEAKER_00: I hope that you learn from the mistakes and we will never do it again.
+[00:29:12] SPEAKER_00: Get better.
+[00:29:14] SPEAKER_00: I think the last two meetings, also we reached some good decisions.
+[00:29:19] SPEAKER_00: More consensus.
+[00:29:21] SPEAKER_00: Yeah.
+[00:29:21] SPEAKER_00: Everybody was much more constructive.
+[00:29:23] SPEAKER_00: Okay, so that's cool.
+[00:29:26] SPEAKER_00: Teamwork.
+[00:29:27] SPEAKER_00: Well, maybe that's only, yeah, well, it's for us.
+[00:29:30] SPEAKER_00: Well, we worked together on a project, but everybody has his own tasks.
+[00:29:34] SPEAKER_00: Yeah, more like presentation and some points were discussed.
+[00:29:38] SPEAKER_00: Really, teamwork with YouTube.
+[00:29:41] SPEAKER_01: Yeah, it went well.
+[00:29:44] SPEAKER_01: It's just...
+[00:29:45] SPEAKER_01: No hard feelings.
+[00:29:46] SPEAKER_00: Stupid pen, by the way.
+[00:29:48] SPEAKER_01: Yeah, we had some trouble with the pen.
+[00:29:49] SPEAKER_00: Yeah, you must push a little hard.
+[00:29:52] SPEAKER_00: Yeah, but it was something difficult.
+[00:29:56] SPEAKER_00: Just write your name right now.
+[00:29:58] SPEAKER_00: Try to write your name.
+[00:29:59] SPEAKER_00: Okay.
+[00:29:59] SPEAKER_00: In writing letters, of course.
+[00:30:06] SPEAKER_00: Normally, this block letter sign it.
+[00:30:11] SPEAKER_00: Just write your name in one line.
+[00:30:14] SPEAKER_00: It was a little bit smaller and quicker now.
+[00:30:17] SPEAKER_00: You can go quicker because then it won't notice it.
+[00:30:22] SPEAKER_00: He knows how it works.
+[00:30:23] SPEAKER_00: I followed a masterclass for this one.
+[00:30:27] SPEAKER_00: I think that's the main issue.
+[00:30:30] SPEAKER_00: Okay.
+[00:30:31] SPEAKER_00: So, about this one you were dealing with.
+[00:30:37] SPEAKER_00: Yeah.
+[00:30:38] SPEAKER_00: The digital pen.
+[00:30:40] SPEAKER_00: The idea is great, but the work probably.
+[00:30:43] SPEAKER_00: The digital pen, I thought the first time I did individual work, I used it.
+[00:30:48] SPEAKER_00: And the first two meetings, I brought it with me, but I didn't use it at all after the first meeting.
+[00:30:56] SPEAKER_00: No, I have it with me, but it's not real use.
+[00:31:00] SPEAKER_01: No, it doesn't have that much added value to it.
+[00:31:02] SPEAKER_00: As I said a few moments ago, I would like myself to write it with a normal pen because it's almost the same concept.
+[00:31:12] SPEAKER_00: But you can just more simply put it on a scanner.
+[00:31:16] SPEAKER_00: It's the same concept as the pen.
+[00:31:18] SPEAKER_00: You have to download the software very slow.
+[00:31:23] SPEAKER_00: And it is still your own handwriting.
+[00:31:26] SPEAKER_00: It doesn't give any added value.
+[00:31:29] SPEAKER_00: Not really, no.
+[00:31:32] SPEAKER_00: And the smart board is useful, but the pen is not user-friendly, I think.
+[00:31:39] SPEAKER_00: It takes a lot of time to draw things and to write things.
+[00:31:42] SPEAKER_00: That's not very precise, we're trying to...
+[00:31:45] SPEAKER_00: Like when you do this?
+[00:31:46] SPEAKER_00: Yeah, and you write your name in a normal size.
+[00:31:54] SPEAKER_00: Smaller.
+[00:31:55] SPEAKER_00: Smaller?
+[00:31:56] SPEAKER_00: Yeah, smaller, just like when you're writing on a letter.
+[00:32:00] SPEAKER_00: Yeah, but that's not...
+[00:32:01] SPEAKER_00: When you send it at a foreign audience, you don't write...
+[00:32:05] SPEAKER_00: As you saw on this drawing, open this one or that one.
+[00:32:12] SPEAKER_00: Yeah, we have more problems even here.
+[00:32:14] SPEAKER_00: When we try to draw these buttons, it's almost impossible if you can clear roundings when you're...
+[00:32:21] SPEAKER_00: But maybe there's some function with...
+[00:32:25] SPEAKER_00: And the eraser was not a problem, it's this large.
+[00:32:29] SPEAKER_00: When you try to erase this line.
+[00:32:31] SPEAKER_00: Yeah.
+[00:32:33] SPEAKER_00: Well, I'm gonna erase my name.
+[00:32:35] SPEAKER_00: I'm gonna erase my name.
+[00:32:38] SPEAKER_00: Yeah, it's a big eraser.
+[00:32:40] SPEAKER_00: New ideas?
+[00:32:43] SPEAKER_00: What kind of new ideas?
+[00:32:45] SPEAKER_00: Well, the idea of the touchscreen is...
+[00:32:49] SPEAKER_02: Yeah, to you.
+[00:32:52] SPEAKER_02: Go on.
+[00:32:54] SPEAKER_00: I'm just...
+[00:32:54] SPEAKER_00: New ideas about the working of this software, about the project, about remote controls?
+[00:33:00] SPEAKER_00: I don't know what I mean.
+[00:33:10] SPEAKER_00: Did you hear what you said?
+[00:33:12] SPEAKER_00: I don't know what I mean.
+[00:33:14] SPEAKER_00: I don't know what I mean.
+[00:33:17] SPEAKER_00: Oh, I have some figure here.
+[00:33:21] SPEAKER_00: The evaluation.
+[00:33:24] SPEAKER_00: Oh yeah.
+[00:33:24] SPEAKER_00: The mean number is 1.86.
+[00:33:30] SPEAKER_00: That's interesting.
+[00:33:30] SPEAKER_00: So that's fairly good, I think.
+[00:33:33] SPEAKER_00: Okay, because what does it mean?
+[00:33:34] SPEAKER_00: So that all the requirements are true or very true.
+[00:33:42] SPEAKER_00: Okay.
+[00:33:43] SPEAKER_00: Yeah, okay.
+[00:33:45] SPEAKER_00: Thank you, expert.
+[00:33:49] SPEAKER_00: But the new ideas found with working with this software?
+[00:33:54] SPEAKER_00: Not really.
+[00:33:56] SPEAKER_00: They have to improve it.
+[00:33:57] SPEAKER_00: The concept is okay.
+[00:33:58] SPEAKER_00: Yeah, I think.
+[00:33:59] SPEAKER_00: But it has to be quicker.
+[00:34:01] SPEAKER_00: It's still opening my program.
+[00:34:04] SPEAKER_00: Almost my entire computer is locked up during the process.
+[00:34:08] SPEAKER_00: And it just takes too many time.
+[00:34:11] SPEAKER_00: People will still feel the need to write it quickly on a page
+[00:34:15] SPEAKER_00: and not download it and save it.
+[00:34:17] SPEAKER_00: You are expected to be more user-friendly.
+[00:34:25] SPEAKER_00: When you use a pen, you can just draw like you draw normally.
+[00:34:29] SPEAKER_00: Maybe the idea you proposed is a screen here.
+[00:34:35] SPEAKER_00: And you draw it and it's placed over there.
+[00:34:39] SPEAKER_00: Yeah.
+[00:34:40] SPEAKER_00: Or at least when you don't have to adapt to the technology,
+[00:34:45] SPEAKER_00: just you can write in a way you normally write.
+[00:34:48] SPEAKER_00: And now you have to keep constantly in mind
+[00:34:51] SPEAKER_00: that you're drawing on this screen.
+[00:34:53] SPEAKER_00: And that's a very bad concept.
+[00:34:55] SPEAKER_00: Yeah, that's true.
+[00:34:56] SPEAKER_00: Very bad.
+[00:34:57] SPEAKER_00: I think this is better than regular flip-overs.
+[00:35:02] SPEAKER_00: Yeah, it can be safely easier.
+[00:35:05] SPEAKER_00: But if you're in normal flip-over,
+[00:35:08] SPEAKER_00: a lot of people write text.
+[00:35:10] SPEAKER_00: It's not a text option.
+[00:35:12] SPEAKER_00: And writing text, you've got to really do your best to write.
+[00:35:16] SPEAKER_00: And maybe some functions for a circle or a square.
+[00:35:24] SPEAKER_00: You have to draw it yourself now.
+[00:35:27] SPEAKER_00: Or maybe even insert picture.
+[00:35:28] SPEAKER_00: If you have some presentation.
+[00:35:31] SPEAKER_01: Or text function.
+[00:35:32] SPEAKER_01: Just type text.
+[00:35:34] SPEAKER_01: That would be excellent.
+[00:35:36] SPEAKER_00: But insert image isn't available.
+[00:35:41] SPEAKER_00: Because then you could picture from scanner clip on.
+[00:35:44] SPEAKER_00: That can be done already.
+[00:35:46] SPEAKER_00: But not the hyperlink.
+[00:35:48] SPEAKER_00: Predefined squares, I think.
+[00:35:51] SPEAKER_00: What if you do like hyperlink?
+[00:35:54] SPEAKER_00: Type www.google.com
+[00:36:00] SPEAKER_00: Realreaction.nl
+[00:36:07] SPEAKER_00: You'll just make a link in...
+[00:36:11] SPEAKER_00: Well, that's nice.
+[00:36:13] SPEAKER_00: There's one way to double-click it.
+[00:36:17] SPEAKER_00: Maybe if you're not using the eraser.
+[00:36:22] SPEAKER_00: Erasing.
+[00:36:23] SPEAKER_00: Sorry.
+[00:36:24] SPEAKER_00: Select.
+[00:36:27] SPEAKER_00: Double-click.
+[00:36:28] SPEAKER_00: Okay.
+[00:36:30] SPEAKER_00: As you saw.
+[00:36:33] SPEAKER_00: You have a little...
+[00:36:37] SPEAKER_00: You can go...
+[00:36:40] SPEAKER_00: There.
+[00:36:43] SPEAKER_00: So the functionality is there.
+[00:36:46] SPEAKER_00: It's not ideal.
+[00:36:48] SPEAKER_00: It costs a lot of time to...
+[00:36:51] SPEAKER_00: To use.
+[00:36:53] SPEAKER_00: And that's a pity.
+[00:36:54] SPEAKER_00: If you have 30, 40 minutes.
+[00:36:58] SPEAKER_00: For this kind of thing.
+[00:36:59] SPEAKER_00: And we are now with four people.
+[00:37:01] SPEAKER_00: Imagine you are here with ten people.
+[00:37:04] SPEAKER_00: That's mostly the case.
+[00:37:06] SPEAKER_00: With management you get two minutes to make your case.
+[00:37:09] SPEAKER_00: Two minutes of drawing.
+[00:37:12] SPEAKER_00: Whether you use PowerPoint.
+[00:37:14] SPEAKER_00: And work it out in advance.
+[00:37:15] SPEAKER_00: And one or two things you have to draw when you're there.
+[00:37:19] SPEAKER_00: Use a flipboard.
+[00:37:21] SPEAKER_00: What I really miss also is...
+[00:37:25] SPEAKER_00: Is a hurdle.
+[00:37:27] SPEAKER_00: It's a decision...
+[00:37:29] SPEAKER_00: Decision system.
+[00:37:31] SPEAKER_00: Like...
+[00:37:34] SPEAKER_00: With evaluation.
+[00:37:36] SPEAKER_00: You have to...
+[00:37:38] SPEAKER_00: Pulse like...
+[00:37:39] SPEAKER_00: What do you want? The one or two?
+[00:37:42] SPEAKER_00: Maybe a little application like...
+[00:37:48] SPEAKER_00: Give your number.
+[00:37:49] SPEAKER_00: And click one, two, three, four, five, six, seven.
+[00:37:52] SPEAKER_00: Just like you said.
+[00:37:53] SPEAKER_00: With a screen which you can write.
+[00:37:56] SPEAKER_00: Also a kind of voting.
+[00:37:59] SPEAKER_00: Voting application.
+[00:38:00] SPEAKER_00: Just a little group decision application.
+[00:38:03] SPEAKER_01: But the problem is...
+[00:38:05] SPEAKER_01: You can't discuss anything.
+[00:38:07] SPEAKER_01: You can.
+[00:38:08] SPEAKER_01: But you will discuss a lot less than...
+[00:38:11] SPEAKER_01: Like we did now.
+[00:38:12] SPEAKER_01: I mean...
+[00:38:14] SPEAKER_01: One person maybe said three.
+[00:38:17] SPEAKER_01: But we said...
+[00:38:19] SPEAKER_01: No, I'll think two.
+[00:38:20] SPEAKER_01: Because this and this.
+[00:38:21] SPEAKER_01: And then you can react on it.
+[00:38:23] SPEAKER_01: But if you put a three on it.
+[00:38:26] SPEAKER_01: Just figure while everybody knows what I'm knowing.
+[00:38:29] SPEAKER_01: So they'll just put a two on.
+[00:38:31] SPEAKER_01: Yeah, of course.
+[00:38:32] SPEAKER_00: But you can still discuss about it.
+[00:38:36] SPEAKER_00: But click it in an application.
+[00:38:38] SPEAKER_00: That's a lot easier to process.
+[00:38:41] SPEAKER_01: Yeah, for processing part.
+[00:38:44] SPEAKER_01: But I think the idea of one person entering it.
+[00:38:48] SPEAKER_01: And the rest discussing it.
+[00:38:49] SPEAKER_01: That isn't that bad idea actually.
+[00:38:53] SPEAKER_01: Not that your opinion isn't valued.
+[00:38:56] SPEAKER_01: But still.
+[00:38:57] SPEAKER_01: Yeah.
+[00:38:59] SPEAKER_01: Okay.
+[00:39:01] SPEAKER_00: That's it.
+[00:39:02] SPEAKER_00: Well, just about.
+[00:39:04] SPEAKER_00: When are we going to produce it?
+[00:39:07] SPEAKER_00: Yeah, tomorrow.
+[00:39:08] SPEAKER_00: Celebrate.
+[00:39:09] SPEAKER_00: The costs are within the budget.
+[00:39:11] SPEAKER_00: The project is evaluated.
+[00:39:13] SPEAKER_00: But before we go to celebrate.
+[00:39:16] SPEAKER_00: I have a little question which you can't answer.
+[00:39:19] SPEAKER_00: Because there must be some kind of entry port.
+[00:39:22] SPEAKER_00: I'm busy with the entry port right now.
+[00:39:25] SPEAKER_00: You might think what the hell is he doing?
+[00:39:27] SPEAKER_00: What is an entry port?
+[00:39:28] SPEAKER_00: About all the meetings.
+[00:39:30] SPEAKER_00: What we have decided.
+[00:39:31] SPEAKER_00: A report of this day.
+[00:39:33] SPEAKER_00: That must be made.
+[00:39:34] SPEAKER_00: But I don't know.
+[00:39:36] SPEAKER_00: Here is standing.
+[00:39:37] SPEAKER_00: Well, we can celebrate now.
+[00:39:39] SPEAKER_00: You have 10 minutes left.
+[00:39:41] SPEAKER_00: I read.
+[00:39:43] SPEAKER_00: You have now 10 minutes left.
+[00:39:44] SPEAKER_00: To finish up the entry port.
+[00:39:46] SPEAKER_00: Well, that can be done.
+[00:39:47] SPEAKER_00: Maybe we can do it together.
+[00:39:49] SPEAKER_00: You can see what I've.
+[00:39:51] SPEAKER_00: I will put it on a storyboard.
+[00:39:56] SPEAKER_00: You can see it.
+[00:39:59] SPEAKER_00: Because I think it will.
+[00:40:01] SPEAKER_00: It must be.
+[00:40:01] SPEAKER_00: You already made a beta version?
+[00:40:05] SPEAKER_00: Yes.
+[00:40:05] SPEAKER_00: It is now with 75 pages.
+[00:40:11] SPEAKER_01: Yes.
+[00:40:12] SPEAKER_01: 75 pages.
+[00:40:14] SPEAKER_00: Just a moment.
+[00:40:16] SPEAKER_00: Okay Daniel.
+[00:40:23] SPEAKER_00: Do you want a chair?
+[00:40:25] SPEAKER_00: Maybe.
+[00:40:26] SPEAKER_00: A chair, man.
+[00:40:27] SPEAKER_00: No, no, no.
+[00:40:28] SPEAKER_00: You can read it.
+[00:40:31] SPEAKER_00: Here it is.
+[00:40:32] SPEAKER_01: So you finish it actually.
+[00:40:34] SPEAKER_01: So we just have to read it.
+[00:40:35] SPEAKER_01: And say yes or no.
+[00:40:37] SPEAKER_00: Well, it's not read only.
+[00:40:40] SPEAKER_00: But it's not finished yet.
+[00:40:42] SPEAKER_00: For finishing.
+[00:40:45] SPEAKER_00: This is about the functional design.
+[00:40:47] SPEAKER_00: The management expert here.
+[00:40:49] SPEAKER_00: You changed that.
+[00:40:51] SPEAKER_00: When I said it.
+[00:40:53] SPEAKER_00: I remember.
+[00:40:53] SPEAKER_00: It's a read only version.
+[00:40:55] SPEAKER_00: But you can save it under another name.
+[00:40:59] SPEAKER_00: Marketing expert.
+[00:40:59] SPEAKER_00: Okay.
+[00:41:03] SPEAKER_00: About three functions.
+[00:41:04] SPEAKER_00: Which are most used.
+[00:41:07] SPEAKER_00: Which must immediately be visible.
+[00:41:10] SPEAKER_00: On our remote control.
+[00:41:12] SPEAKER_00: It must be.
+[00:41:14] SPEAKER_00: Simple to use.
+[00:41:15] SPEAKER_00: Very clear what to do.
+[00:41:16] SPEAKER_00: And the younger people.
+[00:41:18] SPEAKER_00: So this is really about.
+[00:41:20] SPEAKER_00: What kind of things must be in it.
+[00:41:23] SPEAKER_00: Maybe.
+[00:41:23] SPEAKER_00: Maybe.
+[00:41:30] SPEAKER_00: The.
+[00:41:31] SPEAKER_00: I understand you.
+[00:41:32] SPEAKER_00: I can talk a little bit Dutch.
+[00:41:34] SPEAKER_00: You have to put.
+[00:41:36] SPEAKER_00: Switch channels.
+[00:41:38] SPEAKER_00: At the top because that's the most.
+[00:41:40] SPEAKER_00: Function.
+[00:41:40] SPEAKER_00: At the second.
+[00:41:43] SPEAKER_00: I really didn't.
+[00:41:45] SPEAKER_00: Volume changing.
+[00:41:47] SPEAKER_00: Switch.
+[00:41:51] SPEAKER_00: You go there.
+[00:41:52] SPEAKER_00: And you go.
+[00:41:53] SPEAKER_00: There.
+[00:41:55] SPEAKER_00: Maybe I can.
+[00:41:58] SPEAKER_00: Do it.
+[00:41:59] SPEAKER_00: One, two, three.
+[00:42:01] SPEAKER_00: Very good.
+[00:42:02] SPEAKER_00: If the order is important.
+[00:42:05] SPEAKER_00: That's the word for full order.
+[00:42:10] SPEAKER_00: Then the conceptual design.
+[00:42:14] SPEAKER_00: All the things we have discussed.
+[00:42:16] SPEAKER_00: The energy.
+[00:42:18] SPEAKER_00: Which turn out to be.
+[00:42:19] SPEAKER_00: Battery.
+[00:42:21] SPEAKER_00: Maybe you can add it later.
+[00:42:23] SPEAKER_00: We decided.
+[00:42:25] SPEAKER_00: Because of the cost.
+[00:42:27] SPEAKER_00: It is still double curved rubber.
+[00:42:29] SPEAKER_00: The flashy.
+[00:42:30] SPEAKER_00: The removable.
+[00:42:34] SPEAKER_01: It's not double anymore.
+[00:42:35] SPEAKER_00: Not double anymore.
+[00:42:37] SPEAKER_00: But this is what.
+[00:42:38] SPEAKER_01: Was initial.
+[00:42:41] SPEAKER_00: And the added functions like that.
+[00:42:43] SPEAKER_00: The parent control.
+[00:42:45] SPEAKER_00: Touch screen.
+[00:42:47] SPEAKER_00: Just a summary of what we had discussed.
+[00:42:50] SPEAKER_00: One small thing.
+[00:42:51] SPEAKER_00: The added functions.
+[00:42:52] SPEAKER_01: Was it included in the cost?
+[00:42:54] SPEAKER_01: I don't think so.
+[00:42:55] SPEAKER_00: It's very cheap.
+[00:42:58] SPEAKER_00: Maybe you.
+[00:43:00] SPEAKER_00: You come at.
+[00:43:01] SPEAKER_00: It's not very cheap.
+[00:43:03] SPEAKER_00: It's very necessary.
+[00:43:04] SPEAKER_00: No, but it's.
+[00:43:07] SPEAKER_00: Development inside cooperation.
+[00:43:10] SPEAKER_00: Like.
+[00:43:11] SPEAKER_00: We don't have to buy parental control.
+[00:43:13] SPEAKER_00: Our own people can.
+[00:43:16] SPEAKER_00: Yeah.
+[00:43:16] SPEAKER_00: It has some costs.
+[00:43:19] SPEAKER_00: So we can discuss that.
+[00:43:22] SPEAKER_00: We can discuss that kind of things.
+[00:43:24] SPEAKER_00: I think with.
+[00:43:26] SPEAKER_00: With the board of.
+[00:43:28] SPEAKER_00: Of direction.
+[00:43:29] SPEAKER_00: What's the company called?
+[00:43:31] SPEAKER_00: I just keep forgetting it.
+[00:43:33] SPEAKER_00: Real reaction.
+[00:43:34] SPEAKER_00: Real reaction.
+[00:43:38] SPEAKER_00: Real reaction.
+[00:43:40] SPEAKER_00: I think.
+[00:43:41] SPEAKER_00: So anybody.
+[00:43:43] SPEAKER_00: Misses something here about.
+[00:43:44] SPEAKER_00: The end conclusion.
+[00:43:46] SPEAKER_00: That's what I'm going to write.
+[00:43:48] SPEAKER_00: Still the end conclusion.
+[00:43:49] SPEAKER_00: That's all.
+[00:43:50] SPEAKER_00: In here nothing.
+[00:43:52] SPEAKER_00: The decision to make.
+[00:43:54] SPEAKER_00: The buttons on the top and the.
+[00:43:56] SPEAKER_00: Manual on the.
+[00:43:58] SPEAKER_00: Bottom.
+[00:43:59] SPEAKER_00: Clearly touch screen you've mentioned.
+[00:44:03] SPEAKER_00: Yeah touch screen.
+[00:44:03] SPEAKER_00: Yeah but the decisions.
+[00:44:06] SPEAKER_00: Are put in the.
+[00:44:07] SPEAKER_00: Conclusion I think.
+[00:44:09] SPEAKER_00: Why we decided to.
+[00:44:11] SPEAKER_00: Yeah LCD.
+[00:44:13] SPEAKER_00: Yeah okay well I can.
+[00:44:15] SPEAKER_00: Re-design.
+[00:44:17] SPEAKER_00: Something now.
+[00:44:18] SPEAKER_00: Yeah.
+[00:44:21] SPEAKER_00: Because I think it will.
+[00:44:23] SPEAKER_00: Five minutes from.
+[00:44:24] SPEAKER_00: Before you change anything maybe.
+[00:44:38] SPEAKER_00: You can.
+[00:44:40] SPEAKER_00: Select file and export.
+[00:44:41] SPEAKER_00: And then the CPEG files.
+[00:44:43] SPEAKER_00: Yeah but then you add the same thing.
+[00:44:45] SPEAKER_00: Eight and we have.
+[00:44:47] SPEAKER_00: Another blank one.
+[00:44:48] SPEAKER_00: Example of children.
+[00:44:50] SPEAKER_00: Oh wait.
+[00:45:08] SPEAKER_00: Yeah.
+[00:45:10] SPEAKER_00: A new.
+[00:45:12] SPEAKER_00: Commercial logo.
+[00:45:21] SPEAKER_00: That's a play take.
+[00:45:22] SPEAKER_00: Don't save it eh.
+[00:45:25] SPEAKER_00: Oh that's cool Tim.
+[00:45:40] SPEAKER_00: Finish meeting now.
+[00:45:41] SPEAKER_00: Why are only the first five.
+[00:45:44] SPEAKER_00: I'm going to finish my report.
+[00:45:47] SPEAKER_00: Okay.
+[00:45:49] SPEAKER_01: Hereby the meeting is finished.
+[00:45:52] SPEAKER_00: You declare.
+[00:45:53] SPEAKER_00: I am the one who can say that.
+[00:45:55] SPEAKER_00: Yeah.
+[00:45:56] SPEAKER_00: Hereby the meeting is finished.
+[00:45:58] SPEAKER_00: Yeah.
+[00:46:05] SPEAKER_00: Okay.
+[00:46:07] SPEAKER_00: How about the entry board.
+[00:46:15] SPEAKER_00: Yeah.
+[00:46:15] SPEAKER_03: And the other ones.
+[00:46:17] SPEAKER_03: While you are finishing the report.
+[00:46:18] SPEAKER_03: The other ones only takes five minutes.
+[00:46:26] SPEAKER_03: We explain to you later.
+[00:46:28] SPEAKER_03: It's just five minutes.
+[00:46:29] SPEAKER_03: Because we are already early.
+[00:46:31] SPEAKER_03: Okay.
+[00:46:34] SPEAKER_03: Okay.
+[00:46:35] SPEAKER_00: You have a lot of tools in this.
+[00:46:36] SPEAKER_00: Okay.
+[00:46:45] SPEAKER_00: What the fuck.
+[00:46:47] SPEAKER_00: What the fuck.
+[00:46:54] SPEAKER_01: That is quite an irritating sound.
+[00:46:59] SPEAKER_00: That's all my questionary.

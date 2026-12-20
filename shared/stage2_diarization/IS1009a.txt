@@ -1,0 +1,117 @@
+[00:00:28] SPEAKER_00: and then where's the other one? Oh, here. Okay. Everybody ready? I think so. I think the first
+[00:00:58] SPEAKER_01: thing we do is introduce ourselves. Yeah, that's a good plan. And with name and what your function is,
+[00:01:05] SPEAKER_02: so maybe we start with you. Yeah, my name is Fransena and I'm a user interface. My role is
+[00:01:13] SPEAKER_02: the main responsibility is user interface and my role is to design a television remote control.
+[00:01:21] SPEAKER_03: Okay. And I'm a marketing person. I want to figure out how to sell them.
+[00:01:27] SPEAKER_02: And your name is? My name is Eileen. Okay. Yeah, I'm John V. I'm my role as industrial designer
+[00:01:35] SPEAKER_02: and my responsibilities are deal with the technical functional designs and specifications of user
+[00:01:44] SPEAKER_01: interface and dealing with user interface design. Very good. And as you already know,
+[00:01:49] SPEAKER_01: I'm Betsy. I'm the project manager for today. So why don't we look at the presentation to see what
+[00:01:56] SPEAKER_01: we really are supposed to do? Okay. Yes, opening, quaintance, tool training. Well, the tools,
+[00:02:07] SPEAKER_01: I think we already, I guess the tool is really the computer as far as I can see.
+[00:02:12] SPEAKER_01: We get each of us will get instructions and we'll take it from their project plan that
+[00:02:18] SPEAKER_01: falls under the same heading pretty much. I don't think we have any great discussion at this point.
+[00:02:29] SPEAKER_01: Here is what this thing should be. This thing we are going to design is a new remote control
+[00:02:37] SPEAKER_01: should be original, trendy, and of course user friendly.
+[00:02:44] SPEAKER_00: So maybe you want to make some notes of that. Okay. Here is what the functional design
+[00:03:19] SPEAKER_01: is supposed to achieve. That is, it's going to be individual work and then at the meeting we'll discuss
+[00:03:29] SPEAKER_01: what we have come up with. The same goes for the conceptual design. There will be individual work
+[00:03:36] SPEAKER_01: and then discussion afterwards. Detailed design. Okay. Same thing, basically.
+[00:03:42] SPEAKER_03: Three different types of design that we're going to be concerned with.
+[00:03:45] SPEAKER_03: Mm-hmm. I can't write this thing. Maybe we should redesign it.
+[00:04:11] SPEAKER_03: Yes. After we finish the remote control, we'll get to that.
+[00:04:19] SPEAKER_01: Then tool training, try out the whiteboard, but it's even control their favorite animal. Does
+[00:04:24] SPEAKER_01: anybody want to go and see how the whiteboard works so that in case we have to in the next
+[00:04:30] SPEAKER_01: meeting present something on the whiteboard, you want to go Eileen and. Okay, I'll see what
+[00:04:36] SPEAKER_03: I can do. Without hanging yourself. See if I remember how to draw a kitty cat or a rabbit or something.
+[00:04:47] SPEAKER_01: And remember you have to press so it works. So that it will record. Okay.
+[00:04:56] SPEAKER_03: Traditional kitty cat. That's a fat cat. I'm a very fat cat.
+[00:05:15] SPEAKER_01: And it likes to sit like that. Okay. Okay. And you're Francine, right? Would you like just to
+[00:05:23] SPEAKER_01: see how it feels so that you have a little idea? Am I supposed to wipe off that? No, no, no, that's
+[00:05:31] SPEAKER_03: okay. No, okay. I don't know. Get to that later. Okay. What should I draw? I'm going to draw a snake.
+[00:05:56] SPEAKER_03: Oh, okay. I hope the kitty cat is hungry because I don't like snakes.
+[00:06:07] SPEAKER_01: Here's a project finance, which of course we all have to think about when we design this thing.
+[00:06:13] SPEAKER_01: Selling price is supposed to be 25 euro. Profit aim for the company is 50 million euro.
+[00:06:22] SPEAKER_01: The market range unlimited, meaning international. Okay. And the production cost should not exceed,
+[00:06:30] SPEAKER_01: hopefully should be less than 1250 euro. Okay, that should keep everybody on their toes and
+[00:06:37] SPEAKER_01: challenged. So these are all things, of course, to remember with the budget and when you design
+[00:06:49] SPEAKER_01: to materials cost, etc. Now, the discussion, I guess, is does any one of you have experience with
+[00:07:06] SPEAKER_01: remote control? We use them, we use them right every day. And
+[00:07:16] SPEAKER_01: now having used the remote control for years, does anybody already have like an idea, like things
+[00:07:22] SPEAKER_01: you didn't like with it, things you would like to change, things you would like to improve with
+[00:07:27] SPEAKER_01: this thing? Any first ideas? Would you like to be smaller, bigger, have more buttons on it,
+[00:07:36] SPEAKER_01: or maybe clearly better marked buttons, you know, things like that? Yes, I feel that all the
+[00:07:42] SPEAKER_02: remote should be very compact. Small, right. Those which we get here nowadays, it's very long.
+[00:07:49] SPEAKER_02: And it should have multipurpose, like the remote control which we use for TV, it should be used
+[00:07:57] SPEAKER_02: for some other purpose also, like controlling the temperature inside the house or for air
+[00:08:04] SPEAKER_01: conditioners or for heating systems. So it should be a multifunctional gadget that would
+[00:08:11] SPEAKER_01: control all your household machines, basically. 12.50 euros per. Well, who knows if we get a really
+[00:08:25] SPEAKER_03: good designer, maybe we can do that. We certainly can try to, I agree with her, that to market
+[00:08:31] SPEAKER_03: something successfully, it should do some more things. It should be something new, it should
+[00:08:35] SPEAKER_01: do something different than just what we have. Now, of course, the other thing to think there
+[00:08:39] SPEAKER_02: is maybe the design. Yeah, design should be, yeah, it should be different, almost all the
+[00:08:44] SPEAKER_01: trends, you know, like earlier we saw maybe it should be something trendy, you know,
+[00:08:47] SPEAKER_01: maybe different colors or materials or, you know, so yeah, shapes, right, you know,
+[00:08:55] SPEAKER_01: like kidney shaped, feels better in your hand or something, you know. Okay, friendly shape,
+[00:09:00] SPEAKER_03: that would help. I think another thing that would help is if it beeps when you clap,
+[00:09:06] SPEAKER_03: because I think one of the big things that happens is people lose them, they can't find it.
+[00:09:12] SPEAKER_01: That is true, because they put a newspaper or they put it behind a plant or, you know,
+[00:09:17] SPEAKER_01: whatever, and suddenly the phone rings and they want to turn the TV off and say,
+[00:09:22] SPEAKER_01: oh yeah, the hell is my remote control, yeah. Well, or yeah, or if it's really,
+[00:09:28] SPEAKER_01: if it's really in a dark spot that it gives out a sound or a signal.
+[00:09:32] SPEAKER_01: So actually there, if lost, a light should blink, if lost a signal, throw a signal, you know.
+[00:09:41] SPEAKER_02: Yeah, maybe it should have a light so that we can, we can just recognize where it is.
+[00:09:45] SPEAKER_01: Exactly, I mean, just that's why I say I'm just saying throw a signal, meaning just whether it's
+[00:09:50] SPEAKER_03: a beep or whether a light or do you think a good clue for that is that it would respond to a clap
+[00:09:59] SPEAKER_03: or respond to your voice or it would respond, what should you have to do to make it beep or blink?
+[00:10:05] SPEAKER_01: Okay, my idea is maybe that the minute it's really hidden, in other words, if it's like
+[00:10:12] SPEAKER_01: in a dark spot, meaning, you know, like newspaper is on top, a sweater is on top,
+[00:10:17] SPEAKER_01: or it's behind a plant, at that moment it's like, it's like what you call it the light
+[00:10:24] SPEAKER_01: sensors, you know, in that moment it has a sensor, it gets a certain darkness,
+[00:10:30] SPEAKER_01: it has a sensor and it gives out a signal, whether that be a light signal or a beep,
+[00:10:34] SPEAKER_01: I mean that we can discuss that later, you know.
+[00:10:38] SPEAKER_03: So the light sensor would activate the signal?
+[00:10:41] SPEAKER_01: That's right, you know, that would be right, you have to have some kind of sensor.
+[00:10:45] SPEAKER_01: And I think voice or clapping that's not specific enough. I know there are the
+[00:10:51] SPEAKER_01: lamps and stuff, you know, you can clap on and off, but I think they only work to a certain degree.
+[00:10:57] SPEAKER_03: But it could be someplace really obvious and you still wouldn't be able to find it.
+[00:11:05] SPEAKER_03: Because you're silly, because people are silly.
+[00:11:07] SPEAKER_01: Oh yeah, well, but then those people, we can't help everybody.
+[00:11:10] SPEAKER_03: Well, if we're like on top of your bookcase and you usually kept it on the coffee table,
+[00:11:17] SPEAKER_03: you know, you have to move along.
+[00:11:19] SPEAKER_01: Yeah, we have to move along, but I think we have some good points to start
+[00:11:23] SPEAKER_01: with here. Okay, the next meeting will be in 30 minutes.
+[00:11:28] SPEAKER_01: I think you all, did you get the notices on your computer for this?
+[00:11:32] SPEAKER_01: Okay, so will you get the notice?
+[00:11:36] SPEAKER_01: The working design, I guess that's the function ID.
+[00:11:41] SPEAKER_01: Who is this industrial designer?
+[00:11:43] SPEAKER_01: Yeah, that's you.
+[00:11:44] SPEAKER_02: Yeah, it's functional.
+[00:11:45] SPEAKER_02: Yeah, exactly.
+[00:11:46] SPEAKER_01: Okay, so we're looking for a working design when we come back.
+[00:11:51] SPEAKER_02: Working design, yeah, it's a technical functional design.
+[00:11:55] SPEAKER_01: And then the technical function, you're the technical function, so you're the working design.
+[00:12:00] SPEAKER_01: So you have a working design and then a functional design.
+[00:12:04] SPEAKER_01: And the marketing manager is coming up with some user requirement specification,
+[00:12:10] SPEAKER_01: like friendliness and what we just discussed in general.
+[00:12:14] SPEAKER_01: That would be your idea.
+[00:12:15] SPEAKER_01: And of course, price, that the price is a good price.
+[00:12:21] SPEAKER_01: I mean, the price is given, but that was...
+[00:12:24] SPEAKER_03: We have to justify that price by having sufficient features to make it sell at that price.
+[00:12:29] SPEAKER_03: That's right.
+[00:12:31] SPEAKER_01: And you know, you will get specific instructions for that.
+[00:12:36] SPEAKER_01: I think that's the end of the show.
+[00:12:37] SPEAKER_01: Yeah, so we have, well, we have two, three minutes.
+[00:12:51] SPEAKER_01: Any questions at this point or suggestions?
+[00:12:57] SPEAKER_01: I think basically, you will get instructions to work with.
+[00:13:02] SPEAKER_01: And if you have any questions, I guess you can...
+[00:13:07] SPEAKER_03: I think I have enough to think about for our next meeting.
+[00:13:11] SPEAKER_03: How about you people?
+[00:13:13] SPEAKER_03: I think, yeah.
+[00:13:15] SPEAKER_03: Okay.
+[00:13:16] SPEAKER_03: All right.
+[00:13:16] SPEAKER_01: Well, then we see you in about 30 minutes and see what we can come up with.
+[00:13:23] SPEAKER_01: Okay.
+[00:13:24] SPEAKER_01: Very good.
+[00:13:24] SPEAKER_01: Okay.
+[00:13:25] SPEAKER_01: Yes.

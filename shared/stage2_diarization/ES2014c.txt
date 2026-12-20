@@ -1,0 +1,849 @@
+[00:00:07] SPEAKER_00: If you signed off the page, shall I just kind of press the box to see what happens?
+[00:01:57] SPEAKER_01: Good, so shall design meeting.
+[00:02:03] SPEAKER_01: Okay, so, right, well, from the last meeting I was trying to send you the minutes,
+[00:02:15] SPEAKER_01: but it didn't work out too well, so maybe in sort of a quick summary of the last meeting
+[00:02:25] SPEAKER_01: I can quickly give you what we had.
+[00:02:39] SPEAKER_01: So, right, so we had the fact that we're going to have the logo,
+[00:02:51] SPEAKER_01: the company logo in its color scheme incorporated onto the device, the remote device.
+[00:02:58] SPEAKER_01: We had made our decisions about, made our decisions about the device itself
+[00:03:10] SPEAKER_01: that was going to be simple to make it nearly complete the project in time.
+[00:03:15] SPEAKER_01: We're going to have effectively two pages, the front page,
+[00:03:20] SPEAKER_01: which had the features that the customers most wanted,
+[00:03:24] SPEAKER_01: and then the backup features on the second page,
+[00:03:28] SPEAKER_01: so that it would meet the technical requirements,
+[00:03:34] SPEAKER_01: and the customers wouldn't have to look at them too often, only as and when required.
+[00:03:40] SPEAKER_01: So, so basically what decisions have we made?
+[00:03:49] SPEAKER_01: Have there been any changes?
+[00:03:52] SPEAKER_02: I think we will have a presentation again, so we'll go through those.
+[00:03:55] SPEAKER_01: Three presentations, yeah.
+[00:03:57] SPEAKER_02: So, shall I go first?
+[00:03:58] SPEAKER_01: Yeah, fine.
+[00:04:09] SPEAKER_02: I'll see if I can make this a little more smooth, in the last one.
+[00:04:54] SPEAKER_02: Basically, for the components design,
+[00:05:01] SPEAKER_02: the next step is basically the way the remote is going to work
+[00:05:05] SPEAKER_02: is still the same idea as before.
+[00:05:06] SPEAKER_02: We still have the user interface, which is all the buttons we're going to incorporate.
+[00:05:11] SPEAKER_02: Then there is a chip and still the sender.
+[00:05:16] SPEAKER_02: So, yes, this is out there, including the power supply as well.
+[00:05:20] SPEAKER_02: I'll go into my findings in each of these areas.
+[00:05:25] SPEAKER_02: First in the power supply, we have the option of just the standard battery.
+[00:05:33] SPEAKER_02: There's a dynamo.
+[00:05:35] SPEAKER_02: If you think of the old torches, which you wind up, that kind of idea.
+[00:05:41] SPEAKER_02: There's a kinetic option, which is any of you who have seen those new watches,
+[00:05:46] SPEAKER_02: which you power up by waving around.
+[00:05:49] SPEAKER_02: It requires a small amount of movement, which would mean the batteries wouldn't have to be replaced.
+[00:05:53] SPEAKER_02: That's one option, but I think that's going to cost a little more.
+[00:05:55] SPEAKER_02: Then there's solar cells.
+[00:05:59] SPEAKER_02: There's a final option.
+[00:06:01] SPEAKER_02: For the buttons, we have an integrated push button.
+[00:06:06] SPEAKER_02: Just to say, all these are supplied by real reaction.
+[00:06:12] SPEAKER_02: For quickness and ease, we should take them from at least one of these options.
+[00:06:17] SPEAKER_02: For the buttons, there's an integrated push button, which I guess is just the same as the standard ones.
+[00:06:23] SPEAKER_02: It says it's similar to the button on the mouse.
+[00:06:28] SPEAKER_02: It's like a modern computer.
+[00:06:31] SPEAKER_02: There's a scroll wheel, which is the new mouse.
+[00:06:35] SPEAKER_02: It's got this intersection, which you can scroll up and down, which may be for the volume.
+[00:06:43] SPEAKER_02: One issue for the buttons is depending on which material we use.
+[00:06:47] SPEAKER_02: If we use rubber buttons, then it requires a rubber case.
+[00:06:53] SPEAKER_02: Moving on to the...
+[00:06:54] SPEAKER_01: What would be the cost? Do we know?
+[00:06:58] SPEAKER_02: That's on the next section.
+[00:06:59] SPEAKER_02: There wasn't too much difference in the cost, but it relates to the actual buttons,
+[00:07:04] SPEAKER_02: but it does affect the printed circuit board, which is the next section.
+[00:07:09] SPEAKER_02: Basically, for the circuit board, which is the middle,
+[00:07:12] SPEAKER_02: which you see up there on the chips, like the workings of the actual remote,
+[00:07:18] SPEAKER_02: the firm supplies a simple, irregular, and an advanced circuit board.
+[00:07:24] SPEAKER_02: There's different prices, according to each.
+[00:07:26] SPEAKER_02: If we've got the scroll wheel for one of the buttons,
+[00:07:29] SPEAKER_02: that would require a slightly more advanced circuit board
+[00:07:32] SPEAKER_02: than if we just had a standard push button.
+[00:07:37] SPEAKER_02: One final thing, for some information on the speech recognition,
+[00:07:41] SPEAKER_02: there's a small unit available through the company,
+[00:07:45] SPEAKER_02: which obviously would be an extra cost,
+[00:07:47] SPEAKER_02: but it wouldn't affect the size of the remote too much.
+[00:07:51] SPEAKER_02: I guess that would require a more advanced circuit board,
+[00:07:54] SPEAKER_02: so there is an extra price in that sense.
+[00:07:56] SPEAKER_02: There isn't an extra cost in that sense.
+[00:07:58] SPEAKER_02: I'm going to my personal preferences.
+[00:08:02] SPEAKER_02: I thought possibly for power we could use kinetic,
+[00:08:06] SPEAKER_02: which is the idea of the watches.
+[00:08:09] SPEAKER_02: You move the remote around to power it up,
+[00:08:12] SPEAKER_02: and this would avoid the batteries running out,
+[00:08:15] SPEAKER_02: having to replace batteries in such a way.
+[00:08:19] SPEAKER_02: For the buttons, I thought we'd probably get away
+[00:08:21] SPEAKER_02: with just having the standard push buttons,
+[00:08:24] SPEAKER_02: rather than the scroll wheel.
+[00:08:27] SPEAKER_02: And for the circuit board,
+[00:08:29] SPEAKER_02: it again depends on which features we want in the actual remote.
+[00:08:33] SPEAKER_02: So if we wanted the scroll wheel and wanted the voice recognition,
+[00:08:36] SPEAKER_02: then we'd have to get a more costly circuit board.
+[00:08:40] SPEAKER_01: So with the circuit board, you were going for the...
+[00:08:56] SPEAKER_01: It kind of depends.
+[00:08:57] SPEAKER_02: If we're going to have a speech recognition,
+[00:08:59] SPEAKER_02: we'd have to probably get an advanced one, I guess.
+[00:09:02] SPEAKER_02: But I don't know.
+[00:09:04] SPEAKER_01: But are we going?
+[00:09:06] SPEAKER_02: That's the last decision for us.
+[00:09:10] SPEAKER_01: So we're able to make that decision now,
+[00:09:13] SPEAKER_01: in the sense that this is the point at which
+[00:09:15] SPEAKER_01: we're discussing that issue,
+[00:09:17] SPEAKER_01: so would it not be best to...
+[00:09:19] SPEAKER_01: Rather than...
+[00:09:21] SPEAKER_01: One way is to do each of the presentations
+[00:09:23] SPEAKER_01: and then make decisions going back
+[00:09:25] SPEAKER_01: to the various presentations as they were.
+[00:09:28] SPEAKER_01: The other way would be to do the presentation
+[00:09:30] SPEAKER_01: and then make the decision at that point in time.
+[00:09:34] SPEAKER_00: Because at that point in time,
+[00:09:37] SPEAKER_01: you've got the details up there,
+[00:09:39] SPEAKER_01: so if we wanted to know, for instance,
+[00:09:41] SPEAKER_01: that the scroll wheel required the regular
+[00:09:44] SPEAKER_01: and what required advanced,
+[00:09:46] SPEAKER_01: then if we were able to see that down,
+[00:09:49] SPEAKER_01: then we could make the decision at that point in time
+[00:09:51] SPEAKER_01: and then that would be the end of that issue.
+[00:09:53] SPEAKER_01: Does that make sense?
+[00:10:01] SPEAKER_00: Unless you want to plug it back into yours.
+[00:10:06] SPEAKER_00: Good to hear.
+[00:10:18] SPEAKER_02: As I say, it only specified that we need
+[00:10:20] SPEAKER_02: the more advanced, both the scroll wheel
+[00:10:22] SPEAKER_02: and the voice recognition
+[00:10:24] SPEAKER_02: came as a set of piece of information.
+[00:10:27] SPEAKER_01: Now, the scroll wheel required the regular, so the...
+[00:10:29] SPEAKER_02: Yeah, if you look down,
+[00:10:32] SPEAKER_02: it's just this bit of the bomb which I've highlighted,
+[00:10:34] SPEAKER_02: but the scroll wheel requires a minimally regular chip,
+[00:10:38] SPEAKER_02: which is in a higher price range.
+[00:10:40] SPEAKER_02: Okay.
+[00:10:42] SPEAKER_01: The display requires an advanced chip.
+[00:10:44] SPEAKER_01: The display requires an advanced chip,
+[00:10:46] SPEAKER_01: which in turn is a smaller expense.
+[00:10:53] SPEAKER_01: Okay.
+[00:10:59] SPEAKER_01: Down.
+[00:11:06] SPEAKER_00: I've got pictures, well, I've seen pictures.
+[00:11:08] SPEAKER_00: We're going to stick it off the side of it.
+[00:11:10] SPEAKER_00: Right.
+[00:11:12] SPEAKER_00: Okay.
+[00:11:15] SPEAKER_02: So we're going for...
+[00:11:17] SPEAKER_02: Okay.
+[00:11:20] SPEAKER_02: So...
+[00:11:20] SPEAKER_01: What's the word is...
+[00:11:23] SPEAKER_03: Shall we go for the...
+[00:11:31] SPEAKER_03: Shall we go for the simple one?
+[00:11:33] SPEAKER_03: Yeah, simple.
+[00:11:34] SPEAKER_01: Simple push button.
+[00:11:35] SPEAKER_02: Did everyone get this from the speech recognition?
+[00:11:38] SPEAKER_02: It was basically what we said before,
+[00:11:40] SPEAKER_02: the idea that you were calling a set message
+[00:11:43] SPEAKER_02: and then it picks up that message
+[00:11:46] SPEAKER_02: and reprises you.
+[00:11:47] SPEAKER_02: So it is basically the concept we discussed before.
+[00:11:51] SPEAKER_02: But then we don't know for sure
+[00:11:53] SPEAKER_02: whether it would require a more complicated circuit board.
+[00:11:56] SPEAKER_02: I'm guessing it would, then I've got, like, the definite information.
+[00:11:59] SPEAKER_02: Maybe we should go on what we're saying,
+[00:12:00] SPEAKER_02: rather than...
+[00:12:01] SPEAKER_01: So we go for the simple push button.
+[00:12:03] SPEAKER_01: So effectively we're going for the simple printed circuit board,
+[00:12:06] SPEAKER_01: are we, or are we going for the regular?
+[00:12:10] SPEAKER_02: If it's just the push button
+[00:12:11] SPEAKER_02: and it just needs the simple circuit board.
+[00:12:14] SPEAKER_01: But is there any other...
+[00:12:17] SPEAKER_01: I mean, okay, that's true for the...
+[00:12:19] SPEAKER_01: for that element,
+[00:12:21] SPEAKER_01: but we have to take all the elements
+[00:12:24] SPEAKER_01: into consideration.
+[00:12:25] SPEAKER_01: And so if there is one element
+[00:12:27] SPEAKER_01: that requires
+[00:12:29] SPEAKER_01: the more expensive one or, say, the regular one,
+[00:12:32] SPEAKER_01: or the more advanced,
+[00:12:33] SPEAKER_01: then that would have to be the same for all of them.
+[00:12:36] SPEAKER_03: I suppose we need to find out
+[00:12:38] SPEAKER_03: what circuit board that requires.
+[00:12:40] SPEAKER_03: Maybe we'll make a decision.
+[00:12:43] SPEAKER_00: But the way that I interpret that,
+[00:12:46] SPEAKER_00: it doesn't seem to send out a signal
+[00:12:47] SPEAKER_00: to the telly.
+[00:12:48] SPEAKER_00: It's, like, a power to just reply
+[00:12:51] SPEAKER_00: to your message.
+[00:12:53] SPEAKER_02: So maybe that would be something separate.
+[00:12:54] SPEAKER_00: So I don't think it would affect our circuit board.
+[00:12:56] SPEAKER_00: No.
+[00:12:56] SPEAKER_02: Okay, so we'd have a simple circuit board
+[00:12:58] SPEAKER_02: and that would be an extra.
+[00:12:59] SPEAKER_00: And I don't think you could really perform
+[00:13:02] SPEAKER_00: any of the remote functions with this,
+[00:13:04] SPEAKER_00: because the example that they've given me
+[00:13:05] SPEAKER_00: is good morning coffee machine, good morning dual.
+[00:13:08] SPEAKER_00: And that'd be useful to see,
+[00:13:09] SPEAKER_00: like, where are you remote?
+[00:13:11] SPEAKER_00: Here I am, dual.
+[00:13:13] SPEAKER_00: I think that's maybe as far as that one could go.
+[00:13:16] SPEAKER_00: Okay.
+[00:13:17] SPEAKER_02: Yeah, that makes sense.
+[00:13:18] SPEAKER_02: So we'd stick to the simple circuit board
+[00:13:20] SPEAKER_02: and then think of the speech recognition as next.
+[00:13:23] SPEAKER_00: Yeah, just as a fun way to find it.
+[00:13:28] SPEAKER_01: Simple circuit board.
+[00:13:29] SPEAKER_01: Simple push button.
+[00:13:34] SPEAKER_01: Okay.
+[00:13:37] SPEAKER_01: So you were wanting to go for the kinetic
+[00:13:39] SPEAKER_01: power supply?
+[00:13:41] SPEAKER_02: Yeah, I thought so just for ease of mind
+[00:13:44] SPEAKER_02: to replace the batteries.
+[00:13:47] SPEAKER_01: And how does it get charged up?
+[00:13:51] SPEAKER_02: I think it works in basis to have
+[00:13:52] SPEAKER_02: some kind of ball bearings inside.
+[00:13:55] SPEAKER_02: It's someone watches which you kind of,
+[00:13:58] SPEAKER_02: you shape to power that,
+[00:13:59] SPEAKER_02: somehow the mechanism inside
+[00:14:01] SPEAKER_02: powers out your movement.
+[00:14:02] SPEAKER_02: So you'd move the remote around a little bit
+[00:14:05] SPEAKER_02: and then that powers it out to use it.
+[00:14:06] SPEAKER_02: Okay.
+[00:14:07] SPEAKER_01: So the speech recognition was,
+[00:14:10] SPEAKER_01: are we going for a speech recognition now?
+[00:14:12] SPEAKER_01: Because that required the advanced.
+[00:14:14] SPEAKER_00: I think it would be helpful to find it.
+[00:14:16] SPEAKER_00: But I don't think it would.
+[00:14:18] SPEAKER_02: Yeah, we decided it didn't affect
+[00:14:19] SPEAKER_02: the circuit board, it just affected
+[00:14:21] SPEAKER_03: just for the column.
+[00:14:23] SPEAKER_01: I had speech recognition requires advanced.
+[00:14:27] SPEAKER_02: Oh, that's why I thought,
+[00:14:28] SPEAKER_02: but maybe it doesn't.
+[00:14:30] SPEAKER_02: Oh.
+[00:14:31] SPEAKER_02: Okay.
+[00:14:33] SPEAKER_01: Speech recognition you reckon then
+[00:14:35] SPEAKER_01: is
+[00:14:37] SPEAKER_01: simple.
+[00:14:39] SPEAKER_01: And so we would want it in as an extra
+[00:14:41] SPEAKER_01: because it doesn't appear to cost too much.
+[00:14:43] SPEAKER_01: Wouldn't that be
+[00:14:49] SPEAKER_01: and really cost anymore, would it?
+[00:15:00] SPEAKER_00: Actually, I don't think it really
+[00:15:01] SPEAKER_00: says anything about the cost, but it says
+[00:15:03] SPEAKER_00: it's already in the coffee machines.
+[00:15:06] SPEAKER_00: So
+[00:15:08] SPEAKER_00: it's already.
+[00:15:08] SPEAKER_02: I assume it would cost
+[00:15:10] SPEAKER_02: extra, but
+[00:15:11] SPEAKER_02: maybe we'll find out how much that does cost.
+[00:15:14] SPEAKER_01: And then have to change
+[00:15:17] SPEAKER_01: everything at the last minute.
+[00:15:21] SPEAKER_01: Okay.
+[00:15:33] SPEAKER_00: Okay, so very brief presentation.
+[00:15:38] SPEAKER_00: So I'm looking at the remotes
+[00:15:39] SPEAKER_00: out there at the minute, none of them are
+[00:15:40] SPEAKER_00: particularly sleek and sexy.
+[00:15:44] SPEAKER_00: I haven't actually got the examples
+[00:15:46] SPEAKER_00: of the scroll button there.
+[00:15:47] SPEAKER_00: But there's some curved cases
+[00:15:49] SPEAKER_00: that you can see.
+[00:15:51] SPEAKER_00: The range of sizes.
+[00:15:52] SPEAKER_00: All of them have quite a lot of buttons there.
+[00:15:55] SPEAKER_00: They seem to just have the rubber buttons.
+[00:15:58] SPEAKER_00: Does that move it?
+[00:16:00] SPEAKER_00: Sorry?
+[00:16:02] SPEAKER_01: Yeah, I've phoned that and then you just
+[00:16:03] SPEAKER_01: don't try and get it back.
+[00:16:05] SPEAKER_02: If you right-click and then go into the previous slide.
+[00:16:08] SPEAKER_00: That's all right. There wasn't much more to say about that.
+[00:16:10] SPEAKER_00: Just round it up.
+[00:16:13] SPEAKER_00: Some of the remotes
+[00:16:15] SPEAKER_00: that I looked at, one of the models
+[00:16:16] SPEAKER_00: did actually have voice recognition
+[00:16:18] SPEAKER_00: where you could
+[00:16:20] SPEAKER_00: where it was connected to the remote control functions.
+[00:16:23] SPEAKER_00: And it was quite
+[00:16:24] SPEAKER_00: a swish model
+[00:16:26] SPEAKER_00: where you can control
+[00:16:28] SPEAKER_00: four devices to the people
+[00:16:30] SPEAKER_00: satellite, video, DVD, audio.
+[00:16:33] SPEAKER_00: So that's a bit of competition there.
+[00:16:36] SPEAKER_00: So
+[00:16:37] SPEAKER_00: I mean, maybe it's better
+[00:16:38] SPEAKER_00: not to try and compete with that sort of thing.
+[00:16:40] SPEAKER_00: And just to market it as a completely
+[00:16:42] SPEAKER_00: different
+[00:16:44] SPEAKER_00: like different view pointers
+[00:16:45] SPEAKER_00: that kind of finally lost control
+[00:16:47] SPEAKER_00: a lot of them trying to compete
+[00:16:49] SPEAKER_00: with the functions.
+[00:16:51] SPEAKER_00: The scroll buttons, as I've already mentioned
+[00:16:55] SPEAKER_00: there's examples of those
+[00:16:57] SPEAKER_00: but they don't look as sleek as other models
+[00:16:59] SPEAKER_00: and there's no real advantage
+[00:17:01] SPEAKER_00: and because it impacts
+[00:17:03] SPEAKER_00: on other materials
+[00:17:05] SPEAKER_00: and the price, it's not great.
+[00:17:07] SPEAKER_01: So you were saying the scroll buttons?
+[00:17:10] SPEAKER_01: Yeah.
+[00:17:11] SPEAKER_00: There was a specialist type of remote
+[00:17:13] SPEAKER_00: that we could think about.
+[00:17:16] SPEAKER_00: There was
+[00:17:17] SPEAKER_00: Children's Remote where
+[00:17:18] SPEAKER_00: they just had a very limited
+[00:17:20] SPEAKER_00: range of buttons in the world
+[00:17:22] SPEAKER_00: bright and colorful
+[00:17:24] SPEAKER_00: and you could program them
+[00:17:26] SPEAKER_00: so that they could only look at certain channels.
+[00:17:29] SPEAKER_00: But I don't know
+[00:17:30] SPEAKER_00: if that's really in our field.
+[00:17:32] SPEAKER_02: I guess we're going for the biggest market
+[00:17:34] SPEAKER_02: and maybe not a bit.
+[00:17:36] SPEAKER_02: Was it specified that we went for the biggest?
+[00:17:39] SPEAKER_01: Or to go for the international market
+[00:17:40] SPEAKER_01: rather than a local market
+[00:17:42] SPEAKER_01: but that wouldn't necessarily preclude.
+[00:17:45] SPEAKER_01: The one thing that you can often do
+[00:17:46] SPEAKER_01: with products is you can
+[00:17:49] SPEAKER_01: make
+[00:17:50] SPEAKER_01: small modifications. You have your basic
+[00:17:52] SPEAKER_01: model which you would sell at
+[00:17:54] SPEAKER_01: whatever and then you could have
+[00:17:57] SPEAKER_01: additional features in
+[00:17:58] SPEAKER_01: like a model one, model two
+[00:18:01] SPEAKER_01: and model three and therefore you can
+[00:18:03] SPEAKER_01: subdivide your market up
+[00:18:04] SPEAKER_01: but that's really more in your field.
+[00:18:07] SPEAKER_02: That's maybe the Children's Remote
+[00:18:09] SPEAKER_02: to be like a next step
+[00:18:10] SPEAKER_02: maybe for hours maybe.
+[00:18:12] SPEAKER_01: You could add on for an extra package
+[00:18:14] SPEAKER_01: but on this basic one I'm reckoning
+[00:18:16] SPEAKER_01: that we're going for the basic model
+[00:18:17] SPEAKER_01: to be discussed here and that
+[00:18:19] SPEAKER_01: you would have for future reference
+[00:18:22] SPEAKER_01: the possibility of adding in
+[00:18:24] SPEAKER_01: extra features at extra cost
+[00:18:26] SPEAKER_01: to take care of
+[00:18:29] SPEAKER_01: specialist market
+[00:18:30] SPEAKER_01: segments.
+[00:18:34] SPEAKER_01: So what are we deciding
+[00:18:36] SPEAKER_01: to do
+[00:18:37] SPEAKER_01: here?
+[00:18:39] SPEAKER_00: I think because there's already
+[00:18:41] SPEAKER_00: very good voice recognition
+[00:18:43] SPEAKER_00: technology out there
+[00:18:44] SPEAKER_00: because ours might not cover
+[00:18:46] SPEAKER_00: the same functions that the leading
+[00:18:47] SPEAKER_00: brands do.
+[00:18:48] SPEAKER_00: There might be a good idea to market it
+[00:18:50] SPEAKER_00: as a finder function.
+[00:18:53] SPEAKER_01: A finder function rather
+[00:18:55] SPEAKER_01: than as a speech function
+[00:18:56] SPEAKER_01: to find your remote.
+[00:18:58] SPEAKER_02: So if they're going
+[00:19:00] SPEAKER_02: for the international market
+[00:19:01] SPEAKER_02: that some
+[00:19:03] SPEAKER_02: maybe older people might not like the
+[00:19:05] SPEAKER_02: speech recognition.
+[00:19:08] SPEAKER_00: It might not be compatible.
+[00:19:10] SPEAKER_02: It would make it quite complicated
+[00:19:12] SPEAKER_02: where
+[00:19:13] SPEAKER_02: as these keeps it very simple
+[00:19:17] SPEAKER_00: because I think you programme
+[00:19:20] SPEAKER_00: this one yourself
+[00:19:21] SPEAKER_00: to see whatever you want
+[00:19:23] SPEAKER_00: to your question.
+[00:19:25] SPEAKER_03: Yeah, and ours is quite a cheap device
+[00:19:27] SPEAKER_03: so I don't know how much
+[00:19:28] SPEAKER_03: we'll be able to put into it.
+[00:19:31] SPEAKER_01: So you'd have a finder feature
+[00:19:33] SPEAKER_01: rather than a
+[00:19:34] SPEAKER_01: voice recognition feature
+[00:19:36] SPEAKER_01: in your talk?
+[00:19:39] SPEAKER_01: And you're talking about scroll buttons?
+[00:19:42] SPEAKER_01: Yeah, I think
+[00:19:44] SPEAKER_00: I think we've decided
+[00:19:45] SPEAKER_00: that it's going to increase the cost
+[00:19:47] SPEAKER_00: and give a real
+[00:19:49] SPEAKER_00: benefit and it's going to decrease
+[00:19:50] SPEAKER_00: from the sleeplessness of it.
+[00:19:52] SPEAKER_01: Alright, so we're just going to have
+[00:19:53] SPEAKER_01: the rubber buttons, is that right?
+[00:19:56] SPEAKER_00: And just to be aware
+[00:19:58] SPEAKER_00: that there are kind of specialist functions
+[00:19:59] SPEAKER_00: and specialist remote
+[00:20:00] SPEAKER_00: but we probably don't want to
+[00:20:03] SPEAKER_00: focus on those.
+[00:20:05] SPEAKER_01: Okay, so not to be focused on?
+[00:20:08] SPEAKER_01: Yeah.
+[00:20:09] SPEAKER_00: There was a mention just as kind of a warning
+[00:20:12] SPEAKER_00: about button design
+[00:20:15] SPEAKER_00: just to avoid
+[00:20:16] SPEAKER_00: ambiguity.
+[00:20:19] SPEAKER_00: So it gave the example
+[00:20:20] SPEAKER_00: of say your volume buttons
+[00:20:22] SPEAKER_00: for up and down
+[00:20:23] SPEAKER_00: that might both have a V on it for volume.
+[00:20:27] SPEAKER_00: Let's see how they did this.
+[00:20:31] SPEAKER_01: In flip it round at
+[00:20:33] SPEAKER_01: 180 degrees
+[00:20:34] SPEAKER_01: and have it up and down
+[00:20:36] SPEAKER_01: and upside down V
+[00:20:38] SPEAKER_01: so that would show that volume was going up
+[00:20:40] SPEAKER_01: whereas the one underneath would see the volume
+[00:20:42] SPEAKER_01: going down.
+[00:20:43] SPEAKER_00: The thing was that if you decide
+[00:20:47] SPEAKER_00: to do this, to have triangular buttons
+[00:20:50] SPEAKER_00: somebody might look at this one
+[00:20:52] SPEAKER_00: and say, oh well this triangular button
+[00:20:53] SPEAKER_00: is pointing up
+[00:20:54] SPEAKER_00: and that's the first thing that they see.
+[00:20:58] SPEAKER_00: Right.
+[00:20:59] SPEAKER_00: No, they might see
+[00:21:02] SPEAKER_00: yeah, they might see this pointing down
+[00:21:04] SPEAKER_00: and think right, that's going to
+[00:21:05] SPEAKER_00: turn the volume down
+[00:21:07] SPEAKER_00: whereas the actual button is pointing up
+[00:21:09] SPEAKER_00: so the function is to turn the button up.
+[00:21:12] SPEAKER_00: So be careful
+[00:21:13] SPEAKER_00: what you put on the buttons
+[00:21:15] SPEAKER_00: and be careful of the shape that you make them
+[00:21:16] SPEAKER_00: because it might be kind of too
+[00:21:20] SPEAKER_00: contradicting
+[00:21:20] SPEAKER_00: kind of shapes.
+[00:21:21] SPEAKER_02: So maybe we can have some volume written on the side
+[00:21:23] SPEAKER_02: then up and down on the buttons themselves.
+[00:21:26] SPEAKER_01: Yeah, you can have volume up
+[00:21:28] SPEAKER_01: and volume
+[00:21:31] SPEAKER_01: volume up, down
+[00:21:32] SPEAKER_01: and because the idea was
+[00:21:37] SPEAKER_01: to have limited
+[00:21:40] SPEAKER_01: sizeable amount of information on it
+[00:21:41] SPEAKER_01: limited number of buttons
+[00:21:44] SPEAKER_01: because there were 16 buttons
+[00:21:45] SPEAKER_01: wasn't it?
+[00:21:47] SPEAKER_02: That's all I had to see for that.
+[00:21:59] SPEAKER_00: So what was the decision on the
+[00:22:01] SPEAKER_00: design of the volume button?
+[00:22:04] SPEAKER_02: Go through the design of all the buttons at the moment
+[00:22:09] SPEAKER_02: or are we going to...
+[00:22:10] SPEAKER_03: I've got some things to say about
+[00:22:12] SPEAKER_03: possible design things
+[00:22:15] SPEAKER_03: Right.
+[00:22:34] SPEAKER_03: I've been looking at some trends
+[00:22:37] SPEAKER_03: in sort of
+[00:22:40] SPEAKER_03: fashion on top of
+[00:22:42] SPEAKER_03: doing the research into
+[00:22:44] SPEAKER_03: the remote control market
+[00:22:47] SPEAKER_03: that's the one I talked about last time
+[00:22:48] SPEAKER_03: that we had asked people about
+[00:22:50] SPEAKER_03: remote controls and what was good about them
+[00:22:52] SPEAKER_03: what was bad, what they used
+[00:22:54] SPEAKER_03: and we've also been looking
+[00:22:56] SPEAKER_03: at sort of fashion
+[00:22:58] SPEAKER_03: what people are wanting out of
+[00:22:59] SPEAKER_03: consumer goods at the moment.
+[00:23:02] SPEAKER_03: So we've had people in Paris and Milan
+[00:23:03] SPEAKER_03: watching the fashion trends.
+[00:23:07] SPEAKER_01: You know better yourself.
+[00:23:11] SPEAKER_03: So just to summarise
+[00:23:13] SPEAKER_03: the most important things
+[00:23:14] SPEAKER_03: which came out of the remote control market investigation
+[00:23:17] SPEAKER_03: the most important thing
+[00:23:18] SPEAKER_03: was that the things sort of
+[00:23:20] SPEAKER_03: look and felt fancy
+[00:23:21] SPEAKER_03: rather than just functional
+[00:23:23] SPEAKER_03: and second
+[00:23:24] SPEAKER_03: there should be some technological innovation
+[00:23:27] SPEAKER_03: and then third
+[00:23:28] SPEAKER_03: and less important than the other two
+[00:23:30] SPEAKER_03: there should be an ease of use as well
+[00:23:34] SPEAKER_03: and apparently
+[00:23:34] SPEAKER_03: the fashion trends
+[00:23:36] SPEAKER_03: are that people want sort of
+[00:23:38] SPEAKER_03: clothes and shoes
+[00:23:40] SPEAKER_03: and things with a fruit
+[00:23:41] SPEAKER_03: and vegetables theme
+[00:23:45] SPEAKER_03: but the feel of the material
+[00:23:47] SPEAKER_03: should be spongy
+[00:23:48] SPEAKER_03: which is contrary to last year
+[00:23:50] SPEAKER_03: I presume it must have been not
+[00:23:52] SPEAKER_03: spongy last year
+[00:23:55] SPEAKER_03: so we need to emphasise
+[00:23:59] SPEAKER_03: the fancy design
+[00:24:01] SPEAKER_03: on our remote control
+[00:24:03] SPEAKER_03: above all else
+[00:24:05] SPEAKER_03: and then also try and add in
+[00:24:06] SPEAKER_03: technological innovation
+[00:24:08] SPEAKER_03: which could be our sort of
+[00:24:09] SPEAKER_03: find a thing with a hand clap
+[00:24:12] SPEAKER_03: and then we need to make it easy to use
+[00:24:14] SPEAKER_03: as a third priority
+[00:24:17] SPEAKER_03: so perhaps
+[00:24:18] SPEAKER_03: a few buttons and functions
+[00:24:20] SPEAKER_03: as we've discussed
+[00:24:23] SPEAKER_03: and then maybe find a way
+[00:24:24] SPEAKER_03: to incorporate these trends
+[00:24:26] SPEAKER_03: so that we sort of capture people's imaginations
+[00:24:28] SPEAKER_03: so maybe we could make the buttons
+[00:24:29] SPEAKER_03: shape like fruit and veg
+[00:24:33] SPEAKER_03: or the buttons could be spongy
+[00:24:36] SPEAKER_03: somehow
+[00:24:36] SPEAKER_03: maybe we could make them out of rubber
+[00:24:38] SPEAKER_03: rather than sort of hard plastic
+[00:24:41] SPEAKER_03: and then sort of even wackier than that
+[00:24:43] SPEAKER_03: we could maybe have a fruit or vegetable
+[00:24:44] SPEAKER_03: shaped remote say in the shape of a banana
+[00:24:47] SPEAKER_03: or something like that
+[00:24:50] SPEAKER_03: right so
+[00:24:52] SPEAKER_03: maybe a banana or courgette or something
+[00:24:59] SPEAKER_03: how far we actually want to go along
+[00:25:01] SPEAKER_03: and sort of follow the trends
+[00:25:04] SPEAKER_03: do you think the trends are
+[00:25:05] SPEAKER_03: particularly important for this type of gadget
+[00:25:07] SPEAKER_03: or
+[00:25:09] SPEAKER_03: do they not matter that much
+[00:25:11] SPEAKER_00: I think if you start making the buttons
+[00:25:13] SPEAKER_00: fruit shaped it might make it more complicated to use
+[00:25:16] SPEAKER_01: what you were just talking about
+[00:25:18] SPEAKER_01: you've got to be careful about how you shape your buttons
+[00:25:20] SPEAKER_01: because you're going to misdirect people
+[00:25:22] SPEAKER_01: and I would have thought the functionality
+[00:25:23] SPEAKER_01: because the people get
+[00:25:25] SPEAKER_01: cheesed off by things
+[00:25:27] SPEAKER_01: by having to read instructions etc
+[00:25:29] SPEAKER_00: just one button
+[00:25:32] SPEAKER_00: say the standby button
+[00:25:33] SPEAKER_00: is quite kind of separate from all the other functions
+[00:25:36] SPEAKER_00: maybe that could be a little apple
+[00:25:38] SPEAKER_00: and then I wouldn't get in the way of
+[00:25:40] SPEAKER_00: like kind of with 9 and it wouldn't
+[00:25:41] SPEAKER_00: cause you to be numbers
+[00:25:42] SPEAKER_01: standby button
+[00:25:43] SPEAKER_01: that incorporates the trend
+[00:25:45] SPEAKER_01: whilst at the same time not confusing people
+[00:25:48] SPEAKER_01: if you're looking for functionality
+[00:25:51] SPEAKER_02: I don't know
+[00:25:52] SPEAKER_02: I guess maybe fruit or vegetable
+[00:25:53] SPEAKER_01: but what are they going to be next year
+[00:25:59] SPEAKER_01: okay but
+[00:26:01] SPEAKER_01: you can incorporate the
+[00:26:03] SPEAKER_01: if you change all the buttons
+[00:26:06] SPEAKER_01: then you've got the problem that
+[00:26:07] SPEAKER_01: this year is fruit and vegetable
+[00:26:08] SPEAKER_01: next year is
+[00:26:10] SPEAKER_01: I was going to say animals or elephants
+[00:26:12] SPEAKER_01: or whatever
+[00:26:14] SPEAKER_01: that means you're constantly changing your production schedule
+[00:26:16] SPEAKER_01: and you've got to make
+[00:26:17] SPEAKER_01: different molds and everything else
+[00:26:19] SPEAKER_01: so that's not a good idea
+[00:26:20] SPEAKER_01: I would suggest
+[00:26:21] SPEAKER_03: what the time scale we're thinking of
+[00:26:24] SPEAKER_03: selling the product over it
+[00:26:26] SPEAKER_02: I mean it seems realistic that the remote control market
+[00:26:29] SPEAKER_02: isn't the kind of thing which
+[00:26:30] SPEAKER_02: those kinds of fashion trends
+[00:26:32] SPEAKER_02: they'll keep you to something which is
+[00:26:34] SPEAKER_02: maybe more universal
+[00:26:36] SPEAKER_00: I suppose as long as it's quite a subtle design
+[00:26:40] SPEAKER_00: even if the design
+[00:26:41] SPEAKER_02: can apply a few changes
+[00:26:44] SPEAKER_02: maybe a bunch of you feel
+[00:26:46] SPEAKER_02: is something we could
+[00:26:49] SPEAKER_01: well yep
+[00:26:50] SPEAKER_02: maybe saw the rubber design
+[00:26:53] SPEAKER_01: was that in the sort of fashion sense
+[00:26:55] SPEAKER_01: or was
+[00:26:56] SPEAKER_01: the spongy feel was that
+[00:26:58] SPEAKER_01: sort of fashion it was wasn't it
+[00:27:01] SPEAKER_01: so
+[00:27:01] SPEAKER_00: it's like you're going to have rubber cases
+[00:27:03] SPEAKER_00: as well as buttons
+[00:27:08] SPEAKER_00: and like you're going to make them
+[00:27:10] SPEAKER_00: curved or double curved and that would be
+[00:27:12] SPEAKER_00: the kind of thing you'd expect of
+[00:27:12] SPEAKER_02: oh yeah one of the things if you had rubber buttons
+[00:27:15] SPEAKER_02: then you had to have rubber case
+[00:27:17] SPEAKER_02: oh no sorry
+[00:27:19] SPEAKER_02: so if you use a
+[00:27:20] SPEAKER_02: rubber double curved case
+[00:27:22] SPEAKER_02: then you must use rubber buttons
+[00:27:23] SPEAKER_02: and if you have the rubber case
+[00:27:25] SPEAKER_02: then you have to have rubber buttons to go with it
+[00:27:29] SPEAKER_01: rubber buttons require rubber case
+[00:27:33] SPEAKER_01: scrolling
+[00:27:34] SPEAKER_00: and I would have it in the bottle one
+[00:27:35] SPEAKER_00: but wouldn't it have a spongy feel
+[00:27:36] SPEAKER_00: to have everything rubber
+[00:27:37] SPEAKER_01: the main problem is how
+[00:27:41] SPEAKER_01: frequently do the fashions change
+[00:27:43] SPEAKER_01: because in essence in the production
+[00:27:45] SPEAKER_01: you want things to stay
+[00:27:47] SPEAKER_01: you want to basically mint them out
+[00:27:49] SPEAKER_01: because if you've got
+[00:27:52] SPEAKER_01: fashion changes
+[00:27:52] SPEAKER_01: and that you're incorporating
+[00:27:55] SPEAKER_01: then it means that your stock
+[00:27:58] SPEAKER_01: is last year's stock
+[00:27:59] SPEAKER_01: and therefore you're selling it
+[00:28:01] SPEAKER_01: or having to sell at a discounted rate
+[00:28:02] SPEAKER_01: which you wouldn't want to do
+[00:28:04] SPEAKER_01: whereas if you kept the product the same
+[00:28:07] SPEAKER_01: but you could have a difference from year to year
+[00:28:09] SPEAKER_01: and it seems to me that
+[00:28:11] SPEAKER_01: you could incorporate a
+[00:28:12] SPEAKER_01: fashion statement if you like
+[00:28:14] SPEAKER_01: rather than changing the whole
+[00:28:16] SPEAKER_01: kit and caboodle
+[00:28:18] SPEAKER_01: you're just changing
+[00:28:20] SPEAKER_01: one aspect like the standby button
+[00:28:22] SPEAKER_01: or something like that and especially
+[00:28:24] SPEAKER_01: because then you could make it something that
+[00:28:26] SPEAKER_02: as soon as we maybe are limited
+[00:28:27] SPEAKER_02: if I raise the last bit of the logo on the edge
+[00:28:29] SPEAKER_01: well you might be limited in space
+[00:28:32] SPEAKER_01: that yes
+[00:28:34] SPEAKER_01: well you two are obviously going to find that out
+[00:28:36] SPEAKER_01: fairly quickly when you move over to your kit modelling stage
+[00:28:39] SPEAKER_01: as to
+[00:28:40] SPEAKER_01: how much
+[00:28:41] SPEAKER_01: how much how much
+[00:28:42] SPEAKER_01: how pliable is plasticine
+[00:28:44] SPEAKER_03: I think
+[00:28:47] SPEAKER_02: the cases like changing the fashion
+[00:28:49] SPEAKER_02: like the Nokia phones where you could take
+[00:28:51] SPEAKER_02: the casing off the outside
+[00:28:52] SPEAKER_02: whether that would be too much to incorporate
+[00:28:55] SPEAKER_02: in production
+[00:28:55] SPEAKER_02: whether that would just make it more complicated
+[00:29:00] SPEAKER_01: so you're talking
+[00:29:01] SPEAKER_01: about changing
+[00:29:05] SPEAKER_01: changing the casing
+[00:29:06] SPEAKER_02: yeah the actual
+[00:29:07] SPEAKER_02: look from the outside so the birthings would stay the same
+[00:29:11] SPEAKER_02: and the general function of the
+[00:29:13] SPEAKER_02: the mode would stay the same but then you could change the
+[00:29:15] SPEAKER_02: the way it would
+[00:29:16] SPEAKER_00: yeah and then you could have
+[00:29:17] SPEAKER_00: or you still would have to have the logo on every new case
+[00:29:20] SPEAKER_00: but you could have like pink cases for the eyes
+[00:29:23] SPEAKER_00: and red ones
+[00:29:24] SPEAKER_01: yeah you could do a color change so that for you
+[00:29:27] SPEAKER_01: yeah yeah
+[00:29:27] SPEAKER_01: I mean that's effectively what they did with the mobile phones
+[00:29:31] SPEAKER_01: was to have some in blue some in red
+[00:29:32] SPEAKER_01: some in rather than all in black
+[00:29:35] SPEAKER_01: or you know which ford you want
+[00:29:36] SPEAKER_01: as long as it's black
+[00:29:40] SPEAKER_01: so
+[00:29:41] SPEAKER_01: so
+[00:29:42] SPEAKER_01: so it's a possibility
+[00:29:42] SPEAKER_00: so we are supposed to use the
+[00:29:44] SPEAKER_00: the company in a classical mode
+[00:29:46] SPEAKER_01: yes oh that's true
+[00:29:48] SPEAKER_00: I mean I might not do both but it might clash with
+[00:29:51] SPEAKER_00: so many things
+[00:29:52] SPEAKER_01: well not necessarily because you could have your
+[00:29:55] SPEAKER_01: company
+[00:29:56] SPEAKER_01: we're meant to be finishing up
+[00:29:58] SPEAKER_01: you could have your company badge
+[00:30:00] SPEAKER_01: I mean a lot of computers for instance
+[00:30:03] SPEAKER_01: like on the one you've got there
+[00:30:05] SPEAKER_01: it actually has a sort of
+[00:30:07] SPEAKER_01: stick on badge
+[00:30:09] SPEAKER_01: so what you would all you would really need
+[00:30:12] SPEAKER_01: whether you know whether the
+[00:30:13] SPEAKER_01: casing be any color
+[00:30:15] SPEAKER_01: could be any color but that badge
+[00:30:17] SPEAKER_01: would then have to stick out on top of it
+[00:30:20] SPEAKER_01: so that
+[00:30:21] SPEAKER_01: in a sense
+[00:30:23] SPEAKER_01: with a logo like that
+[00:30:25] SPEAKER_01: because it's on a white background
+[00:30:27] SPEAKER_01: the only color that it might not
+[00:30:29] SPEAKER_01: stick out some well on would be a white
+[00:30:31] SPEAKER_01: casing because you
+[00:30:33] SPEAKER_01: you know you're sort of you're badging it
+[00:30:35] SPEAKER_01: in fact a lot of companies get somebody else
+[00:30:37] SPEAKER_01: to make them and literally just badge them
+[00:30:38] SPEAKER_01: themselves with their own
+[00:30:40] SPEAKER_01: badge over the top
+[00:30:41] SPEAKER_01: and in fact the way they've got that there
+[00:30:43] SPEAKER_01: even if you had that on a white
+[00:30:45] SPEAKER_01: which is the predominant color of the
+[00:30:48] SPEAKER_01: windows
+[00:30:50] SPEAKER_01: badge you'd still be able to see it
+[00:30:52] SPEAKER_01: clearly from you know a white casing
+[00:30:55] SPEAKER_01: product so
+[00:30:56] SPEAKER_02: whatever we'd have a big enough market
+[00:30:58] SPEAKER_02: to have this kind of like secondary market
+[00:31:00] SPEAKER_02: selling the cases
+[00:31:02] SPEAKER_02: might be something you can see
+[00:31:03] SPEAKER_00: well if it's for normal people
+[00:31:06] SPEAKER_00: like with the phone generation
+[00:31:08] SPEAKER_00: that sort of thing would probably go down well
+[00:31:10] SPEAKER_00: and the marble search has been on that side of things hasn't it
+[00:31:13] SPEAKER_03: yeah I mean it's people
+[00:31:14] SPEAKER_03: say that it's the look
+[00:31:15] SPEAKER_03: they want the fancy looking thing from
+[00:31:19] SPEAKER_03: yeah
+[00:31:20] SPEAKER_03: I'm not convinced on whether having changeable covers
+[00:31:22] SPEAKER_03: would be something that people buy into
+[00:31:24] SPEAKER_03: I think with the mobiles
+[00:31:26] SPEAKER_03: it's the you know it's a communication device
+[00:31:28] SPEAKER_03: people see you with it all about
+[00:31:30] SPEAKER_02: yeah I suppose where
+[00:31:32] SPEAKER_01: it's in the house isn't it
+[00:31:34] SPEAKER_01: yeah I suppose
+[00:31:36] SPEAKER_00: alright so if we just went for one color
+[00:31:38] SPEAKER_00: of a rubber case
+[00:31:39] SPEAKER_01: so don't change case
+[00:31:42] SPEAKER_01: change case color
+[00:31:44] SPEAKER_01: and we're sort of saying no
+[00:31:46] SPEAKER_01: to that
+[00:31:47] SPEAKER_00: did we decide on the rubber case
+[00:31:49] SPEAKER_00: the sponge you feel like did we think that
+[00:31:51] SPEAKER_00: that might go as a trend
+[00:31:53] SPEAKER_03: well it was different last year
+[00:31:55] SPEAKER_03: the trend was different last year
+[00:31:56] SPEAKER_03: it was not sponge you feel
+[00:32:00] SPEAKER_03: but I don't know whether the trend
+[00:32:02] SPEAKER_03: will change I don't know whether it's one of those things
+[00:32:04] SPEAKER_03: that
+[00:32:06] SPEAKER_03: like sort of having all group shaped
+[00:32:08] SPEAKER_03: keys that probably would go out
+[00:32:10] SPEAKER_03: of fashion very quickly whereas
+[00:32:12] SPEAKER_03: just the fact that it was a rubber case
+[00:32:14] SPEAKER_03: is probably less of something
+[00:32:16] SPEAKER_01: sounds reasonable
+[00:32:17] SPEAKER_03: you're going to end up hating in a year
+[00:32:21] SPEAKER_01: if you're going for fashion trends like that
+[00:32:23] SPEAKER_01: you'd have to have interchangeable cases
+[00:32:25] SPEAKER_01: so that you could
+[00:32:27] SPEAKER_01: or because otherwise someone's going to have to buy
+[00:32:30] SPEAKER_01: a complete new remote rather than just the case
+[00:32:33] SPEAKER_02: this seems to make sense
+[00:32:34] SPEAKER_02: maybe stick to the standard rubber case
+[00:32:36] SPEAKER_02: then have the standard rubber buttons as well
+[00:32:38] SPEAKER_01: okay
+[00:32:39] SPEAKER_00: now haven't we talked about
+[00:32:41] SPEAKER_00: the curved chest of the case
+[00:32:43] SPEAKER_00: there's flat and single curved
+[00:32:45] SPEAKER_00: and it's double curved
+[00:32:48] SPEAKER_00: I'm not exactly sure
+[00:32:50] SPEAKER_00: what these things look like
+[00:32:51] SPEAKER_02: maybe curves give it a slightly more aesthetic deal
+[00:32:53] SPEAKER_02: but the double curved one requires
+[00:32:55] SPEAKER_02: to perform miracles for the past
+[00:33:01] SPEAKER_03: when you say double curved
+[00:33:03] SPEAKER_03: what exactly does that mean
+[00:33:04] SPEAKER_00: I'm not exactly sure
+[00:33:08] SPEAKER_00: I'll show you
+[00:33:09] SPEAKER_00: the remotes that I've got
+[00:33:13] SPEAKER_00: see how
+[00:33:18] SPEAKER_00: the one
+[00:33:21] SPEAKER_01: one thing to consider
+[00:33:23] SPEAKER_01: one thing to consider is that
+[00:33:26] SPEAKER_01: in some ways you want
+[00:33:29] SPEAKER_01: by having a fairly standard case
+[00:33:31] SPEAKER_01: it means they can all fit together
+[00:33:32] SPEAKER_01: on top of each other
+[00:33:33] SPEAKER_01: for storage purposes and shops
+[00:33:34] SPEAKER_01: and it makes it easier
+[00:33:36] SPEAKER_01: if you can store them up on top of each other
+[00:33:38] SPEAKER_01: whereas if you do fancy things with it
+[00:33:41] SPEAKER_01: you then got to put it in a packaging box
+[00:33:44] SPEAKER_01: that does that
+[00:33:46] SPEAKER_01: and the cost of packaging
+[00:33:48] SPEAKER_01: could be quite important
+[00:33:50] SPEAKER_01: vis-à-vis the total cost of the product
+[00:33:51] SPEAKER_01: yeah
+[00:33:53] SPEAKER_02: so if you go too quickly
+[00:33:54] SPEAKER_02: and just work out what we decided on
+[00:33:56] SPEAKER_02: we have to
+[00:34:00] SPEAKER_00: it's not very clear up there
+[00:34:01] SPEAKER_00: but you can see some of them have got kind of bulges
+[00:34:03] SPEAKER_00: the second one and the end one
+[00:34:06] SPEAKER_00: where there's a curve there
+[00:34:07] SPEAKER_00: I don't know if a double curved is maybe
+[00:34:10] SPEAKER_00: it comes up slightly
+[00:34:12] SPEAKER_03: that's why I was trying to work out
+[00:34:14] SPEAKER_00: but it is a kind of sleeker look
+[00:34:16] SPEAKER_00: if you've got curves in there
+[00:34:18] SPEAKER_01: so you want to go for curves, more curves
+[00:34:21] SPEAKER_01: we're meant to be
+[00:34:22] SPEAKER_01: we're meant to be finishing this
+[00:34:24] SPEAKER_01: meeting in about a minute or so
+[00:34:26] SPEAKER_02: we're going for a single curve
+[00:34:28] SPEAKER_00: just to compromise
+[00:34:30] SPEAKER_01: okay, curved or double curved so it's
+[00:34:32] SPEAKER_01: a single curve
+[00:34:33] SPEAKER_02: so did we decide on the kinetic power supply?
+[00:34:37] SPEAKER_02: yeah
+[00:34:37] SPEAKER_03: yeah
+[00:34:40] SPEAKER_00: and the rubber button
+[00:34:45] SPEAKER_03: the rubber button
+[00:34:48] SPEAKER_00: and we don't really know much
+[00:34:53] SPEAKER_00: about the collasquino logo yet
+[00:34:55] SPEAKER_00: but possibly a sticker
+[00:34:56] SPEAKER_02: yeah, we'll slide there
+[00:34:59] SPEAKER_02: we're going to go for a simple circuit board
+[00:35:00] SPEAKER_02: just to keep the cost down
+[00:35:02] SPEAKER_02: I think we can by not having anything too complicated
+[00:35:07] SPEAKER_00: and the voice recognition
+[00:35:08] SPEAKER_00: we're going to use that, can't we?
+[00:35:10] SPEAKER_00: just to find it
+[00:35:13] SPEAKER_02: so we could always decide against it
+[00:35:15] SPEAKER_02: if something comes up
+[00:35:16] SPEAKER_02: and then are we going for sort of
+[00:35:24] SPEAKER_02: one button
+[00:35:24] SPEAKER_03: just like a boot
+[00:35:27] SPEAKER_00: yeah, that sounds
+[00:35:28] SPEAKER_00: like you wouldn't do too much harm in a couple of years
+[00:35:31] SPEAKER_00: what sort of shape do we want?
+[00:35:35] SPEAKER_01: so we've got spongy feel buttons as well
+[00:35:37] SPEAKER_01: have we?
+[00:35:38] SPEAKER_01: or was that
+[00:35:40] SPEAKER_03: rubber buttons
+[00:35:41] SPEAKER_01: so it's not really spongy feel buttons
+[00:35:44] SPEAKER_01: it's just rubber buttons
+[00:35:45] SPEAKER_01: and the standby button is going to be different
+[00:35:50] SPEAKER_01: yeah
+[00:35:51] SPEAKER_00: I think an Apple would be a good recognisable shape
+[00:35:56] SPEAKER_00: if you start getting the kind of orbitions
+[00:36:00] SPEAKER_01: okay so what shape are we making
+[00:36:02] SPEAKER_01: the standby button?
+[00:36:03] SPEAKER_01: apple
+[00:36:05] SPEAKER_01: sorry?
+[00:36:10] SPEAKER_03: quite a big one as well
+[00:36:15] SPEAKER_00: well it could be red
+[00:36:16] SPEAKER_03: could be red apple
+[00:36:20] SPEAKER_01: red apple
+[00:36:21] SPEAKER_00: yeah because we want to incorporate
+[00:36:23] SPEAKER_00: a bit of colour if we can
+[00:36:24] SPEAKER_02: and then we're going to
+[00:36:27] SPEAKER_02: are you going to work on keeping the buttons
+[00:36:29] SPEAKER_02: like quite simple
+[00:36:30] SPEAKER_02: just like the
+[00:36:32] SPEAKER_02: just working out what we're going to do for the next time
+[00:36:37] SPEAKER_02: yeah
+[00:36:39] SPEAKER_00: yeah that seems pretty straight forward
+[00:36:41] SPEAKER_00: because most of them will just be kind of
+[00:36:44] SPEAKER_00: mainly circular
+[00:36:45] SPEAKER_00: or very plain
+[00:36:52] SPEAKER_01: so what was that last thing again though?
+[00:36:55] SPEAKER_00: just to keep the shape
+[00:36:56] SPEAKER_00: of the buttons simple
+[00:36:58] SPEAKER_01: right do we have
+[00:37:00] SPEAKER_01: much option on that
+[00:37:01] SPEAKER_01: I thought you were going for a single curve
+[00:37:03] SPEAKER_00: just the
+[00:37:05] SPEAKER_00: shape of the buttons
+[00:37:06] SPEAKER_00: alright
+[00:37:08] SPEAKER_02: just keeping the labelling
+[00:37:11] SPEAKER_02: of them fairly simple as well
+[00:37:14] SPEAKER_02: yeah
+[00:37:16] SPEAKER_01: alright so the shape of the buttons
+[00:37:18] SPEAKER_01: simple
+[00:37:28] SPEAKER_01: okay so
+[00:37:31] SPEAKER_01: that's that I guess
+[00:37:32] SPEAKER_01: we should now go away and get these things sorted out
+[00:37:35] SPEAKER_01: I guess you two are on plasticine duty
+[00:37:37] SPEAKER_01: or whatever
+[00:37:39] SPEAKER_01: okay
+[00:37:40] SPEAKER_01: so

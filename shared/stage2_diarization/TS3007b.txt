@@ -1,0 +1,477 @@
+[00:00:03] SPEAKER_00: Hey guys, hi, I see my bunny is still standing. Yeah, you're all enjoying it
+[00:00:10] SPEAKER_00: I forget that much
+[00:00:26] SPEAKER_01: So welcome back at the functional design meeting
+[00:00:50] SPEAKER_02: The plan is that each one of you so not me but only you will
+[00:00:58] SPEAKER_02: Present the things you worked on the last half hour. I will take minutes and we'll put
+[00:01:06] SPEAKER_02: The minutes that I have at the end of the session in the shared folder
+[00:01:11] SPEAKER_02: Also, the minutes of the previous session are also in the shared folder now
+[00:01:16] SPEAKER_02: So you can read that now or afterwards
+[00:01:22] SPEAKER_02: I had an email from the
+[00:01:25] SPEAKER_02: From the management board, I don't know if you all also
+[00:01:30] SPEAKER_02: Received it, but there were four points
+[00:01:34] SPEAKER_02: Which I think are very important first one is they think that
+[00:01:40] SPEAKER_02: Teletext teletext becomes outdated and internet will be the main focus
+[00:01:49] SPEAKER_02: Second one is also important because it's one of the discussion points of the previous session
+[00:01:55] SPEAKER_02: The remote controls should only be used for the television. So it's not gonna. It's not gonna be a military purpose
+[00:02:03] SPEAKER_02: remote control so
+[00:02:05] SPEAKER_02: That's one thing to keep in mind
+[00:02:08] SPEAKER_02: Second and I think that's important for the marketing expert the current
+[00:02:14] SPEAKER_02: Customers are in the age group of 40 years and older, but with this new remote they will
+[00:02:21] SPEAKER_02: Would like to reach a group younger than 40
+[00:02:27] SPEAKER_02: And a thing to keep in mind, but not really for now is that they won the
+[00:02:33] SPEAKER_02: slogan and
+[00:02:35] SPEAKER_02: and the logo to
+[00:02:36] SPEAKER_02: To be recognizable in the remote. So we have 40 minutes. So I think not more than 10 minutes
+[00:02:45] SPEAKER_02: Per presentation each and please use all the
+[00:02:51] SPEAKER_02: Facilities that you have you the smart boards the word files what you were whatever you want. So
+[00:02:59] SPEAKER_02: Tim can you start?
+[00:03:02] SPEAKER_01: Okay, yeah, okay, welcome I
+[00:03:32] SPEAKER_03: Have some new findings on marketing expert level
+[00:03:38] SPEAKER_03: Which I will show you the method I used was
+[00:03:46] SPEAKER_03: Giving orders to our usability lab to do a questionnaire
+[00:03:54] SPEAKER_03: 100 respondents were involved and
+[00:03:59] SPEAKER_03: My marketing department generated a report with a lot of results
+[00:04:08] SPEAKER_03: These were a couple of findings first page of three
+[00:04:14] SPEAKER_03: We have three audiences of two audience, I'm sorry the first one this skill
+[00:04:22] SPEAKER_03: 16 to 45
+[00:04:24] SPEAKER_03: years and age
+[00:04:26] SPEAKER_03: The second one is from 64 of 46 to 65
+[00:04:32] SPEAKER_03: As you can see here the market share
+[00:04:36] SPEAKER_03: For the first audience is about 60 percent
+[00:04:41] SPEAKER_03: 65 second audience audience is 35 percent
+[00:04:46] SPEAKER_03: And some interests from the from the age groups
+[00:04:51] SPEAKER_03: it seems like the young users of
+[00:04:56] SPEAKER_03: Remote controls really like the fancy
+[00:05:00] SPEAKER_03: New technology stuff like an LCD screen on the remote control
+[00:05:06] SPEAKER_03: Speech recognition I
+[00:05:10] SPEAKER_03: Don't think that's really appropriate
+[00:05:12] SPEAKER_03: And when you see the audience
+[00:05:18] SPEAKER_03: The age is going up
+[00:05:22] SPEAKER_03: Yeah, they don't really want it anymore at least the new technologies second findings
+[00:05:30] SPEAKER_03: Out of the questionnaire
+[00:05:35] SPEAKER_03: Are the opinion
+[00:05:37] SPEAKER_03: The opinions of the audience about current remote controls first point is 75 percent of the users find the most
+[00:05:46] SPEAKER_03: remote controls very ugly
+[00:05:49] SPEAKER_03: And 80 percent of the users would spend more money when a remote control would look fancy
+[00:05:56] SPEAKER_03: So that's maybe something for the user interface
+[00:06:00] SPEAKER_03: Designer, okay, third findings according to a frequency of use versus importance investigation
+[00:06:13] SPEAKER_03: Following buttons are most important. I will tell something about the way this
+[00:06:21] SPEAKER_03: This test was
+[00:06:22] SPEAKER_03: Yeah, done
+[00:06:25] SPEAKER_03: Persons were asked
+[00:06:28] SPEAKER_03: What the buttons were
+[00:06:31] SPEAKER_03: They used most how much an hour and
+[00:06:35] SPEAKER_03: In the second table the importance of those buttons
+[00:06:40] SPEAKER_03: When you multiply them you get these three points switching channels
+[00:06:47] SPEAKER_03: Yeah
+[00:06:49] SPEAKER_03: That's pretty
+[00:06:52] SPEAKER_03: Pretty normal. That's what you do with a remote control
+[00:06:57] SPEAKER_03: The second data text
+[00:07:00] SPEAKER_03: And the third volume controls
+[00:07:03] SPEAKER_03: I think it's good
+[00:07:05] SPEAKER_03: That we know what the user want once
+[00:07:10] SPEAKER_02: At least the these three points have to be a very strange that the manage board the management board said that
+[00:07:17] SPEAKER_02: Teletext will be outdated by the internet
+[00:07:20] SPEAKER_03: Yeah, okay, that's strange. Yeah, okay, but at the moment
+[00:07:26] SPEAKER_03: that attacks is
+[00:07:29] SPEAKER_03: Yeah, the best thing you can get on TV. Yeah, like getting information. So
+[00:07:35] SPEAKER_03: When you ask people, what do they use?
+[00:07:39] SPEAKER_03: They use data text and not the internet on remote control. Yeah, that's ridiculous
+[00:07:45] SPEAKER_03: That's a new it's a new technology, but it's not incorporated right now
+[00:07:50] SPEAKER_03: Okay, my personal preferences
+[00:07:55] SPEAKER_03: I
+[00:07:55] SPEAKER_03: Think we should aim at the audience from 16 to 45. First of all
+[00:08:05] SPEAKER_03: It's the biggest share the biggest audience 65 percent
+[00:08:10] SPEAKER_03: Second, I think you will get the most revenue from it from it
+[00:08:16] SPEAKER_03: Yeah people from 16 to 45 watch a lot of TV more than people who are elder
+[00:08:25] SPEAKER_03: Second point we have to improve improve the most use functions
+[00:08:31] SPEAKER_03: As I said here switching channels they take some volume controls
+[00:08:37] SPEAKER_03: third point
+[00:08:40] SPEAKER_03: That came out of the of the questionnaire people used to
+[00:08:46] SPEAKER_03: Get lost of the remote controller
+[00:08:49] SPEAKER_03: So maybe it's an idea for us to design a kind of placeholder
+[00:08:55] SPEAKER_03: Signed of the yeah of the TV where you can put the remote control
+[00:09:04] SPEAKER_03: That's about it, I think yeah
+[00:09:06] SPEAKER_00: We mentioned improving functions what what do you mean by that I'm not not not the functions, but
+[00:09:14] SPEAKER_03: Came out that a lot of buttons weren't even used
+[00:09:19] SPEAKER_03: On a remote control so you can have a remote control full of buttons hundreds hundreds of buttons
+[00:09:24] SPEAKER_03: But if you don't use them
+[00:09:27] SPEAKER_03: Focusing more on the use they have to be on it just to get it done if necessary, but
+[00:09:34] SPEAKER_03: The most used buttons
+[00:09:37] SPEAKER_03: have to be bigger or
+[00:09:40] SPEAKER_00: Could you use perhaps one button for multiple functions like example pressing it in longer makes it switch to a different function
+[00:09:49] SPEAKER_03: Just for the minor functions perhaps
+[00:09:53] SPEAKER_03: Just to get less buttons on the remote control to make it easier and quicker to learn yeah
+[00:10:02] SPEAKER_02: Okay, that's it. Thank you Tim
+[00:10:23] SPEAKER_02: Right
+[00:10:25] SPEAKER_00: I'll be
+[00:10:26] SPEAKER_00: Explaining a bit about the working design about the project
+[00:10:31] SPEAKER_00: Well, what I did was I dissected
+[00:10:34] SPEAKER_00: current remote controls and
+[00:10:36] SPEAKER_00: I viewed how they looked how they worked what kind of components are involved and
+[00:10:43] SPEAKER_00: how they're connected together and
+[00:10:47] SPEAKER_00: After that I put up a scheme about how
+[00:10:51] SPEAKER_00: These things are organized and I'll show it to you in a few seconds and I'll explain a bit about how it works and how we could
+[00:11:01] SPEAKER_00: Build one and why I think several possibilities that we discussed in an earlier meeting falls off
+[00:11:08] SPEAKER_00: right
+[00:11:10] SPEAKER_00: Well, what I did was I checked the remote controls and the remote controls of today are all infrared
+[00:11:16] SPEAKER_00: Like you'll probably know and the thing about that is the remote controls have to access TV or a
+[00:11:25] SPEAKER_00: Stereo or something and those have a transmitter that's also focused on infrared
+[00:11:30] SPEAKER_00: So if we want to build
+[00:11:33] SPEAKER_00: an remote control with Bluetooth for instance then
+[00:11:37] SPEAKER_00: The TV should have Bluetooth 2 in order to communicate
+[00:11:40] SPEAKER_00: So that would mean extra cost for the user and this
+[00:11:44] SPEAKER_00: That's that wouldn't mean a cheap
+[00:11:47] SPEAKER_00: Remote control for us. So that's probably why most controls are still infrared
+[00:11:53] SPEAKER_00: Furthermore, they all have a very simple structure. So that would probably
+[00:11:58] SPEAKER_00: mean lower costs and
+[00:12:00] SPEAKER_00: That could mean for us a good thing because well, we we should be able to build a relatively cheap
+[00:12:09] SPEAKER_00: cheap a cheap
+[00:12:11] SPEAKER_00: remote
+[00:12:12] SPEAKER_00: Well, as I mentioned radio waves and Bluetooth. Well, it may be possible, but
+[00:12:17] SPEAKER_00: I figured it wouldn't be possible in within our budget
+[00:12:20] SPEAKER_00: But that's not for me to decide but that's maybe something for marketing to look into
+[00:12:24] SPEAKER_00: Because well my personal opinion is it's not to do a Bluetooth or or
+[00:12:30] SPEAKER_00: radio waves
+[00:12:32] SPEAKER_03: although what do you think about incorporating Bluetooth or radio
+[00:12:37] SPEAKER_03: receiver
+[00:12:39] SPEAKER_03: In the place all the next to the TV connected to TV. Yeah, actually, it's in our own product
+[00:12:45] SPEAKER_00: Yeah, I actually figured that would be that would be rather nice, but then you still have the
+[00:12:52] SPEAKER_00: infrared function
+[00:12:53] SPEAKER_00: So and very you actually just move the problem. Yeah, but what I did
+[00:13:00] SPEAKER_00: Think about was when you mentioned about the cup holder is why not introduce a speech function
+[00:13:05] SPEAKER_00: Like where is the remote if somebody says where's the remote and it goes a beep beep beep or something
+[00:13:10] SPEAKER_00: I don't know. Maybe yeah, maybe something to look into. I don't know what the cost
+[00:13:14] SPEAKER_00: Well, that's something like that will be but it may be maybe something to explore
+[00:13:19] SPEAKER_00: I'll just explain a bit of the components
+[00:13:22] SPEAKER_00: First you have the energy source energy source would be a battery a simple battery that you could find anywhere
+[00:13:28] SPEAKER_00: I figured that would be best because when the battery stops functioning
+[00:13:32] SPEAKER_00: We could just use could just go out and buy a new one
+[00:13:35] SPEAKER_00: So we didn't we don't have to do all to be too complicated about that
+[00:13:41] SPEAKER_00: The energy source is connected to the infrared button, but the infrared button
+[00:13:46] SPEAKER_00: works only via the chip and the subcomponents to
+[00:13:50] SPEAKER_00: The switch there is a switch between these when the switch is pressed in on this this case
+[00:13:56] SPEAKER_00: The switch is a button when the button is pushed in electric current goes through here and in
+[00:14:02] SPEAKER_00: Immediately a bulb lights up displaying to the user that something has happened
+[00:14:07] SPEAKER_00: There's the sort of user won't be in thinking well did the button be pressed with what happened
+[00:14:14] SPEAKER_00: I pressed a button, but nothing's happening on the TV. So it's something wrong or something. So that's just to
+[00:14:20] SPEAKER_00: do to explain of to
+[00:14:22] SPEAKER_00: Make it clearer to the user
+[00:14:26] SPEAKER_00: Well, the signal goes via chip that's translated into
+[00:14:31] SPEAKER_00: Electric electronic signals and then it's processed and then it sent to the infrared bulb where it will be
+[00:14:38] SPEAKER_00: Received on the receiving end and those interpreted by the device on this case of television
+[00:14:46] SPEAKER_00: Well, my personal preferences. Well, we have to keep it simple not too many
+[00:14:50] SPEAKER_00: gadgets and functions just like you said
+[00:14:53] SPEAKER_00: The most users know you have a lot of buttons and you usually you don't use them
+[00:14:58] SPEAKER_00: So why why should we invent or spend more time on those?
+[00:15:03] SPEAKER_00: I think we should stick by with infrared transmitting and
+[00:15:08] SPEAKER_00: No receiving so no input from the television. So I think we shouldn't be spending time on
+[00:15:18] SPEAKER_00: Teletext and things like that because when you want teletext on infrared you'd have to build in a receiver too
+[00:15:25] SPEAKER_00: And so in order to receive the signals from what's on TV and such
+[00:15:30] SPEAKER_00: So I figured that would be spending too much money and time and
+[00:15:36] SPEAKER_03: Yeah, maybe another problem I
+[00:15:40] SPEAKER_03: Think current TVs can even send. Yes, but should we
+[00:15:45] SPEAKER_00: I agree with you
+[00:15:47] SPEAKER_00: But should we spend money or and time on building a receiver into the remote control?
+[00:15:52] SPEAKER_00: Because that would be I mean extra components extra designs
+[00:15:55] SPEAKER_00: larger
+[00:15:57] SPEAKER_00: Remote control. Yeah, these are all all stuff that we have to take in account
+[00:16:01] SPEAKER_00: So my personal opinion is no no no receiver at all
+[00:16:07] SPEAKER_00: Well, we should look into the design and the functionality like I said
+[00:16:10] SPEAKER_00: Use one button for instance for multiple functions or well, just hide a few buttons small switching and open or something
+[00:16:18] SPEAKER_00: the usual
+[00:16:19] SPEAKER_00: You'll stuff and don't overbuild we shouldn't make a big
+[00:16:24] SPEAKER_00: Remote control for simple functions, but we we should stick to the basics. So that was my my personal opinion
+[00:16:32] SPEAKER_00: And that was my
+[00:16:35] SPEAKER_00: Presentation
+[00:16:38] SPEAKER_02: The last presentation you have plenty of time
+[00:16:42] SPEAKER_02: Don't talk to ten minutes
+[00:16:45] SPEAKER_02: Take your time
+[00:16:48] SPEAKER_02: If you take your time too long, I will
+[00:16:51] SPEAKER_02: essentially
+[00:16:52] SPEAKER_02: warn you
+[00:16:53] SPEAKER_02: Well, I'm going to give a presentation about some of the technical functions of these design and usability function
+[00:17:10] SPEAKER_02: What's my opinion about what's most important to combine the design
+[00:17:15] SPEAKER_02: technical possibilities and use of friendliness in one
+[00:17:18] SPEAKER_02: so if you
+[00:17:19] SPEAKER_02: Going to design
+[00:17:21] SPEAKER_02: remote that looks good the student way over the
+[00:17:25] SPEAKER_02: If it's possible to make of course, but also the user friendliness, so that's some of the main points and
+[00:17:34] SPEAKER_02: Another one is
+[00:17:36] SPEAKER_02: The use of many functions will well make it more difficult
+[00:17:41] SPEAKER_02: So use as little functions as possible or at least
+[00:17:44] SPEAKER_02: Don't display them all at once on the same remote if you have 50 functions. You don't want 50 buttons
+[00:17:51] SPEAKER_02: To be shown at the same time is when you visit an internet site, you don't want 50 links to see but maybe use a
+[00:17:59] SPEAKER_02: High-rock structure and
+[00:18:03] SPEAKER_02: Well, one of the ideas was maybe use touchscreen, but I don't know in how far it is possible since we are sticking to
+[00:18:12] SPEAKER_02: Infrared and the remote cannot receive anything, but we might consider that
+[00:18:19] SPEAKER_02: Well, of course, I
+[00:18:22] SPEAKER_02: Hope this is all clear to you if you you can use remote like this with all the functions and many functions, but
+[00:18:30] SPEAKER_02: Well, your palm is a little bigger than this than this you have to be very careful what you push and
+[00:18:36] SPEAKER_02: If you're looking for teletext, you'll be searching for half an hour from
+[00:18:42] SPEAKER_02: Yeah, well, where is it?
+[00:18:45] SPEAKER_02: You I guess and yeah when you have to
+[00:18:49] SPEAKER_02: Use something else
+[00:18:50] SPEAKER_02: So just keep it simple make clear buttons easy to use for example, if you want to use a play and back and stop
+[00:18:59] SPEAKER_02: That's very important
+[00:19:03] SPEAKER_02: Well, this was because for a last discussion if multiple machines are used create easy switch between the machines, but
+[00:19:11] SPEAKER_02: It's no longer applying
+[00:19:14] SPEAKER_02: Well, yeah, I prefer to use it only for TV and
+[00:19:20] SPEAKER_02: Not to give too many options and
+[00:19:24] SPEAKER_02: If possible the buttons should give a direct action not first select
+[00:19:31] SPEAKER_02: You you just said
+[00:19:34] SPEAKER_02: You wanted to combine more functions in one
+[00:19:40] SPEAKER_02: Yeah
+[00:19:40] SPEAKER_02: But I think that if you want to do that then you can't escape the fact that there will be buttons
+[00:19:47] SPEAKER_02: Which gives more options than one. Yes, but thing
+[00:19:51] SPEAKER_02: You have to weigh against each other. Do we want to use a few options and might not be so original?
+[00:19:58] SPEAKER_02: Or multi-purpose as we thought okay, or do we want to use many buttons, you know
+[00:20:04] SPEAKER_02: Wing those factors
+[00:20:07] SPEAKER_03: You know, it's maybe an option if you use an LCD or touchscreen
+[00:20:14] SPEAKER_03: That in the middle are the main keys like this plate on
+[00:20:21] SPEAKER_03: Yeah
+[00:20:23] SPEAKER_03: Yeah, this no, yeah something like this. Okay, just in the middle the general functions like play
+[00:20:31] SPEAKER_03: a
+[00:20:33] SPEAKER_03: Channel switching yeah, and then at the top or at the bottom some menus like settings or
+[00:20:40] SPEAKER_02: That you can drop down. Yeah another question. I had do we want to use a menu display on the TV or
+[00:20:48] SPEAKER_02: Let's have to everything be in the remote
+[00:20:51] SPEAKER_02: Because if you use a memory display on the TV, you can simply push
+[00:20:56] SPEAKER_02: And well menu and then select the options you want to have and press okay
+[00:21:02] SPEAKER_02: So that's my recommendation if you use many options in one bottle button
+[00:21:07] SPEAKER_02: display the menu on the TV and don't
+[00:21:11] SPEAKER_02: Use combination of two buttons at the same time or pressing buttons three times or five seconds
+[00:21:16] SPEAKER_03: It's too complicated for most users. I think so too, but and that's partly because
+[00:21:24] SPEAKER_03: A lot of TVs have different menus and when you have a particular menu at your device
+[00:21:32] SPEAKER_03: It could be that
+[00:21:35] SPEAKER_03: Don't correspond to the menu. What's actually on TV. Yeah, there will be a problem. Yeah
+[00:21:40] SPEAKER_00: Well, you have to keep in mind that several TVs
+[00:21:44] SPEAKER_00: Don't even have a menu structure or they have a very simple menu structure. So you have to keep in mind that not all
+[00:21:51] SPEAKER_00: No, our mouth won't be able to work on all televisions. Yes, that would be a
+[00:21:56] SPEAKER_02: considerable problem. We have to stick with current technologies and
+[00:22:04] SPEAKER_02: Well, yeah, the restrictions of what it's on the market today, yeah
+[00:22:09] SPEAKER_02: You should keep it at this use big clear buttons not too many
+[00:22:15] SPEAKER_02: So maybe we'll lose a few options options, but I think this is more important
+[00:22:24] SPEAKER_02: Especially the important buttons and if you want to switch channel change your volume use teletext
+[00:22:30] SPEAKER_02: It has to work at once and more advanced options. Maybe put it somewhere away on the remote behind
+[00:22:40] SPEAKER_02: Yeah, if you want to
+[00:22:44] SPEAKER_02: Put the fee on standby or change the channel that should always be possible to do not force change menu options
+[00:22:51] SPEAKER_02: Switch something
+[00:22:53] SPEAKER_02: Oh, yeah, I sure what he told give some feedback
+[00:22:55] SPEAKER_02: Yeah, if the user is pushing a button, you should know if the television or at least remotes reacting and not just the batteries may be low and
+[00:23:06] SPEAKER_02: Well, my conclusions is less is more keep it simple
+[00:23:11] SPEAKER_02: so maybe we should just ease down on the functionality to
+[00:23:16] SPEAKER_02: To keep it accessible
+[00:23:18] SPEAKER_02: Because you all know if there are a lot of function on the television some you you'll never know
+[00:23:24] SPEAKER_02: And never use and therefore it's important if you want to change the volume
+[00:23:31] SPEAKER_02: Or the channel that is always accessible and easy and other functions that are not so important
+[00:23:38] SPEAKER_02: Well, we should consider just not using them or at least putting them
+[00:23:43] SPEAKER_02: Somewhere on the remote where they're not in the way for the for the most important functions. Yeah, I think
+[00:23:51] SPEAKER_03: The idea about touch screen
+[00:23:55] SPEAKER_03: Is very good
+[00:23:59] SPEAKER_03: Because recently I saw a news item on TV about
+[00:24:06] SPEAKER_03: New telephones
+[00:24:08] SPEAKER_03: for elder people
+[00:24:10] SPEAKER_03: They have like touch screen with really big pictures on it like
+[00:24:18] SPEAKER_03: Call hang up
+[00:24:21] SPEAKER_03: and
+[00:24:23] SPEAKER_03: That's a bigger advantage I think because on
+[00:24:28] SPEAKER_03: the one end
+[00:24:31] SPEAKER_03: You make the remote control compatible for elder users just by
+[00:24:37] SPEAKER_03: Scaling up the pictures or something. It's
+[00:24:42] SPEAKER_03: Very visual
+[00:24:44] SPEAKER_03: Intended what was I to say more? Maybe the snob
+[00:24:51] SPEAKER_02: Keep the primary buttons visible. Yeah make a remote that fits easily in the hand and for some design issues
+[00:24:58] SPEAKER_02: So well put a logo on it and maybe use it in some aesthetic static form
+[00:25:05] SPEAKER_02: but
+[00:25:06] SPEAKER_02: The important buttons make them always accessible and pushable and clear and maybe use a touch screen or if that's will become too
+[00:25:16] SPEAKER_02: difficult just
+[00:25:19] SPEAKER_02: Like tell of some older telephones
+[00:25:23] SPEAKER_02: Maybe it's possible to flip them open and just
+[00:25:29] SPEAKER_02: Expand the number of options that are normally visible. Yeah, okay
+[00:25:32] SPEAKER_03: But but if you picked the idea the left idea, yeah, then
+[00:25:37] SPEAKER_03: What's gonna be displayed on a touch screen extra functions the extra functions?
+[00:25:42] SPEAKER_02: Yeah, but you just see a menu from system functions or a teletext functions
+[00:25:47] SPEAKER_02: And you just choose one and then all the options will become available. You just
+[00:25:52] SPEAKER_02: Yeah
+[00:25:55] SPEAKER_00: Wouldn't it be better to just make one big touch screen? Yeah, I want one small
+[00:26:01] SPEAKER_00: Touchscreen applet and I'll just make let's say 15 buttons on it and
+[00:26:07] SPEAKER_00: Where three of those are actually just menus with sub menus
+[00:26:12] SPEAKER_00: Or sub items functions
+[00:26:14] SPEAKER_02: And I'd like to make a proposal if you make one big touch screen. Yes
+[00:26:23] SPEAKER_02: Use the same concept as here keep the buttons. Yeah always available. Yeah, and use the lower part of the touch screen
+[00:26:31] SPEAKER_00: For the rest. Yeah. Yeah, like like the iPod idea that we just saw you just have a few selected buttons and a few menus and
+[00:26:41] SPEAKER_00: With this idea, you could actually make several you can also improve later on. Yes, I think
+[00:26:52] SPEAKER_02: Okay, so you think it will be better to have a kind of total touchscreen. Yeah, I think yeah, I would actually go
+[00:26:59] SPEAKER_02: Okay, I agree, but I think it's very important that always
+[00:27:04] SPEAKER_02: Make the same buttons accessible. So use just for special options a part of the touch screen
+[00:27:10] SPEAKER_02: Yeah, and so an elder designer picks up the
+[00:27:15] SPEAKER_02: of an elder parents or
+[00:27:17] SPEAKER_02: Grandparent picks up the remote from the little child and who's all in the system functions
+[00:27:23] SPEAKER_02: You'll have to have the possibility to turn off the TV or to switch the channel without
+[00:27:28] SPEAKER_02: Well using all the menu structures to get back to the primary function. Yeah. Yeah, I had another
+[00:27:36] SPEAKER_03: Idea about maybe parental control
+[00:27:42] SPEAKER_03: Like building in some kind of pink code
+[00:27:46] SPEAKER_03: Which allows
+[00:27:47] SPEAKER_03: Parents to switch to all channels
+[00:27:50] SPEAKER_03: but children
+[00:27:52] SPEAKER_03: if children don't
+[00:27:54] SPEAKER_03: Know the pink code they can switch to a violent
+[00:27:58] SPEAKER_00: That is possible that well that actually depends on the television, but I think
+[00:28:03] SPEAKER_03: Just a simple log in
+[00:28:06] SPEAKER_00: Well, you see the thing is when you buy a mode you you set the
+[00:28:12] SPEAKER_00: Channels the channels are different on each television. They aren't set in a preset order
+[00:28:18] SPEAKER_00: So if you lock on a remote, let's say channel 15
+[00:28:22] SPEAKER_00: Well channel 15 on this television is different than channel 15 on our
+[00:28:26] SPEAKER_02: So that would be that would be actually remain concerned. I think that he means that
+[00:28:31] SPEAKER_02: maybe by some option
+[00:28:34] SPEAKER_02: Make sure that
+[00:28:36] SPEAKER_02: remote control on a TV match and then after that you can
+[00:28:40] SPEAKER_02: Use some inserts and passwords as being apparent that the children cannot use this
+[00:28:46] SPEAKER_02: Yeah, change the settings of the TV like color and then volume and
+[00:28:51] SPEAKER_03: Yeah, that kind of stuff, but maybe
+[00:28:54] SPEAKER_03: If you log in first as a parent
+[00:28:58] SPEAKER_03: You address the channels and like oh, it's channel 15. That's
+[00:29:05] SPEAKER_03: Violent channel
+[00:29:07] SPEAKER_03: Like it my kids. I don't want my kids to watch. Yeah. Yeah, they set the priority to only parents
+[00:29:13] SPEAKER_02: Yeah, but sample but make it a separate option in the menu. Yeah
+[00:29:19] SPEAKER_03: Yeah, okay, but the plate former. Yeah, that's just right here. So that's another future. Okay, but let's not
+[00:29:27] SPEAKER_02: Go too wide about those things. That's why we're here. It's a nice idea
+[00:29:32] SPEAKER_02: But I think that's we'll later in the stage. I have one little question about a total touchscreen or
+[00:29:41] SPEAKER_02: Partial yeah partial
+[00:29:44] SPEAKER_02: Because I think elderly people may be and not used to a touch screen
+[00:29:49] SPEAKER_02: So they want the normal functions like tail attacks volume changing
+[00:29:54] SPEAKER_02: To be kind of traditional and
+[00:30:00] SPEAKER_02: The the other functions the more difficult functions
+[00:30:04] SPEAKER_02: To be maybe on a touch screen, but to keep this as normal as possible to keep it
+[00:30:11] SPEAKER_03: If you display it on a LCD screen with really big numbers
+[00:30:16] SPEAKER_00: It's just not the same when you touch a touchscreen on when you touch a button, but we have to look at what's our target
+[00:30:29] SPEAKER_00: Audience we are aiming for younger people. Yeah, they chose it's below 40. Yeah. Yeah. That's that's probably
+[00:30:37] SPEAKER_03: Yeah, and those young people. Yeah, you saw it in my marketing report. They like the new fancy stuff
+[00:30:44] SPEAKER_03: so touch screen like Microsoft already developed something like that for
+[00:30:51] SPEAKER_03: Multimedia
+[00:30:54] SPEAKER_03: Applications I think we can do that too. Yeah
+[00:31:01] SPEAKER_02: Okay, as you can see the minutes from the second meeting this one are
+[00:31:12] SPEAKER_02: I've added this four things from the management board just to keep in mind
+[00:31:18] SPEAKER_02: Each time I I had a sort of summary on what you told and what you personal think
+[00:31:26] SPEAKER_02: so that can be
+[00:31:28] SPEAKER_02: Can be read out a few things I
+[00:31:32] SPEAKER_02: Noticed were
+[00:31:53] SPEAKER_02: The main points in this
+[00:31:57] SPEAKER_02: In this meeting is I think
+[00:32:01] SPEAKER_02: how it's going to look
+[00:32:04] SPEAKER_02: with
+[00:32:05] SPEAKER_02: We must keep it simple, but have the opportunity to
+[00:32:09] SPEAKER_02: Have more options and have them hidden or something so they don't you don't have a big thing full of buttons or
+[00:32:19] SPEAKER_02: And the point that you
+[00:32:22] SPEAKER_02: want to use one controller for
+[00:32:27] SPEAKER_02: Hypothetically each television, so you must be the functions like the menus or the parental control must be all
+[00:32:35] SPEAKER_02: By the done by the remote control and not by the television. I think that's a point what
+[00:32:42] SPEAKER_03: We just some of them the menus
+[00:32:46] SPEAKER_03: Are not identical for all for all TVs, so you have to display them on the TV news
+[00:32:52] SPEAKER_02: when you
+[00:32:54] SPEAKER_02: How do you call it?
+[00:32:56] SPEAKER_02: synchronized
+[00:32:57] SPEAKER_02: Remote and the TV. Yeah, but that's not possible. There's always there are always
+[00:33:02] SPEAKER_02: possibilities to change the color and the brightness and the volume and
+[00:33:07] SPEAKER_02: Well, maybe we can look out if there's options that the remote
+[00:33:11] SPEAKER_02: In his memory can see what kind of TV it is for us a Phillips
+[00:33:14] SPEAKER_02: Isn't this and that and then give the options that are capable
+[00:33:19] SPEAKER_03: Yeah, but you have that's an opportunity and yeah, but you have an
+[00:33:23] SPEAKER_02: International market range. So you have I think well, there are universal
+[00:33:29] SPEAKER_02: Remotes, yeah, and they all have functionality for all the TVs
+[00:33:33] SPEAKER_02: So this yeah, be an extra feature to incorporate the menus. It's not too complex to do it
+[00:33:39] SPEAKER_00: Well, they all have to be programmed to fit your TV. Yeah, and that that is a bit of a tricky job
+[00:33:45] SPEAKER_00: Actually use one of those but they are they are kind of kind of troublesome
+[00:33:50] SPEAKER_00: But but the thing is when you start
+[00:33:54] SPEAKER_00: building something like this you have to build a receiver into the
+[00:33:58] SPEAKER_00: Into the remotes because
+[00:34:00] SPEAKER_00: in order for the remote to process something from the TV like
+[00:34:04] SPEAKER_00: To synchronize and you have to send and receive
+[00:34:07] SPEAKER_03: Oh, no, no, no, you can just you mean he means just just one other thing
+[00:34:14] SPEAKER_03: With the current remote controls. Yeah, the universal ones. Yes
+[00:34:19] SPEAKER_02: You have to press encodes. Yeah, you have to press a code for TV. You look up. I have a philips H
+[00:34:26] SPEAKER_02: 55 and it says press code 455 and you press code 455
+[00:34:31] SPEAKER_02: Remote and it displays all your menu options. Oh, yeah. Yeah, sure. Yeah
+[00:34:37] SPEAKER_03: Now we just connect the TV type
+[00:34:42] SPEAKER_03: To a set of options in just just in the memory
+[00:34:46] SPEAKER_03: So that if you yeah like a profile so that if you touch in like one four one zero. Yeah kind of TV
+[00:34:57] SPEAKER_03: The memory
+[00:35:01] SPEAKER_03: Pops up the options. Yeah
+[00:35:05] SPEAKER_03: I I don't think that's
+[00:35:07] SPEAKER_03: That takes a lot of storage space. No, that wouldn't be your rivals. Yeah
+[00:35:13] SPEAKER_02: if you look at
+[00:35:15] SPEAKER_02: Manuals from universal
+[00:35:18] SPEAKER_02: Remotes, there are maybe
+[00:35:21] SPEAKER_02: 3400 TVs at maximum if you have all of them all the old and new TVs summed up
+[00:35:28] SPEAKER_02: So I think it is possible
+[00:35:30] SPEAKER_03: But on the other hand, we have five minutes to go on the other hand
+[00:35:35] SPEAKER_03: If you have a remote you buy new TV that isn't incorporated in a remote
+[00:35:41] SPEAKER_02: Well, then you have to buy new one. It's very good for my new remote
+[00:35:44] SPEAKER_02: Maybe or an update software
+[00:35:46] SPEAKER_02: firmware
+[00:35:49] SPEAKER_03: That's from where ah
+[00:35:52] SPEAKER_00: Maybe that's maybe the cup holder
+[00:35:54] SPEAKER_03: No, maybe we can incorporate some kind of USB or fire wire
+[00:36:00] SPEAKER_03: Connection so that you can connect it to the PC and download the newest firmware from from internet
+[00:36:06] SPEAKER_00: Well, not everybody has a PC at home. Well, the most most people have
+[00:36:11] SPEAKER_03: But not not everybody and go back to the shop and yeah, like it's kind of service and yes, sir
+[00:36:17] SPEAKER_02: Yeah, maybe something like you can download it for you
+[00:36:19] SPEAKER_00: Or you could you could actually look at the placeholder you talked about earlier and you could probably make a connection to
+[00:36:25] SPEAKER_02: And telephone line or well already digital information is sent to the the standards TV
+[00:36:33] SPEAKER_02: Yeah connections you can see what's program is on on the new
+[00:36:37] SPEAKER_02: Channel, so maybe we can send that information along with standard TV. Well, then then you'd be
+[00:36:44] SPEAKER_00: Back to the building and receiving. Oh, yeah
+[00:36:48] SPEAKER_00: If it's actually worth it to build it in we could actually look into it
+[00:36:52] SPEAKER_00: But I don't know it would be bringing more cost with with it and yeah, I think it's
+[00:37:01] SPEAKER_03: Most cheap or cheapest to just do the updates at the surf center
+[00:37:11] SPEAKER_03: It's it's it's not a lot of work just one docking station where you put it in press start bling bling updated
+[00:37:18] SPEAKER_03: Yeah, that would be best. Yeah, you don't buy a TV every week. No
+[00:37:37] SPEAKER_02: For which one are we going
+[00:37:40] SPEAKER_02: My mistake, that's both
+[00:37:42] SPEAKER_02: That one or my vote goes out to the right here your vote my vote. Yeah. Yeah, okay
+[00:37:50] SPEAKER_02: You're for well, I was doubting about which one to take but you've convinced me that if you just display buttons
+[00:37:59] SPEAKER_02: Yeah, about the same as they would look on a normal
+[00:38:03] SPEAKER_02: Emotes or elderly people will know what to do and also like
+[00:38:08] SPEAKER_02: clapping
+[00:38:10] SPEAKER_03: Like device that opens open too difficult or not too difficult. Maybe
+[00:38:18] SPEAKER_03: It's easier to break it. Yeah
+[00:38:21] SPEAKER_02: Break it. I don't know
+[00:38:27] SPEAKER_02: It's very sensitive
+[00:38:29] SPEAKER_03: Like my telephone. It's sensitive. Yeah
+[00:38:35] SPEAKER_02: Okay, well, it's almost at the end we have now a lunch break
+[00:38:40] SPEAKER_02: Yeah
+[00:38:41] SPEAKER_02: After the lunch break, it's back to individual work once again 30 minutes. I will put my minutes
+[00:38:49] SPEAKER_02: I have updated them. So they're updated in the shared folder to 30 minutes 30 minutes the minutes
+[00:39:02] SPEAKER_02: The specific instructions for the next meeting you all will receive at
+[00:39:08] SPEAKER_02: The the email I don't think I can say much about it. So
+[00:39:15] SPEAKER_02: Wait for your email and
+[00:39:17] SPEAKER_02: Hopefully you get it done in the in the 30 minutes and I will see you after the lunch break in the 30 minutes one question
+[00:39:23] SPEAKER_02: Yeah
+[00:39:25] SPEAKER_03: How late do we have to get back be back here?
+[00:39:29] SPEAKER_03: Well
+[00:39:31] SPEAKER_02: 30 minutes
+[00:39:33] SPEAKER_02: A quarter to 30 minutes of lunch break 30 minutes lunch break. Yeah
+[00:39:39] SPEAKER_02: Okay, 45 45. Yeah, well, then would it be one o'clock? Yeah. Well, we ask our personal coach. Yeah, okay
+[00:39:47] SPEAKER_02: Thank you. Thank you. I was very good session. I think we are possible to store this
+[00:39:55] SPEAKER_02: Well, save us. Yeah, because all things are stored in smart board
+[00:40:03] SPEAKER_03: Decay and that's you can't open it from your from you save it as an image. Yeah, maybe save ass
+[00:40:14] SPEAKER_00: Maybe an export function
+[00:40:16] SPEAKER_02: Well, I can I can HDML
+[00:40:22] SPEAKER_02: Image
+[00:40:27] SPEAKER_03: Paper size
+[00:40:38] SPEAKER_02: Oh, yeah, it's not connected to the you all have the question area again about the effort to work
+[00:40:45] SPEAKER_03: Yeah, it is connected. It's connected. Yeah, I think so
+[00:40:51] SPEAKER_00: No, I'll just save it in my documents
+[00:40:56] SPEAKER_00: Yeah, am I on the am I on messenger?
+[00:41:01] SPEAKER_00: Yeah
+[00:41:03] SPEAKER_02: Project documents. Yeah
+[00:41:05] SPEAKER_02: Oh
+[00:41:09] SPEAKER_02: Yes, okay. Thank you
+[00:41:11] SPEAKER_02: The questioner filling in with Philip after lunch
+[00:41:15] SPEAKER_02: Well, it's it's simply feeling. Oh, no, it's it's also filling out. No, I do it after lunch
+[00:41:22] SPEAKER_02: I'm hungry. So I do it
+[00:41:24] SPEAKER_02: Thank you all
+[00:41:26] SPEAKER_03: Thank you
+[00:41:28] SPEAKER_02: Can leave PC on I think
+[00:41:31] SPEAKER_02: Yeah, well, I bring it to my personal room
+[00:41:37] SPEAKER_02: My executive big room with the painting

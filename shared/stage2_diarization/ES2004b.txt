@@ -1,0 +1,924 @@
+[00:00:07] SPEAKER_00: Is that fair?
+[00:00:09] SPEAKER_01: That screen's black.
+[00:00:26] SPEAKER_02: No, not really, too.
+[00:01:07] SPEAKER_02: Okay.
+[00:01:14] SPEAKER_00: Right, our agenda for today.
+[00:01:17] SPEAKER_00: Do you want us to do a second?
+[00:01:20] SPEAKER_00: No, that's okay, sorry.
+[00:01:25] SPEAKER_00: I'll go over what we decided on.
+[00:01:32] SPEAKER_00: We decided upon a universal control.
+[00:01:35] SPEAKER_00: One hand set for all TV viewers.
+[00:01:43] SPEAKER_00: That it was important that the product
+[00:01:45] SPEAKER_00: that's built a wide range of consumers.
+[00:01:48] SPEAKER_00: Wide age range.
+[00:01:49] SPEAKER_00: Not limiting anyone.
+[00:01:52] SPEAKER_00: Which says it's important to reflect the company's image
+[00:01:54] SPEAKER_00: and our product with good fashion
+[00:01:56] SPEAKER_00: and electronics.
+[00:01:58] SPEAKER_00: That kind of thing.
+[00:02:00] SPEAKER_00: Our budget would have to affect
+[00:02:04] SPEAKER_00: try not to reflect our budget
+[00:02:08] SPEAKER_00: that we might have a bit of
+[00:02:17] SPEAKER_00: dissonance between what our budget was
+[00:02:19] SPEAKER_00: and what we wanted to look like.
+[00:02:24] SPEAKER_00: We wanted to look uncluttered,
+[00:02:26] SPEAKER_00: undaunted to the customer.
+[00:02:28] SPEAKER_00: We discussed if they're open to buying
+[00:02:31] SPEAKER_00: reducing the size of the control
+[00:02:33] SPEAKER_00: and an electronic panel
+[00:02:36] SPEAKER_00: with further features like programming.
+[00:02:38] SPEAKER_00: Things like that.
+[00:02:44] SPEAKER_00: Three presentations I've got written here.
+[00:02:46] SPEAKER_00: So shall we hear from Marcy first?
+[00:02:51] SPEAKER_00: Is it okay if I postpone that to later?
+[00:02:53] SPEAKER_00: I just want to get access to a little bit more information.
+[00:02:55] SPEAKER_00: Is that okay?
+[00:02:56] SPEAKER_02: Okay, yeah, I'll go first.
+[00:02:57] SPEAKER_02: Can I grab the...
+[00:03:02] SPEAKER_02: Oh, F8.
+[00:03:14] SPEAKER_02: FN.
+[00:03:16] SPEAKER_00: Oh, right.
+[00:03:23] SPEAKER_00: Maybe.
+[00:03:23] SPEAKER_02: Okay, this is the working design
+[00:03:34] SPEAKER_02: presented by me.
+[00:03:35] SPEAKER_02: The industrial design extraordinaire.
+[00:03:39] SPEAKER_02: Okay, this is where I went a bit mad
+[00:03:41] SPEAKER_02: with PowerPoint.
+[00:03:44] SPEAKER_02: The first thing the question I asked
+[00:03:46] SPEAKER_02: was what are we trying to design?
+[00:03:49] SPEAKER_02: Well, a device which basically
+[00:03:50] SPEAKER_02: just sends the signal to the TV
+[00:03:52] SPEAKER_02: to change the state whether that be the power
+[00:03:54] SPEAKER_02: or the channel.
+[00:03:57] SPEAKER_02: Or the volume.
+[00:03:58] SPEAKER_02: Everything is just some sort of signal
+[00:04:01] SPEAKER_02: to change the state of the TV
+[00:04:03] SPEAKER_02: or other appliance that it's sending the signal to.
+[00:04:09] SPEAKER_02: So I decided I'd have a look
+[00:04:11] SPEAKER_02: at what other people have designed
+[00:04:12] SPEAKER_02: and try and take some inspiration from that.
+[00:04:17] SPEAKER_02: But although we will want to be taking
+[00:04:21] SPEAKER_02: ideas from other people,
+[00:04:22] SPEAKER_02: we want to make sure that our design stands out.
+[00:04:25] SPEAKER_02: And I thought that was something
+[00:04:27] SPEAKER_02: that, well, it wasn't really my area
+[00:04:30] SPEAKER_02: because I'm dealing with the inside really.
+[00:04:35] SPEAKER_02: Yeah, I ran out of time
+[00:04:37] SPEAKER_02: so I couldn't do this one as fun as the last one.
+[00:04:41] SPEAKER_02: And I found out that most controls
+[00:04:45] SPEAKER_02: use some form of infrared
+[00:04:46] SPEAKER_02: to send signals to the TV presumably
+[00:04:48] SPEAKER_02: because of the cost issue of something
+[00:04:51] SPEAKER_02: like the same thing that can be used
+[00:04:54] SPEAKER_02: for wireless and you don't need to send
+[00:04:56] SPEAKER_02: very much information.
+[00:04:59] SPEAKER_02: Most of them are powered by some form of battery.
+[00:05:02] SPEAKER_02: Now R1, I'm not sure whether we want
+[00:05:05] SPEAKER_02: to look at the size issue
+[00:05:07] SPEAKER_02: because most of them are powered by AAA batteries
+[00:05:10] SPEAKER_02: but those can be quite bulky.
+[00:05:13] SPEAKER_02: So I didn't know if you wanted to look at something else
+[00:05:16] SPEAKER_02: so we could shrink down the size.
+[00:05:19] SPEAKER_00: Can I interject to ask a question?
+[00:05:21] SPEAKER_00: Is that appropriate?
+[00:05:22] SPEAKER_00: Are you saying the AAA batteries are small?
+[00:05:25] SPEAKER_02: No, no, if you look at most remote controls
+[00:05:28] SPEAKER_02: they're quite chunky
+[00:05:30] SPEAKER_02: and that's because of the size of the batteries.
+[00:05:32] SPEAKER_02: They have to be obviously this certain size
+[00:05:35] SPEAKER_02: to fit those batteries.
+[00:05:36] SPEAKER_00: AAAs are the smallest you can get.
+[00:05:38] SPEAKER_02: Well, you can get the circular round ones
+[00:05:41] SPEAKER_02: but I'm just wondering about power consumption
+[00:05:43] SPEAKER_02: and how much you need to send the data across
+[00:05:48] SPEAKER_02: which leads onto the next point
+[00:05:50] SPEAKER_02: about them being small and easy to carry around.
+[00:05:55] SPEAKER_02: Now the ones at the moment are small
+[00:05:56] SPEAKER_02: but I was just wondering if we could look at something a bit smaller.
+[00:06:01] SPEAKER_02: Now the main components I came up with
+[00:06:03] SPEAKER_02: were obviously the power source for the batteries
+[00:06:06] SPEAKER_02: because otherwise it's not going to work.
+[00:06:08] SPEAKER_02: As I said about which batteries we were going to choose
+[00:06:12] SPEAKER_02: we can discuss that later
+[00:06:14] SPEAKER_02: and then you obviously need something
+[00:06:16] SPEAKER_02: to decode the information that you're putting in
+[00:06:21] SPEAKER_02: from the controller
+[00:06:23] SPEAKER_02: and to turn it into an infrared signal
+[00:06:28] SPEAKER_02: which we're going to use to send the information.
+[00:06:32] SPEAKER_02: Now these have a wireless range up to about 5 meters
+[00:06:34] SPEAKER_02: which is sort of suitable for anyone
+[00:06:37] SPEAKER_02: who's watching their TV in less than a cinema
+[00:06:41] SPEAKER_02: which not most people do
+[00:06:42] SPEAKER_02: so as we're applying to the most audience
+[00:06:45] SPEAKER_02: that should be fine
+[00:06:47] SPEAKER_02: and then I just had a quick look at the external design
+[00:06:52] SPEAKER_02: but I left that mostly to the interface designer
+[00:06:58] SPEAKER_02: and so this is what I had as the basic idea
+[00:07:01] SPEAKER_02: of what we want to do.
+[00:07:02] SPEAKER_02: It's not a proper circuit.
+[00:07:06] SPEAKER_02: I'm not sure if it'll work or not
+[00:07:07] SPEAKER_02: I'm not even confident that that is the real way you'd wire it up
+[00:07:12] SPEAKER_02: but anyway we've just got the power going to
+[00:07:15] SPEAKER_02: the infrared bulb, the chip and the UI interface
+[00:07:22] SPEAKER_02: which would basically, when you pressed anything
+[00:07:26] SPEAKER_02: the chip would convert it into some form of IR data
+[00:07:30] SPEAKER_02: which could be decoded by the TV receiver
+[00:07:32] SPEAKER_02: which obviously means that we're going to have to conform to
+[00:07:40] SPEAKER_02: whatever form of communication that the TVs are already using
+[00:07:44] SPEAKER_02: and since that's another reason to use infrared
+[00:07:48] SPEAKER_02: because that's what all TVs use at the moment
+[00:07:51] SPEAKER_02: and then finally we want it to be available
+[00:07:57] SPEAKER_02: to a wide audience at a low cost
+[00:07:59] SPEAKER_02: so all the components that I've put forward are low in cost
+[00:08:05] SPEAKER_02: so that should be good.
+[00:08:07] SPEAKER_02: It should be different enough from the alternative products
+[00:08:13] SPEAKER_02: to get a good consumer base
+[00:08:15] SPEAKER_02: we were talking about it before
+[00:08:16] SPEAKER_02: and also just something that I was thinking about
+[00:08:19] SPEAKER_02: because they're small, they're also easy to lose
+[00:08:22] SPEAKER_02: so if we could look into some way of, I don't know,
+[00:08:26] SPEAKER_02: some anti going down the side of the sofa
+[00:08:30] SPEAKER_02: thing that you could have
+[00:08:31] SPEAKER_02: that was just sort of a general point there.
+[00:08:36] SPEAKER_00: That's a very important point
+[00:08:38] SPEAKER_00: it came up in our market research findings too
+[00:08:40] SPEAKER_00: so I can refer to that whenever you'd like me to present.
+[00:08:44] SPEAKER_02: Yeah, that's what I came up with there.
+[00:08:48] SPEAKER_00: Would you like to continue on from there?
+[00:08:58] SPEAKER_03: I think that's a good question for them.
+[00:09:53] SPEAKER_02: I feel quite functional, I think.
+[00:10:03] SPEAKER_03: I wouldn't have liked it.
+[00:10:04] SPEAKER_00: If luck hasn't come out at the...
+[00:10:07] SPEAKER_02: No, no, it's just...
+[00:10:11] SPEAKER_03: It is, it is.
+[00:10:13] SPEAKER_03: Okay, yeah.
+[00:10:15] SPEAKER_03: Actually some of my points might overlap with what William just mentioned
+[00:10:19] SPEAKER_03: but basically my method was like
+[00:10:22] SPEAKER_03: whatever brainstorming we did in the last meeting
+[00:10:24] SPEAKER_03: just took up valuable points and started developing on that
+[00:10:27] SPEAKER_03: and there might be some missing loops in this thing
+[00:10:31] SPEAKER_03: which I think will take a feedback from the marketing
+[00:10:34] SPEAKER_03: because I haven't had some marketing data
+[00:10:39] SPEAKER_03: and basically every product is market driven.
+[00:10:42] SPEAKER_03: So purpose as William already said
+[00:10:44] SPEAKER_03: I would put it to simplify the interaction with TV
+[00:10:46] SPEAKER_03: to make it as simple as possible
+[00:10:48] SPEAKER_03: and to summarize I would say it should be user friendly
+[00:10:51] SPEAKER_03: by being easy to use
+[00:10:53] SPEAKER_03: rather than having a lot of complex buttons
+[00:10:55] SPEAKER_03: because you can have an engineering driven
+[00:10:57] SPEAKER_03: maybe having 100 buttons
+[00:10:58] SPEAKER_03: and maybe having a remote control which has the main features
+[00:11:02] SPEAKER_03: like volume control or channel changing the channel or whatever
+[00:11:07] SPEAKER_03: but we are to make it unique
+[00:11:09] SPEAKER_03: so that people want to buy it
+[00:11:11] SPEAKER_03: we'll punch in these two features together
+[00:11:14] SPEAKER_03: so what the concept is to have a flip top model
+[00:11:17] SPEAKER_03: the main functions such as which are like often used
+[00:11:19] SPEAKER_03: will be on the top
+[00:11:21] SPEAKER_03: and the complex functions which say you can say
+[00:11:24] SPEAKER_03: like the young generation or trendy generation want to
+[00:11:27] SPEAKER_03: say program their favorite channels or whatever
+[00:11:30] SPEAKER_03: can be put in the middle part of the flip top
+[00:11:34] SPEAKER_03: so it's like it could be accessed by a wider range of audience
+[00:11:38] SPEAKER_03: and we can punch in new features such as
+[00:11:41] SPEAKER_03: added features such as shock proof body
+[00:11:43] SPEAKER_03: and maybe a design to appeal to a lot of people
+[00:11:48] SPEAKER_03: findings most people prefer user friendly
+[00:11:50] SPEAKER_03: rather than complex remote controls
+[00:11:51] SPEAKER_03: because there are times like people have used a remote control
+[00:11:55] SPEAKER_03: for say a year or something
+[00:11:57] SPEAKER_03: and they are not used maybe 30 to 40% of the buttons
+[00:12:00] SPEAKER_03: so it's not of no use of punching
+[00:12:02] SPEAKER_03: trying to put in those things on the top of the remote control
+[00:12:05] SPEAKER_03: and try to confuse a user
+[00:12:07] SPEAKER_03: as we saw we have to make a profit also
+[00:12:10] SPEAKER_03: so we can maybe go for an economy of a higher production
+[00:12:13] SPEAKER_03: by 50 million we say
+[00:12:16] SPEAKER_03: with that I think we'll be able to achieve
+[00:12:18] SPEAKER_03: economies of scale also
+[00:12:19] SPEAKER_03: so we can add in more features and make it less costly
+[00:12:27] SPEAKER_03: and that's so this is if you ask me personally
+[00:12:30] SPEAKER_03: I would make a flip top with a trendy design
+[00:12:36] SPEAKER_03: and maybe we should look at also like the buttons
+[00:12:39] SPEAKER_03: whether they are like soft or little hard
+[00:12:41] SPEAKER_03: because the buttons tend to be a bit hard
+[00:12:44] SPEAKER_03: after continuous usage and all that
+[00:12:47] SPEAKER_03: so overall a simple and user friendly design
+[00:12:52] SPEAKER_03: any comments there
+[00:12:56] SPEAKER_00: I think we'll chat about it at the end
+[00:12:58] SPEAKER_00: okay so if anyone wants to write something down
+[00:13:01] SPEAKER_00: I want to bring it up at the end
+[00:13:04] SPEAKER_03: this here
+[00:13:25] SPEAKER_03: you've got
+[00:13:28] SPEAKER_00: I'll have to move it long time
+[00:13:32] SPEAKER_00: whoops
+[00:13:33] SPEAKER_03: should I push it a bit more
+[00:13:35] SPEAKER_00: and it manage a bit more
+[00:13:37] SPEAKER_03: my dear
+[00:13:46] SPEAKER_02: go a bit more
+[00:13:50] SPEAKER_00: is that okay
+[00:13:54] SPEAKER_03: thank you
+[00:13:57] SPEAKER_00: just pull it closer a little bit
+[00:13:59] SPEAKER_02: you should be able to
+[00:14:00] SPEAKER_00: get it right over
+[00:14:02] SPEAKER_00: thank you
+[00:14:08] SPEAKER_00: I'm going to look at the functional requirements
+[00:14:10] SPEAKER_00: from the marketing point of view
+[00:14:12] SPEAKER_00: and obviously our starting point with marketing
+[00:14:14] SPEAKER_00: is always market research
+[00:14:16] SPEAKER_00: so that's where we started
+[00:14:19] SPEAKER_00: we used our usability lab, the company's usability lab
+[00:14:22] SPEAKER_00: we did our usual selection methods
+[00:14:24] SPEAKER_00: to get a cross section of the general public
+[00:14:26] SPEAKER_00: male and female all age groups and 15 upwards
+[00:14:29] SPEAKER_00: and we observed them in the lab
+[00:14:31] SPEAKER_00: just their general use of the remote control
+[00:14:33] SPEAKER_00: you can see we had 100 subjects there
+[00:14:36] SPEAKER_00: our findings, lots of findings
+[00:14:39] SPEAKER_00: I've just summarized some of them here
+[00:14:40] SPEAKER_00: the overall thing which I've got at the top there
+[00:14:43] SPEAKER_00: in italics is that users dislike the look
+[00:14:45] SPEAKER_00: and feel of current remote control
+[00:14:48] SPEAKER_00: so it has obvious design implications there
+[00:14:50] SPEAKER_00: we found that 75% of users
+[00:14:53] SPEAKER_00: find most remote controls ugly
+[00:14:56] SPEAKER_00: 80% would spend more money
+[00:14:59] SPEAKER_00: when a remote control would look fancy
+[00:15:01] SPEAKER_00: we were quite surprised by that finding
+[00:15:03] SPEAKER_00: but that's quite a high proportion of our
+[00:15:06] SPEAKER_00: international target group are prepared
+[00:15:08] SPEAKER_00: to spend more money for something that's
+[00:15:10] SPEAKER_00: a bit nicer looking
+[00:15:12] SPEAKER_00: current remote controls do not match well
+[00:15:14] SPEAKER_00: with the operating behavior of the user overall
+[00:15:17] SPEAKER_00: for example you can see below there
+[00:15:19] SPEAKER_00: 75% of users zap a lot
+[00:15:21] SPEAKER_00: so you've got your person sunk back
+[00:15:23] SPEAKER_00: in the sofa channel hopping
+[00:15:25] SPEAKER_00: so again there's power implications there
+[00:15:28] SPEAKER_00: 50% of users only use 10% of the buttons
+[00:15:32] SPEAKER_00: so again a big design issue there
+[00:15:34] SPEAKER_00: and possibly we can also cut back on cost
+[00:15:37] SPEAKER_00: if we don't have so many functions
+[00:15:39] SPEAKER_00: actually on the remote control
+[00:15:42] SPEAKER_00: the biggest frustrations that people
+[00:15:48] SPEAKER_00: found with regard to personal preferences
+[00:15:50] SPEAKER_00: were something that you mentioned earlier
+[00:15:53] SPEAKER_00: remote controls are often lost in the room
+[00:15:55] SPEAKER_00: it's the slipping down the back of the sofa type of thing
+[00:15:58] SPEAKER_00: 50% were particularly frustrated by that
+[00:16:02] SPEAKER_00: 34% of people said they take too much time
+[00:16:05] SPEAKER_00: to learn to use
+[00:16:06] SPEAKER_00: and I think that ties in with the
+[00:16:09] SPEAKER_00: previous finding of people only using
+[00:16:11] SPEAKER_00: 10% of the buttons they just can't be bothered
+[00:16:13] SPEAKER_00: to learn about the other functions
+[00:16:17] SPEAKER_00: slightly more than a quarter of people
+[00:16:19] SPEAKER_00: said it was bad for repetitive strain injury
+[00:16:23] SPEAKER_00: the small movements of the remote control
+[00:16:25] SPEAKER_00: can lead to shoulder and elbow problems
+[00:16:29] SPEAKER_00: the vast majority of the 35 and under age group
+[00:16:32] SPEAKER_00: would like a liquid crystal display
+[00:16:34] SPEAKER_00: and speech recognition
+[00:16:36] SPEAKER_00: again that was to aid I think
+[00:16:38] SPEAKER_00: when they've lost the actual remote control
+[00:16:41] SPEAKER_00: some kind of speech recognition
+[00:16:43] SPEAKER_00: something we didn't put to them
+[00:16:45] SPEAKER_00: but which I'm thinking of now
+[00:16:46] SPEAKER_00: is even if perhaps the lost control
+[00:16:49] SPEAKER_00: can give off a bleep every now and again
+[00:16:51] SPEAKER_00: until you find it or a flashing light
+[00:16:53] SPEAKER_00: possibly
+[00:16:55] SPEAKER_00: that trend reverses in the older age groups
+[00:16:57] SPEAKER_00: so 35s and unders would like those two features
+[00:17:00] SPEAKER_00: that kind of evens out 35 to 45
+[00:17:03] SPEAKER_00: and in the older age group it kind of reverses
+[00:17:05] SPEAKER_00: they're not supported with this
+[00:17:08] SPEAKER_00: I had marvellous tables and things that I could show you
+[00:17:10] SPEAKER_00: but I think I'll just keep it simple
+[00:17:11] SPEAKER_00: if there's any more information I can email you
+[00:17:13] SPEAKER_00: extra details is that okay
+[00:17:18] SPEAKER_00: right
+[00:17:19] SPEAKER_00: um
+[00:17:21] SPEAKER_00: we have new project requirements
+[00:17:23] SPEAKER_00: um
+[00:17:24] SPEAKER_00: we're not going to be using teletext
+[00:17:33] SPEAKER_03: um
+[00:17:35] SPEAKER_00: currently consumers consider outdated
+[00:17:38] SPEAKER_00: with the internet now
+[00:17:40] SPEAKER_00: um
+[00:17:41] SPEAKER_00: our control is only going to be for TV
+[00:17:44] SPEAKER_00: it's not going to be combined control
+[00:17:48] SPEAKER_00: which limits
+[00:17:50] SPEAKER_00: all of the different things that it limits the cost for us
+[00:17:54] SPEAKER_00: but it also makes it easier to understand
+[00:17:57] SPEAKER_00: so can we not program a video
+[00:17:58] SPEAKER_00: with this remote control
+[00:18:00] SPEAKER_00: says for TV only
+[00:18:01] SPEAKER_00: so it looks like
+[00:18:04] SPEAKER_00: just channel hopping
+[00:18:05] SPEAKER_00: I think maybe sky things like that
+[00:18:08] SPEAKER_00: might be incorporated into it
+[00:18:11] SPEAKER_00: but
+[00:18:14] SPEAKER_00: I don't know what do you think it just said
+[00:18:16] SPEAKER_00: for TV only
+[00:18:17] SPEAKER_00: would that imply video use
+[00:18:19] SPEAKER_00: do you do video as well
+[00:18:23] SPEAKER_02: I don't know
+[00:18:24] SPEAKER_02: I don't know
+[00:18:24] SPEAKER_00: you get combined
+[00:18:28] SPEAKER_00: yeah
+[00:18:28] SPEAKER_02: if you've got a sky
+[00:18:32] SPEAKER_02: box
+[00:18:32] SPEAKER_02: one of those sky plus boxes now
+[00:18:35] SPEAKER_02: you can record straight off the TV anyway
+[00:18:38] SPEAKER_02: say on to like the
+[00:18:40] SPEAKER_02: TV hard drive or something
+[00:18:42] SPEAKER_00: I think we have seen it still
+[00:18:43] SPEAKER_00: actually stop
+[00:18:44] SPEAKER_00: programming
+[00:18:47] SPEAKER_03: anything about that on the market research or something
+[00:18:50] SPEAKER_03: regarding whether people want
+[00:18:52] SPEAKER_03: have combined something like that
+[00:18:54] SPEAKER_00: we didn't really look into that
+[00:18:55] SPEAKER_00: but remember we found that finding
+[00:18:57] SPEAKER_00: that most people only use
+[00:18:59] SPEAKER_00: about 10% of the buttons
+[00:19:02] SPEAKER_00: I think that those did tend to be
+[00:19:04] SPEAKER_00: the basic channel hopping things
+[00:19:06] SPEAKER_00: on and off of the video fast forwarding
+[00:19:08] SPEAKER_00: so on and I think it's
+[00:19:09] SPEAKER_00: of general knowledge that people do find
+[00:19:11] SPEAKER_00: programming their videos at night
+[00:19:14] SPEAKER_00: so I don't know if that's something we need to
+[00:19:15] SPEAKER_02: just as an idea on the
+[00:19:17] SPEAKER_02: speech recognition thing
+[00:19:19] SPEAKER_02: it will probably be quite
+[00:19:21] SPEAKER_02: expensive to incorporate
+[00:19:23] SPEAKER_02: speech recognition thing and they're not that great
+[00:19:25] SPEAKER_00: I just called up that table there
+[00:19:27] SPEAKER_00: we asked those two questions
+[00:19:29] SPEAKER_00: the table relates to both questions so we didn't differentiate
+[00:19:31] SPEAKER_00: would you prefer an LCD screen
+[00:19:34] SPEAKER_00: that's a multifunction remote
+[00:19:35] SPEAKER_00: and would you pay more for speech recognition
+[00:19:37] SPEAKER_00: and remote control so you can see
+[00:19:40] SPEAKER_00: how the yes
+[00:19:42] SPEAKER_00: no sort of varies across the age group
+[00:19:43] SPEAKER_00: a substantial number of don't know in the older age group
+[00:19:46] SPEAKER_00: I think that's just general fear of new technology
+[00:19:49] SPEAKER_02: but on
+[00:19:50] SPEAKER_02: on that again I just thought
+[00:19:52] SPEAKER_02: because you can get those key chains now
+[00:19:54] SPEAKER_02: and you whistle and then
+[00:19:55] SPEAKER_02: it'll let off a loud noise to let you know
+[00:19:58] SPEAKER_02: where it is
+[00:20:00] SPEAKER_00: we do have a budget
+[00:20:03] SPEAKER_00: limitation
+[00:20:03] SPEAKER_00: that we can't control ourselves
+[00:20:05] SPEAKER_00: so I think when we can
+[00:20:08] SPEAKER_00: take a cheaper option which still does the same
+[00:20:10] SPEAKER_00: kind of thing
+[00:20:13] SPEAKER_00: because it is
+[00:20:14] SPEAKER_00: something I
+[00:20:15] SPEAKER_00: it needs to be
+[00:20:16] SPEAKER_00: the thing that you
+[00:20:18] SPEAKER_00: used to find it
+[00:20:19] SPEAKER_00: needs to be something that you don't lose
+[00:20:21] SPEAKER_00: you were saying whistling
+[00:20:23] SPEAKER_00: maybe on the TV you could put
+[00:20:25] SPEAKER_00: like a pack on the TV or something
+[00:20:27] SPEAKER_00: so you can't see the remote
+[00:20:28] SPEAKER_00: you go and press the button on top of the TV
+[00:20:30] SPEAKER_00: and it beeps
+[00:20:31] SPEAKER_00: that sounds a lot cheaper
+[00:20:36] SPEAKER_00: yeah
+[00:20:38] SPEAKER_00: the third thing
+[00:20:40] SPEAKER_00: was that we have to make sure
+[00:20:42] SPEAKER_00: the corporate image is very much incorporated
+[00:20:44] SPEAKER_00: into
+[00:20:44] SPEAKER_00: the handset
+[00:20:48] SPEAKER_00: so we want
+[00:20:49] SPEAKER_00: logo, we want
+[00:20:54] SPEAKER_00: fashionable, trendy
+[00:20:56] SPEAKER_00: I mean what you were talking about with the marketing
+[00:20:59] SPEAKER_00: people paying more
+[00:21:00] SPEAKER_00: for it to look good
+[00:21:05] SPEAKER_00: we need to focus on that as well
+[00:21:07] SPEAKER_00: further market research will be needed to kind of focus on
+[00:21:10] SPEAKER_00: what that is
+[00:21:11] SPEAKER_00: it's going to be different for a 15-year-old
+[00:21:13] SPEAKER_00: for somebody who is 60
+[00:21:14] SPEAKER_00: and also across the world of aiming at the international market
+[00:21:17] SPEAKER_00: what is attractive
+[00:21:19] SPEAKER_00: to a trendy New Yorker
+[00:21:20] SPEAKER_00: and what is attractive to a retired South African
+[00:21:23] SPEAKER_00: I don't know
+[00:21:24] SPEAKER_00: you get the idea
+[00:21:25] SPEAKER_00: it's going to vary around the world
+[00:21:27] SPEAKER_00: at the end of the day
+[00:21:29] SPEAKER_00: the engineering design is one thing
+[00:21:31] SPEAKER_00: it's the user interface design that made
+[00:21:35] SPEAKER_00: fashionable aspect of it
+[00:21:36] SPEAKER_00: we might have to change
+[00:21:37] SPEAKER_00: the different markets around the world
+[00:21:39] SPEAKER_03: so are we talking about a single model
+[00:21:42] SPEAKER_03: or maybe
+[00:21:43] SPEAKER_03: by six designs
+[00:21:46] SPEAKER_02: yeah you could have a number of different designs
+[00:21:49] SPEAKER_02: I mean inside they'd be essentially
+[00:21:50] SPEAKER_02: exactly the same
+[00:21:59] SPEAKER_00: what about
+[00:22:00] SPEAKER_00: if we're talking about the buttons
+[00:22:04] SPEAKER_00: the controls are coming out now
+[00:22:06] SPEAKER_00: I have kind of big rubber buttons
+[00:22:08] SPEAKER_00: not tiny little
+[00:22:09] SPEAKER_00: big rubber buttons
+[00:22:10] SPEAKER_00: but what about
+[00:22:12] SPEAKER_00: I mean because we've got to make it original
+[00:22:16] SPEAKER_00: what about
+[00:22:18] SPEAKER_00: you know with the touch screen
+[00:22:20] SPEAKER_02: yeah that's what I was busy
+[00:22:22] SPEAKER_00: yeah
+[00:22:24] SPEAKER_00: so it's like a little panel
+[00:22:26] SPEAKER_00: that you touch rather than
+[00:22:28] SPEAKER_00: a button
+[00:22:28] SPEAKER_00: which shouldn't wear out as much either
+[00:22:32] SPEAKER_02: well no because you wouldn't have to
+[00:22:34] SPEAKER_00: you don't have to press it
+[00:22:35] SPEAKER_00: you just have to put your thumb onto it
+[00:22:37] SPEAKER_00: I think that might appeal
+[00:22:40] SPEAKER_00: I'm thinking kind of Japan
+[00:22:42] SPEAKER_00: I'm thinking
+[00:22:44] SPEAKER_00: young
+[00:22:46] SPEAKER_00: office people
+[00:22:48] SPEAKER_00: trendy
+[00:22:49] SPEAKER_00: it will appeal to sections of the market
+[00:22:51] SPEAKER_00: but quite
+[00:22:55] SPEAKER_00: easily enabled
+[00:22:56] SPEAKER_00: so that anyone can
+[00:22:58] SPEAKER_00: oh yeah that's obvious what that's for
+[00:23:00] SPEAKER_00: and it's not daunting
+[00:23:01] SPEAKER_00: maybe the older generations
+[00:23:05] SPEAKER_02: also ergonomics
+[00:23:07] SPEAKER_02: as we're saying with the different designs
+[00:23:09] SPEAKER_02: ergonomics there's
+[00:23:10] SPEAKER_02: physically different things because
+[00:23:13] SPEAKER_02: if you've ever seen
+[00:23:15] SPEAKER_02: the Xbox
+[00:23:16] SPEAKER_02: they had to make two different sized controllers
+[00:23:19] SPEAKER_02: because people in Japan wouldn't buy it
+[00:23:21] SPEAKER_02: because the controller was physically too big
+[00:23:24] SPEAKER_02: because
+[00:23:26] SPEAKER_02: they're cut
+[00:23:27] SPEAKER_02: just generally Japanese people
+[00:23:29] SPEAKER_02: have smaller hands so they can
+[00:23:31] SPEAKER_02: go around the controller which is
+[00:23:34] SPEAKER_02: so if you
+[00:23:36] SPEAKER_02: I don't know what
+[00:23:37] SPEAKER_02: because obviously you can have bigger buttons
+[00:23:40] SPEAKER_02: for some countries or something
+[00:23:41] SPEAKER_02: and smaller ones for others
+[00:23:43] SPEAKER_03: yeah
+[00:23:45] SPEAKER_03: maybe to as it was indicated
+[00:23:47] SPEAKER_03: the risk of repeated use
+[00:23:50] SPEAKER_03: the injuries
+[00:23:51] SPEAKER_03: maybe your touch screen could be a better option
+[00:23:53] SPEAKER_03: for that yeah
+[00:23:54] SPEAKER_03: yeah
+[00:23:56] SPEAKER_03: or bigger
+[00:23:57] SPEAKER_03: okay so you're dividing
+[00:23:59] SPEAKER_03: designs based on not only segment
+[00:24:01] SPEAKER_03: age groups you're dividing it
+[00:24:03] SPEAKER_03: according to the countries also
+[00:24:05] SPEAKER_03: the market maybe for us and all
+[00:24:07] SPEAKER_03: you can have a slightly bigger remote
+[00:24:09] SPEAKER_03: and maybe in Japan and on you need to have
+[00:24:11] SPEAKER_03: a smaller
+[00:24:11] SPEAKER_00: I think we have to
+[00:24:14] SPEAKER_00: design one product and then
+[00:24:16] SPEAKER_00: the company can take it wherever they want to
+[00:24:18] SPEAKER_00: in the sense that they can make it smaller
+[00:24:21] SPEAKER_00: or they can make it bigger
+[00:24:22] SPEAKER_00: or they can change features slightly
+[00:24:25] SPEAKER_00: the internal
+[00:24:26] SPEAKER_00: engineering design has got to remain the same
+[00:24:28] SPEAKER_00: it's going to be the same so we need to focus
+[00:24:29] SPEAKER_00: on just one thing
+[00:24:31] SPEAKER_00: or get bogged down in lots of different
+[00:24:34] SPEAKER_00: possibilities
+[00:24:37] SPEAKER_00: I'm concerned
+[00:24:38] SPEAKER_00: when you raise the RSI issue again
+[00:24:40] SPEAKER_00: repetitive strain injury
+[00:24:41] SPEAKER_00: I don't think just moving your finger around
+[00:24:43] SPEAKER_00: on a small screen is going to deal with that enough
+[00:24:45] SPEAKER_00: I think that is still a kind of question mark issue
+[00:24:47] SPEAKER_00: how we deal with that
+[00:24:51] SPEAKER_00: RSI tends to be caused by repetitive
+[00:24:53] SPEAKER_00: small movements
+[00:24:55] SPEAKER_00: I really can't get my head around this
+[00:24:57] SPEAKER_00: honestly I have to be postponed to a future
+[00:24:59] SPEAKER_00: meeting but it's something we should think about
+[00:25:01] SPEAKER_02: I was just thinking about how you
+[00:25:03] SPEAKER_02: can combat that
+[00:25:04] SPEAKER_02: because without
+[00:25:06] SPEAKER_02: without doing
+[00:25:08] SPEAKER_02: something where you have to move your arms
+[00:25:10] SPEAKER_00: I know and it becomes ridiculous
+[00:25:11] SPEAKER_00: on a speech recognition
+[00:25:13] SPEAKER_00: which is extremely expensive
+[00:25:16] SPEAKER_00: I think that's the only way that you
+[00:25:18] SPEAKER_00: can avoid
+[00:25:20] SPEAKER_00: that
+[00:25:20] SPEAKER_00: do we have to initially
+[00:25:24] SPEAKER_00: looking at the findings here
+[00:25:27] SPEAKER_00: focus on
+[00:25:29] SPEAKER_00: a younger age group
+[00:25:31] SPEAKER_00: initially and then broaden out the
+[00:25:32] SPEAKER_00: market later
+[00:25:33] SPEAKER_00: do we really have to go for everyone right away
+[00:25:37] SPEAKER_03: focus on the
+[00:25:38] SPEAKER_03: biggest market
+[00:25:40] SPEAKER_03: between age group of 20 to 35
+[00:25:42] SPEAKER_00: when we've been throwing up our ideas we're
+[00:25:44] SPEAKER_00: automatically talking about business people
+[00:25:46] SPEAKER_00: young people
+[00:25:47] SPEAKER_00: we're talking about
+[00:25:50] SPEAKER_00: the type of company that we're working for as well
+[00:25:54] SPEAKER_00: that they want
+[00:25:55] SPEAKER_00: it to be fashionable
+[00:25:57] SPEAKER_00: they want it to be trendy
+[00:25:58] SPEAKER_00: and you wouldn't automatically
+[00:26:01] SPEAKER_00: associate that with
+[00:26:03] SPEAKER_00: the older generations
+[00:26:04] SPEAKER_00: now with the baby boomers
+[00:26:07] SPEAKER_00: the older generations are actually
+[00:26:09] SPEAKER_00: larger they have a greater population
+[00:26:11] SPEAKER_00: than us young people
+[00:26:13] SPEAKER_00: but I don't think we're focusing on that
+[00:26:15] SPEAKER_00: I think we are focusing on a sort of
+[00:26:17] SPEAKER_00: mid range
+[00:26:21] SPEAKER_00: business
+[00:26:21] SPEAKER_00: kind of class type of people
+[00:26:23] SPEAKER_00: I'm just thinking of budgetary issues too
+[00:26:25] SPEAKER_00: for when it does get to the sort of broad
+[00:26:27] SPEAKER_00: scale marketing stage we want to
+[00:26:29] SPEAKER_00: not waste money not be profligate
+[00:26:32] SPEAKER_00: and
+[00:26:35] SPEAKER_00: focus on where the idea will be taken up
+[00:26:37] SPEAKER_00: first it's most likely to be taken up
+[00:26:39] SPEAKER_00: first of all where the main purchasing power is coming from
+[00:26:41] SPEAKER_00: for a product like this
+[00:26:44] SPEAKER_00: okay
+[00:26:44] SPEAKER_00: so
+[00:26:46] SPEAKER_00: the remote control functions
+[00:26:50] SPEAKER_00: we've got the TV
+[00:26:52] SPEAKER_00: we've got the video
+[00:26:53] SPEAKER_00: now there's
+[00:26:56] SPEAKER_00: I can't remember what it's called
+[00:26:58] SPEAKER_00: the little code at the end of
+[00:27:00] SPEAKER_00: program details
+[00:27:01] SPEAKER_02: video plus
+[00:27:02] SPEAKER_00: we could use that as
+[00:27:07] SPEAKER_00: an alternative to
+[00:27:09] SPEAKER_00: programming in times
+[00:27:10] SPEAKER_00: things like that
+[00:27:12] SPEAKER_00: I always found that really easy
+[00:27:14] SPEAKER_00: when I discovered it
+[00:27:18] SPEAKER_00: because
+[00:27:19] SPEAKER_00: you've got your general record anyway
+[00:27:21] SPEAKER_00: so if there's a program on you want to put record on
+[00:27:24] SPEAKER_00: that's fine
+[00:27:25] SPEAKER_00: but if you do want to tape something
+[00:27:27] SPEAKER_00: you're not sure if you're going to
+[00:27:29] SPEAKER_00: you put the number in and it's just a number
+[00:27:32] SPEAKER_00: it's not a date, it's not time, it's not channel
+[00:27:34] SPEAKER_00: it's not when it finishes
+[00:27:35] SPEAKER_00: it's not anything like that
+[00:27:37] SPEAKER_00: it's just a number
+[00:27:38] SPEAKER_02: and you wouldn't need a whole host of extra buttons
+[00:27:41] SPEAKER_02: for that you just need what
+[00:27:43] SPEAKER_02: because you've already got numbers there anyway
+[00:27:46] SPEAKER_00: I'm not coming across that function
+[00:27:47] SPEAKER_00: but it sounds wonderful
+[00:27:49] SPEAKER_00: if you look in the newspaper TV guide
+[00:27:52] SPEAKER_00: or any TV guide
+[00:27:53] SPEAKER_00: there's a
+[00:27:54] SPEAKER_00: six digit number afterwards
+[00:27:57] SPEAKER_00: and that's the number you put in
+[00:27:59] SPEAKER_00: and it's recorded
+[00:28:00] SPEAKER_00: but it's going to be on on Tuesdays
+[00:28:03] SPEAKER_00: at 10 o'clock
+[00:28:05] SPEAKER_00: on the 17th
+[00:28:06] SPEAKER_00: things like that
+[00:28:07] SPEAKER_00: so you don't have to worry about dates
+[00:28:08] SPEAKER_00: and you don't have to worry about times
+[00:28:11] SPEAKER_00: and it has been around for a long time
+[00:28:13] SPEAKER_02: it's been around for a long time
+[00:28:15] SPEAKER_02: it's not very well advertised
+[00:28:18] SPEAKER_00: I think if awareness was
+[00:28:20] SPEAKER_00: before fun about that
+[00:28:23] SPEAKER_02: if you've got something
+[00:28:24] SPEAKER_02: like Sky anyway
+[00:28:25] SPEAKER_02: you can just press the button on the program
+[00:28:29] SPEAKER_02: once
+[00:28:29] SPEAKER_02: and it'll record that program
+[00:28:32] SPEAKER_02: press it on it twice
+[00:28:33] SPEAKER_02: and it'll record the whole series
+[00:28:35] SPEAKER_02: so
+[00:28:37] SPEAKER_02: yeah
+[00:28:38] SPEAKER_02: but just have that function
+[00:28:40] SPEAKER_02: would be really good
+[00:28:42] SPEAKER_00: can I just run this past you while it occurs to me
+[00:28:45] SPEAKER_00: I don't mean to quickly jump from one subject to another
+[00:28:47] SPEAKER_00: but just discussing the different age groups
+[00:28:49] SPEAKER_00: and targeting the different age groups
+[00:28:51] SPEAKER_00: it occurs to me
+[00:28:52] SPEAKER_00: we already produce our own mobile phones
+[00:28:54] SPEAKER_00: that's kind of what led us on to comparing
+[00:28:56] SPEAKER_00: TV remote controls with the design features
+[00:29:00] SPEAKER_00: chain companies like Carrefour and Warehouse
+[00:29:02] SPEAKER_00: you can pop in any time with a phone
+[00:29:04] SPEAKER_00: that you've bought for them
+[00:29:05] SPEAKER_00: if you've got any problems with it
+[00:29:06] SPEAKER_00: and they'll fix it, they'll phone the company
+[00:29:08] SPEAKER_00: you can use their telephones
+[00:29:10] SPEAKER_00: is it worthwhile with our
+[00:29:12] SPEAKER_00: retail outlets
+[00:29:14] SPEAKER_00: having a similar kind of service
+[00:29:16] SPEAKER_00: so that if older users were deterred
+[00:29:19] SPEAKER_00: from buying this
+[00:29:19] SPEAKER_00: if they know they can just pop into one of our high street outlets
+[00:29:23] SPEAKER_00: which button is it I press for this
+[00:29:25] SPEAKER_00: that's a free aspect of our service
+[00:29:27] SPEAKER_00: would that not make it more attractive to them
+[00:29:30] SPEAKER_02: but the only problem
+[00:29:31] SPEAKER_02: is that with a mobile phone
+[00:29:33] SPEAKER_02: you sign for a contract
+[00:29:34] SPEAKER_02: so the companies
+[00:29:36] SPEAKER_02: who you deal with
+[00:29:39] SPEAKER_02: have actually
+[00:29:40] SPEAKER_02: they've got an obligation to help you out
+[00:29:43] SPEAKER_02: and also
+[00:29:45] SPEAKER_02: I mean it's fair enough
+[00:29:47] SPEAKER_02: to have some sort of help service
+[00:29:49] SPEAKER_02: but I'm not sure
+[00:29:51] SPEAKER_02: how much the cost would be
+[00:29:53] SPEAKER_00: the functionality of it
+[00:29:55] SPEAKER_00: in the sense that
+[00:29:56] SPEAKER_00: you're sitting there, you're pressing this button
+[00:29:58] SPEAKER_00: and your TV's not doing it
+[00:30:01] SPEAKER_00: taking your TV and you're going to think
+[00:30:03] SPEAKER_00: look this is what I'm doing, it's not working
+[00:30:04] SPEAKER_00: what should I do
+[00:30:05] SPEAKER_00: if it was something as simple as you couldn't change the channel
+[00:30:08] SPEAKER_00: but I mean if there were any more
+[00:30:10] SPEAKER_00: or what would be absolutely definite
+[00:30:11] SPEAKER_00: it's only going to be for TV and video
+[00:30:14] SPEAKER_00: just a thought
+[00:30:16] SPEAKER_02: I mean instruction books
+[00:30:18] SPEAKER_00: but I mean there's
+[00:30:21] SPEAKER_00: customer service
+[00:30:22] SPEAKER_00: there will be a customer service
+[00:30:24] SPEAKER_00: number
+[00:30:26] SPEAKER_00: thing that you can phone up and speak to
+[00:30:28] SPEAKER_00: and that way there's no call out charge
+[00:30:31] SPEAKER_00: there's no extra
+[00:30:32] SPEAKER_00: the person has to walk to a shop
+[00:30:34] SPEAKER_00: on the high street
+[00:30:34] SPEAKER_03: I think it would be too much of an effort for a person to
+[00:30:37] SPEAKER_03: for a phone maybe he might walk down the street
+[00:30:40] SPEAKER_03: but for a remote
+[00:30:41] SPEAKER_00: not for such simple functions
+[00:30:43] SPEAKER_00: because we're focusing on that
+[00:30:44] SPEAKER_00: we should focus on making manuals
+[00:30:47] SPEAKER_00: user friendly as possible
+[00:30:49] SPEAKER_00: because a lot of them are just
+[00:30:50] SPEAKER_00: tiny little writing and lots and lots of pages
+[00:30:52] SPEAKER_00: puts people off reading them so they just do the obvious
+[00:30:55] SPEAKER_00: it doesn't just get in the drawing tool
+[00:30:55] SPEAKER_00: something goes wrong and then you try and search through it
+[00:30:58] SPEAKER_00: so that should be something to think about
+[00:31:01] SPEAKER_00: what other functions
+[00:31:03] SPEAKER_00: we need
+[00:31:04] SPEAKER_00: I'm not sure if we need a design
+[00:31:07] SPEAKER_00: decision now
+[00:31:09] SPEAKER_00: but we should think about
+[00:31:12] SPEAKER_00: because you've got the dilemma
+[00:31:13] SPEAKER_00: between
+[00:31:14] SPEAKER_00: oh batteries that's what I was thinking about
+[00:31:16] SPEAKER_00: mobile phone batteries
+[00:31:18] SPEAKER_00: what kind of battery is that
+[00:31:20] SPEAKER_02: they're specially made
+[00:31:21] SPEAKER_02: for the mobile phones
+[00:31:25] SPEAKER_02: but they come with a charger
+[00:31:26] SPEAKER_02: I mean you could bundle a charger
+[00:31:28] SPEAKER_00: they've been last quite a long time
+[00:31:31] SPEAKER_00: and if you had
+[00:31:33] SPEAKER_00: when you
+[00:31:34] SPEAKER_00: the thing that you get with mobile house phones
+[00:31:36] SPEAKER_00: you sit it in its charger
+[00:31:38] SPEAKER_00: when you're not using it
+[00:31:40] SPEAKER_00: at night or something but it doesn't really matter
+[00:31:42] SPEAKER_00: because it never really runs out because it lasts a long time
+[00:31:44] SPEAKER_00: when it is charged
+[00:31:46] SPEAKER_00: something like that should reduce
+[00:31:48] SPEAKER_02: yeah and if you had
+[00:31:51] SPEAKER_02: if you had one of those
+[00:31:52] SPEAKER_02: just coming back to your other point about pressing the button
+[00:31:55] SPEAKER_02: and setting off the bleeper in the room that could
+[00:31:57] SPEAKER_00: yeah it could be on that
+[00:31:59] SPEAKER_02: yeah on that as well
+[00:32:02] SPEAKER_03: are we talking about a concept of rechargeable
+[00:32:05] SPEAKER_02: some sort of docking station
+[00:32:07] SPEAKER_00: rechargeable with a docking station
+[00:32:10] SPEAKER_00: so the rechargeable should be your
+[00:32:13] SPEAKER_02: yeah yeah
+[00:32:14] SPEAKER_02: yeah that would be fine
+[00:32:16] SPEAKER_02: and also that would mean they wouldn't have to go out
+[00:32:18] SPEAKER_02: buying batteries all the time
+[00:32:19] SPEAKER_02: yeah
+[00:32:23] SPEAKER_00: the shape
+[00:32:24] SPEAKER_00: you've got
+[00:32:25] SPEAKER_00: trendy
+[00:32:27] SPEAKER_00: I don't want a big box with lots of things
+[00:32:30] SPEAKER_00: you don't want a tiny
+[00:32:32] SPEAKER_00: sort of little thing either
+[00:32:34] SPEAKER_00: because then you have got the repetitive string
+[00:32:37] SPEAKER_00: no matter how many
+[00:32:39] SPEAKER_00: how much you try
+[00:32:40] SPEAKER_00: I make it simple
+[00:32:41] SPEAKER_00: and we don't want
+[00:32:43] SPEAKER_00: so many remote controls look absolutely identical
+[00:32:45] SPEAKER_00: these long brown things with the same
+[00:32:47] SPEAKER_00: colored buttons or crammed in on the surface
+[00:32:50] SPEAKER_00: we definitely
+[00:32:50] SPEAKER_00: an obvious thing a very simple thing is to get away from these
+[00:32:53] SPEAKER_00: brown rectangles
+[00:32:56] SPEAKER_00: we don't want that
+[00:32:56] SPEAKER_00: okay so we've got a flip screen
+[00:33:02] SPEAKER_03: what I was thinking of a design which Nokia
+[00:33:05] SPEAKER_03: came up with almost six or seven years back
+[00:33:07] SPEAKER_03: basically
+[00:33:08] SPEAKER_03: we have a flat one
+[00:33:10] SPEAKER_03: it looks like a box like a chocolate
+[00:33:12] SPEAKER_03: that's very strenuous because your thumb
+[00:33:14] SPEAKER_03: is slightly up
+[00:33:15] SPEAKER_03: so they come up with something like this
+[00:33:17] SPEAKER_03: curved up so here
+[00:33:18] SPEAKER_03: and you don't have to bend your thumb too much
+[00:33:22] SPEAKER_03: it's like a
+[00:33:23] SPEAKER_03: you can say a banana
+[00:33:24] SPEAKER_03: so what happens is you don't have to
+[00:33:29] SPEAKER_03: press your thumb too down
+[00:33:31] SPEAKER_03: so it's already curved up
+[00:33:34] SPEAKER_00: so we can have a
+[00:33:36] SPEAKER_03: like you know mold it according to your
+[00:33:39] SPEAKER_03: the way you hold
+[00:33:40] SPEAKER_03: it's kind of semicircular in the bottom
+[00:33:42] SPEAKER_03: something like that
+[00:33:44] SPEAKER_03: I wouldn't say exactly semicircular but
+[00:33:46] SPEAKER_00: can you look into the
+[00:33:48] SPEAKER_00: company logo
+[00:33:51] SPEAKER_00: things that are associated
+[00:33:52] SPEAKER_00: with the company in view to
+[00:33:55] SPEAKER_00: try and incorporate that
+[00:33:56] SPEAKER_00: into the design of the
+[00:33:59] SPEAKER_00: product
+[00:34:00] SPEAKER_00: I mean
+[00:34:02] SPEAKER_00: for example if
+[00:34:04] SPEAKER_00: it was a sea
+[00:34:05] SPEAKER_00: or something like that
+[00:34:06] SPEAKER_00: you could have it in a big sea shape
+[00:34:09] SPEAKER_00: that opens up kind of like a shell
+[00:34:11] SPEAKER_00: or something
+[00:34:15] SPEAKER_00: something along those lines to be able to
+[00:34:17] SPEAKER_00: incorporate it quite
+[00:34:20] SPEAKER_00: obviously
+[00:34:21] SPEAKER_00: into the design
+[00:34:22] SPEAKER_00: while also making it quite different
+[00:34:25] SPEAKER_00: from anything else you could say
+[00:34:26] SPEAKER_03: you could look into that
+[00:34:28] SPEAKER_03: what we were talking is to make it
+[00:34:33] SPEAKER_03: rather than like sea shell's logo could become
+[00:34:35] SPEAKER_03: you could put a logo in the corner of
+[00:34:37] SPEAKER_03: the model
+[00:34:39] SPEAKER_03: rather than you know trying to make it like a
+[00:34:41] SPEAKER_03: sea shell or what are you telling me
+[00:34:43] SPEAKER_00: well we need to think about how it's going to look different
+[00:34:46] SPEAKER_00: I think that
+[00:34:48] SPEAKER_00: that sounds a really attractive idea
+[00:34:49] SPEAKER_00: not come across anything like that before
+[00:34:52] SPEAKER_00: if it kind of yeah and that opens out
+[00:34:54] SPEAKER_00: into your flip top
+[00:34:55] SPEAKER_00: and it's nice to you can make it lightweight plastic
+[00:34:58] SPEAKER_00: nice to hold in the palm of the hand
+[00:34:59] SPEAKER_00: and just because you're having to actually
+[00:35:01] SPEAKER_00: insert in between the two covers
+[00:35:03] SPEAKER_00: that's going to take care of some of the
+[00:35:05] SPEAKER_00: repetitive strain injury
+[00:35:06] SPEAKER_00: I think it's a really nice idea
+[00:35:10] SPEAKER_00: and
+[00:35:11] SPEAKER_00: you can get
+[00:35:12] SPEAKER_00: even though we're using plastic
+[00:35:14] SPEAKER_00: think of the designs you can get in plastic
+[00:35:16] SPEAKER_00: you can do a nice conch shell
+[00:35:18] SPEAKER_00: or scallop shell
+[00:35:20] SPEAKER_00: exterior
+[00:35:20] SPEAKER_00: or you could do different
+[00:35:24] SPEAKER_00: like you get with mobile phones
+[00:35:25] SPEAKER_00: different fashions
+[00:35:27] SPEAKER_00: you could have different
+[00:35:29] SPEAKER_00: kind of casings
+[00:35:30] SPEAKER_00: you could have like psychedelic ones
+[00:35:33] SPEAKER_00: for younger people
+[00:35:35] SPEAKER_00: and sneak ones
+[00:35:38] SPEAKER_00: less chance of it being lost too
+[00:35:39] SPEAKER_00: it's not like a chocolate brown lozenge
+[00:35:41] SPEAKER_00: that's going to go down the sofa
+[00:35:42] SPEAKER_00: people might want to put it on their mantel piece or whatever
+[00:35:45] SPEAKER_00: if it looks attractive enough
+[00:35:46] SPEAKER_00: as a kind of ornament and they're not going to lose it so much
+[00:35:49] SPEAKER_00: it's a bit nice to handle
+[00:35:54] SPEAKER_03: maybe we could comment
+[00:35:55] SPEAKER_03: some say 566 designs
+[00:35:57] SPEAKER_03: and then choose which one
+[00:35:58] SPEAKER_03: which one appeals the most
+[00:35:59] SPEAKER_03: that could be the most common design
+[00:36:01] SPEAKER_03: if we can think of 566
+[00:36:04] SPEAKER_00: right, I think we have to round it up
+[00:36:07] SPEAKER_00: can I just quickly
+[00:36:08] SPEAKER_00: go over the new project requirements
+[00:36:10] SPEAKER_00: so that I haven't missed anything
+[00:36:11] SPEAKER_00: there's no teletext, it's only for TV
+[00:36:13] SPEAKER_00: and by implication video
+[00:36:15] SPEAKER_00: corporate image should be incorporated
+[00:36:17] SPEAKER_00: in their remote control
+[00:36:19] SPEAKER_00: something about video plus
+[00:36:21] SPEAKER_00: that was
+[00:36:23] SPEAKER_00: in
+[00:36:24] SPEAKER_00: cutting down the number
+[00:36:26] SPEAKER_00: that was kind of safe
+[00:36:27] SPEAKER_00: that was cutting down the number of odd functions
+[00:36:30] SPEAKER_00: making it simpler
+[00:36:31] SPEAKER_00: instead of having lots of things to do
+[00:36:34] SPEAKER_00: so when they press for programming
+[00:36:35] SPEAKER_00: it comes up on the LCD reminder
+[00:36:37] SPEAKER_00: by using video plus
+[00:36:38] SPEAKER_00: so that they will look at the guidance
+[00:36:41] SPEAKER_00: or is this nothing to do with the project requirements
+[00:36:44] SPEAKER_00: is this just an add-on feature
+[00:36:46] SPEAKER_00: it kind of takes the place
+[00:36:48] SPEAKER_00: of having a button to press for the date
+[00:36:50] SPEAKER_00: and having a button to press for the channel
+[00:36:52] SPEAKER_00: things like that
+[00:36:53] SPEAKER_00: so it's kind of doing away with the programming feature
+[00:36:56] SPEAKER_00: yes, it could be
+[00:36:57] SPEAKER_00: an advertisement feature
+[00:37:01] SPEAKER_00: rather than design feature
+[00:37:03] SPEAKER_00: you know
+[00:37:04] SPEAKER_00: draw an attention to that
+[00:37:05] SPEAKER_00: and it also pays
+[00:37:08] SPEAKER_00: lip service in the instruction manual
+[00:37:10] SPEAKER_00: because it's very simple
+[00:37:11] SPEAKER_00: so putting it down in words
+[00:37:13] SPEAKER_00: should be helpful
+[00:37:15] SPEAKER_00: and there be chargeable batteries
+[00:37:16] SPEAKER_00: was there anything else there that we
+[00:37:19] SPEAKER_00: new project requirements
+[00:37:29] SPEAKER_00: we've got the button
+[00:37:30] SPEAKER_00: but I think
+[00:37:32] SPEAKER_00: we'll work through that with the
+[00:37:34] SPEAKER_00: design of it
+[00:37:36] SPEAKER_00: that's not at the moment a requirement
+[00:37:38] SPEAKER_00: it's something we're looking at, what preference
+[00:37:39] SPEAKER_00: so it may come around to market research at some point
+[00:37:41] SPEAKER_00: and we talked about there being an alarm
+[00:37:44] SPEAKER_00: or something, a beeping
+[00:37:45] SPEAKER_00: or being lost
+[00:37:49] SPEAKER_00: learning how to use it should be
+[00:37:51] SPEAKER_00: as simple as possible
+[00:37:52] SPEAKER_00: there aren't going to be that many functions
+[00:37:55] SPEAKER_00: incorporated into it
+[00:37:56] SPEAKER_00: so it should be fine
+[00:37:57] SPEAKER_00: and the instruction manual
+[00:38:00] SPEAKER_00: I don't know if we deal with that
+[00:38:03] SPEAKER_00: I think
+[00:38:10] SPEAKER_00: I'm different than what that is
+[00:38:12] SPEAKER_00: okay
+[00:38:13] SPEAKER_00: what would you specifically like
+[00:38:15] SPEAKER_00: marketing to look at before the next meeting
+[00:38:17] SPEAKER_00: or should I just generally look at all the issues
+[00:38:19] SPEAKER_00: I think you might get guidance
+[00:38:21] SPEAKER_00: but
+[00:38:27] SPEAKER_00: instruction manuals
+[00:38:28] SPEAKER_00: because there tends to be a
+[00:38:31] SPEAKER_00: demonised thing
+[00:38:33] SPEAKER_00: there
+[00:38:35] SPEAKER_00: everyone's got like a big pile of them
+[00:38:36] SPEAKER_00: but no one really uses them
+[00:38:38] SPEAKER_00: okay
+[00:38:38] SPEAKER_00: because we're at lunchtime now I think
+[00:38:46] SPEAKER_00: I think you can email me
+[00:38:55] SPEAKER_00: if there's any more questions
