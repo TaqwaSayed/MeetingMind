@@ -1,7 +1,23 @@
-# Malak - Text Preprocessing
+# Malak — Stage 3 Preprocessing
 
-Reads: `shared/stage2_diarization/{meeting_id}.json`
-Writes: cleaned and segmented transcripts, raw transcript preserved (proposed folder: `shared/stage3_cleaned/`)
+Conservative text preprocessing for meeting diarization outputs (`shared/stage2_diarization/*.json`), preparing clean segment text and sentence splits for downstream stages without modifying raw transcripts or diarization contracts.
 
-Work on your own branch and keep this folder self-contained. Hand-off rules: see `../TEAM_HANDOFF.md`.
-Output folder names marked "proposed" must be agreed with the team before use.
+## What's Inside
+
+- `Malak/preprocess.py`: Main CLI and conservative preprocessing pipeline.
+- `Malak/tests/test_preprocess.py`: Unit tests for cleaning, sentence splitting, and contract preservation.
+- `Malak/README.md`: Documentation and usage notes.
+
+## Usage
+
+Run from the repository root:
+
+```powershell
+# Single meeting smoke test
+python Malak\preprocess.py --only ES2004a
+
+# All meetings
+python Malak\preprocess.py
+
+# Run unit tests
+python -m pytest Malak/tests/test_preprocess.py -q
