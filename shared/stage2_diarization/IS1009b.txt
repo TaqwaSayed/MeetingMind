@@ -1,11 +1,11 @@
 [00:00:37] SPEAKER_00: Okay, is everybody ready?
 [00:00:40] SPEAKER_01: Just put on my microphone here and I'll be right with you.
 [00:00:44] SPEAKER_01: Okay.
-[00:00:49] SPEAKER_00: I take it you all have received instructions
-[00:00:52] SPEAKER_00: as to what you were supposed to do.
-[00:00:55] SPEAKER_00: Yes.
-[00:00:56] SPEAKER_00: And I think the marketing manager probably should go first
-[00:01:04] SPEAKER_00: addressing the needs and desires.
+[00:00:49] SPEAKER_02: I take it you all have received instructions
+[00:00:52] SPEAKER_02: as to what you were supposed to do.
+[00:00:55] SPEAKER_02: Yes.
+[00:00:56] SPEAKER_02: And I think the marketing manager probably should go first
+[00:01:04] SPEAKER_02: addressing the needs and desires.
 [00:01:15] SPEAKER_01: Okay, you want me to start right now?
 [00:01:18] SPEAKER_01: Yeah.
 [00:01:19] SPEAKER_01: Okay, well, could you put my slides up?
@@ -102,37 +102,37 @@
 [00:05:32] SPEAKER_01: we should be able to make it work the TV, the VCR,
 [00:05:35] SPEAKER_01: the stereo set, maybe something else cute
 [00:05:38] SPEAKER_01: like a coffee pot or one other appliance or maybe a lamp.
-[00:05:43] SPEAKER_00: Can I at this point interject something?
-[00:05:46] SPEAKER_00: We have received instruction from higher up
-[00:05:49] SPEAKER_00: that certain things should not be considered.
-[00:05:54] SPEAKER_00: The one thing, for example, something to eliminate,
-[00:05:57] SPEAKER_00: maybe that's the teletext
-[00:05:58] SPEAKER_00: because that's sort of outdated with the internet.
-[00:06:02] SPEAKER_00: And according to higher management,
-[00:06:07] SPEAKER_00: it should only control the TV
-[00:06:10] SPEAKER_00: mostly because they feel that it's too complex a task
-[00:06:14] SPEAKER_00: to include other things
-[00:06:18] SPEAKER_00: and they're concerned with the time to market.
-[00:06:21] SPEAKER_00: Of course.
-[00:06:21] SPEAKER_00: Okay.
-[00:06:24] SPEAKER_00: And the third thing that they want to make sure
-[00:06:27] SPEAKER_00: that the corporate image is being maintained
-[00:06:30] SPEAKER_00: and that the corporate color and design
-[00:06:32] SPEAKER_00: are being used on the product
-[00:06:34] SPEAKER_00: so that it's easy that they can be easily identified
-[00:06:39] SPEAKER_00: as a product of the company
-[00:06:41] SPEAKER_00: and that there's no mistake
-[00:06:43] SPEAKER_00: that it could be somebody else who is bringing this out.
-[00:06:47] SPEAKER_00: So I just wanted to interject this here
-[00:06:48] SPEAKER_00: so we're not getting too much off track here
-[00:06:50] SPEAKER_00: with the things we want to look at.
-[00:06:53] SPEAKER_00: These were instructions from higher up
-[00:06:55] SPEAKER_00: so we have to eliminate these things.
-[00:06:58] SPEAKER_00: So it's only going to be TV
-[00:06:59] SPEAKER_00: but the one thing maybe that could be eliminated
-[00:07:03] SPEAKER_00: is the teletext idea.
-[00:07:05] SPEAKER_00: Okay.
-[00:07:06] SPEAKER_00: Okay.
+[00:05:43] SPEAKER_02: Can I at this point interject something?
+[00:05:46] SPEAKER_02: We have received instruction from higher up
+[00:05:49] SPEAKER_02: that certain things should not be considered.
+[00:05:54] SPEAKER_02: The one thing, for example, something to eliminate,
+[00:05:57] SPEAKER_02: maybe that's the teletext
+[00:05:58] SPEAKER_02: because that's sort of outdated with the internet.
+[00:06:02] SPEAKER_02: And according to higher management,
+[00:06:07] SPEAKER_02: it should only control the TV
+[00:06:10] SPEAKER_02: mostly because they feel that it's too complex a task
+[00:06:14] SPEAKER_02: to include other things
+[00:06:18] SPEAKER_02: and they're concerned with the time to market.
+[00:06:21] SPEAKER_02: Of course.
+[00:06:21] SPEAKER_02: Okay.
+[00:06:24] SPEAKER_02: And the third thing that they want to make sure
+[00:06:27] SPEAKER_02: that the corporate image is being maintained
+[00:06:30] SPEAKER_02: and that the corporate color and design
+[00:06:32] SPEAKER_02: are being used on the product
+[00:06:34] SPEAKER_02: so that it's easy that they can be easily identified
+[00:06:39] SPEAKER_02: as a product of the company
+[00:06:41] SPEAKER_02: and that there's no mistake
+[00:06:43] SPEAKER_02: that it could be somebody else who is bringing this out.
+[00:06:47] SPEAKER_02: So I just wanted to interject this here
+[00:06:48] SPEAKER_02: so we're not getting too much off track here
+[00:06:50] SPEAKER_02: with the things we want to look at.
+[00:06:53] SPEAKER_02: These were instructions from higher up
+[00:06:55] SPEAKER_02: so we have to eliminate these things.
+[00:06:58] SPEAKER_02: So it's only going to be TV
+[00:06:59] SPEAKER_02: but the one thing maybe that could be eliminated
+[00:07:03] SPEAKER_02: is the teletext idea.
+[00:07:05] SPEAKER_02: Okay.
+[00:07:06] SPEAKER_02: Okay.
 [00:07:06] SPEAKER_01: All right, thanks for that.
 [00:07:09] SPEAKER_01: All right, now other things that I found out
 [00:07:12] SPEAKER_01: in my research is that the complaints
@@ -189,147 +189,147 @@
 [00:09:14] SPEAKER_01: in our marketing campaign.
 [00:09:16] SPEAKER_01: Okay, that's about it for me right now.
 [00:09:19] SPEAKER_01: Okay.
-[00:09:24] SPEAKER_00: And who would be next?
-[00:09:27] SPEAKER_00: I guess that would be you.
-[00:09:31] SPEAKER_00: Yeah, mm-hmm.
-[00:09:32] SPEAKER_00: You want me to get your slideshow up?
-[00:09:34] SPEAKER_02: Yeah, sure, thank you.
-[00:09:40] SPEAKER_00: And you are number three?
-[00:09:42] SPEAKER_00: Number two.
-[00:09:43] SPEAKER_00: Number two.
-[00:09:43] SPEAKER_02: Yeah, get our full screen, please.
-[00:09:58] SPEAKER_02: No, that's like one shape.
-[00:10:04] SPEAKER_02: Yeah, yeah, uh-huh.
-[00:10:05] SPEAKER_02: The third.
-[00:10:05] SPEAKER_02: Third.
-[00:10:09] SPEAKER_02: So today I'm going to talk about
-[00:10:10] SPEAKER_02: the working design of the remote controller.
-[00:10:13] SPEAKER_02: Okay.
-[00:10:14] SPEAKER_02: Can you go to the next slide, please?
-[00:10:16] SPEAKER_02: Mm-hmm.
-[00:10:17] SPEAKER_02: The method is like in a remote controller
-[00:10:20] SPEAKER_02: you have a chip integrated circuit
-[00:10:22] SPEAKER_02: which is like a brain of the remote controller.
-[00:10:25] SPEAKER_02: It takes the power from a battery,
-[00:10:28] SPEAKER_02: say a battery, it can't be an electric supply.
-[00:10:31] SPEAKER_02: Like you have to like switch,
-[00:10:33] SPEAKER_02: connect your remote controller to a power supply
-[00:10:37] SPEAKER_02: from the electricity or something like that.
-[00:10:39] SPEAKER_02: It should be a battery
-[00:10:40] SPEAKER_02: because remote controller should be like,
-[00:10:43] SPEAKER_02: you should take it to wherever you want.
-[00:10:46] SPEAKER_02: And then this integrated circuit,
-[00:10:49] SPEAKER_02: it takes energy from the power source
-[00:10:51] SPEAKER_02: and whatever, like if you press a button,
-[00:10:53] SPEAKER_02: it's like input for the remote controller
-[00:10:56] SPEAKER_02: and it takes the input
-[00:10:57] SPEAKER_02: and it transforms into infrared bits
-[00:11:00] SPEAKER_02: and it sends it to the device,
-[00:11:02] SPEAKER_02: like a TV or an air conditioner,
-[00:11:05] SPEAKER_02: something like that.
-[00:11:05] SPEAKER_02: So a remote controller is specifically designed
-[00:11:08] SPEAKER_02: to a single device.
-[00:11:10] SPEAKER_02: If you want to design it for multiple devices,
-[00:11:12] SPEAKER_02: then you should make all the devices
-[00:11:14] SPEAKER_02: compatible with the frequency.
-[00:11:16] SPEAKER_02: Like the remote controller,
-[00:11:18] SPEAKER_02: it sends some bits, some waves,
-[00:11:21] SPEAKER_02: like with a particular frequency.
-[00:11:23] SPEAKER_02: The device should know what the frequency is.
-[00:11:26] SPEAKER_02: It should recognize the waves
-[00:11:29] SPEAKER_02: which are coming from the remote controller
-[00:11:31] SPEAKER_02: and it should take the action.
-[00:11:33] SPEAKER_02: Like if you press a button channel or something like that,
-[00:11:35] SPEAKER_02: then the remote controller will send a signal.
-[00:11:41] SPEAKER_02: And the TV, it should translate that
-[00:11:44] SPEAKER_02: into like change the channel
-[00:11:46] SPEAKER_02: or something like that, change the volume control.
-[00:11:50] SPEAKER_02: And so I think it's hard to design a remote controller
-[00:11:53] SPEAKER_02: for multiple devices.
+[00:09:24] SPEAKER_02: And who would be next?
+[00:09:27] SPEAKER_02: I guess that would be you.
+[00:09:31] SPEAKER_02: Yeah, mm-hmm.
+[00:09:32] SPEAKER_02: You want me to get your slideshow up?
+[00:09:34] SPEAKER_03: Yeah, sure, thank you.
+[00:09:40] SPEAKER_02: And you are number three?
+[00:09:42] SPEAKER_02: Number two.
+[00:09:43] SPEAKER_02: Number two.
+[00:09:43] SPEAKER_03: Yeah, get our full screen, please.
+[00:09:58] SPEAKER_03: No, that's like one shape.
+[00:10:04] SPEAKER_03: Yeah, yeah, uh-huh.
+[00:10:05] SPEAKER_03: The third.
+[00:10:05] SPEAKER_03: Third.
+[00:10:09] SPEAKER_03: So today I'm going to talk about
+[00:10:10] SPEAKER_03: the working design of the remote controller.
+[00:10:13] SPEAKER_03: Okay.
+[00:10:14] SPEAKER_03: Can you go to the next slide, please?
+[00:10:16] SPEAKER_03: Mm-hmm.
+[00:10:17] SPEAKER_03: The method is like in a remote controller
+[00:10:20] SPEAKER_03: you have a chip integrated circuit
+[00:10:22] SPEAKER_03: which is like a brain of the remote controller.
+[00:10:25] SPEAKER_03: It takes the power from a battery,
+[00:10:28] SPEAKER_03: say a battery, it can't be an electric supply.
+[00:10:31] SPEAKER_03: Like you have to like switch,
+[00:10:33] SPEAKER_03: connect your remote controller to a power supply
+[00:10:37] SPEAKER_03: from the electricity or something like that.
+[00:10:39] SPEAKER_03: It should be a battery
+[00:10:40] SPEAKER_03: because remote controller should be like,
+[00:10:43] SPEAKER_03: you should take it to wherever you want.
+[00:10:46] SPEAKER_03: And then this integrated circuit,
+[00:10:49] SPEAKER_03: it takes energy from the power source
+[00:10:51] SPEAKER_03: and whatever, like if you press a button,
+[00:10:53] SPEAKER_03: it's like input for the remote controller
+[00:10:56] SPEAKER_03: and it takes the input
+[00:10:57] SPEAKER_03: and it transforms into infrared bits
+[00:11:00] SPEAKER_03: and it sends it to the device,
+[00:11:02] SPEAKER_03: like a TV or an air conditioner,
+[00:11:05] SPEAKER_03: something like that.
+[00:11:05] SPEAKER_03: So a remote controller is specifically designed
+[00:11:08] SPEAKER_03: to a single device.
+[00:11:10] SPEAKER_03: If you want to design it for multiple devices,
+[00:11:12] SPEAKER_03: then you should make all the devices
+[00:11:14] SPEAKER_03: compatible with the frequency.
+[00:11:16] SPEAKER_03: Like the remote controller,
+[00:11:18] SPEAKER_03: it sends some bits, some waves,
+[00:11:21] SPEAKER_03: like with a particular frequency.
+[00:11:23] SPEAKER_03: The device should know what the frequency is.
+[00:11:26] SPEAKER_03: It should recognize the waves
+[00:11:29] SPEAKER_03: which are coming from the remote controller
+[00:11:31] SPEAKER_03: and it should take the action.
+[00:11:33] SPEAKER_03: Like if you press a button channel or something like that,
+[00:11:35] SPEAKER_03: then the remote controller will send a signal.
+[00:11:41] SPEAKER_03: And the TV, it should translate that
+[00:11:44] SPEAKER_03: into like change the channel
+[00:11:46] SPEAKER_03: or something like that, change the volume control.
+[00:11:50] SPEAKER_03: And so I think it's hard to design a remote controller
+[00:11:53] SPEAKER_03: for multiple devices.
 [00:11:56] SPEAKER_01: Yeah, well that's already been eliminated by management.
 [00:11:59] SPEAKER_01: So we're off the hook.
-[00:12:06] SPEAKER_02: So user interface controls the chip
-[00:12:08] SPEAKER_02: and accordingly the messages,
-[00:12:10] SPEAKER_02: like there should be user interface,
-[00:12:12] SPEAKER_02: like switch pad or something like that,
-[00:12:15] SPEAKER_02: buttons should be there.
-[00:12:16] SPEAKER_02: So you can control whatever you want.
-[00:12:18] SPEAKER_02: You want to change the channel.
-[00:12:19] SPEAKER_02: You want to control the volume.
-[00:12:21] SPEAKER_02: You want to mute the TV
-[00:12:23] SPEAKER_02: or you want to have a child lock
-[00:12:25] SPEAKER_02: or you want to do some operations.
-[00:12:27] SPEAKER_02: There should be some device to tell what to do
-[00:12:30] SPEAKER_02: to the integrated circuit
-[00:12:33] SPEAKER_02: so that the integrated circuit can send the signals
-[00:12:36] SPEAKER_02: and TV can perform the actions.
-[00:12:40] SPEAKER_02: So can you go to the next slide please?
-[00:12:43] SPEAKER_02: So I just would like to add some extra features
-[00:12:46] SPEAKER_02: to the remote controller.
-[00:12:48] SPEAKER_02: I think these are the very simple features
-[00:12:51] SPEAKER_02: and they don't take much of the investment also.
-[00:12:57] SPEAKER_02: It's like the text or buttons
-[00:12:59] SPEAKER_02: which are there on the remote controller.
-[00:13:03] SPEAKER_02: Those we can make like fluorescent.
-[00:13:07] SPEAKER_02: They'll be like emitting if it is dark
-[00:13:10] SPEAKER_02: so that you can find your remote controller
-[00:13:12] SPEAKER_02: if it is dark.
-[00:13:14] SPEAKER_02: And there should be a beep
-[00:13:16] SPEAKER_02: if many buttons are pressed.
-[00:13:18] SPEAKER_02: If suppose a child is playing with the remote controller
-[00:13:21] SPEAKER_02: and she or he is pressing the buttons all at the time
-[00:13:25] SPEAKER_02: then there should be a beep saying that
-[00:13:27] SPEAKER_02: this is not a, you know, action.
-[00:13:32] SPEAKER_02: There can be no action taken to that.
-[00:13:34] SPEAKER_02: So and there should be a child lock
-[00:13:36] SPEAKER_02: like you should be able to lock your remote controller
-[00:13:40] SPEAKER_02: so that whatever buttons are pressed by a child
-[00:13:43] SPEAKER_02: they can't be like if you have kids and all
-[00:13:46] SPEAKER_02: then they'll be playing with remote controller
-[00:13:49] SPEAKER_02: so you can lock the remote controller.
-[00:13:52] SPEAKER_02: Make it usable for more than one device.
-[00:13:54] SPEAKER_02: It's hard but it's possible.
-[00:13:56] SPEAKER_00: Yeah, well that has been eliminated
-[00:13:58] SPEAKER_00: so that's unfortunately a mute point now.
-[00:14:02] SPEAKER_02: And different shapes that we can do
-[00:14:04] SPEAKER_02: like we can have, you know, all animal shapes
-[00:14:07] SPEAKER_02: or, you know, comfortable which can fit into your hands.
+[00:12:06] SPEAKER_03: So user interface controls the chip
+[00:12:08] SPEAKER_03: and accordingly the messages,
+[00:12:10] SPEAKER_03: like there should be user interface,
+[00:12:12] SPEAKER_03: like switch pad or something like that,
+[00:12:15] SPEAKER_03: buttons should be there.
+[00:12:16] SPEAKER_03: So you can control whatever you want.
+[00:12:18] SPEAKER_03: You want to change the channel.
+[00:12:19] SPEAKER_03: You want to control the volume.
+[00:12:21] SPEAKER_03: You want to mute the TV
+[00:12:23] SPEAKER_03: or you want to have a child lock
+[00:12:25] SPEAKER_03: or you want to do some operations.
+[00:12:27] SPEAKER_03: There should be some device to tell what to do
+[00:12:30] SPEAKER_03: to the integrated circuit
+[00:12:33] SPEAKER_03: so that the integrated circuit can send the signals
+[00:12:36] SPEAKER_03: and TV can perform the actions.
+[00:12:40] SPEAKER_03: So can you go to the next slide please?
+[00:12:43] SPEAKER_03: So I just would like to add some extra features
+[00:12:46] SPEAKER_03: to the remote controller.
+[00:12:48] SPEAKER_03: I think these are the very simple features
+[00:12:51] SPEAKER_03: and they don't take much of the investment also.
+[00:12:57] SPEAKER_03: It's like the text or buttons
+[00:12:59] SPEAKER_03: which are there on the remote controller.
+[00:13:03] SPEAKER_03: Those we can make like fluorescent.
+[00:13:07] SPEAKER_03: They'll be like emitting if it is dark
+[00:13:10] SPEAKER_03: so that you can find your remote controller
+[00:13:12] SPEAKER_03: if it is dark.
+[00:13:14] SPEAKER_03: And there should be a beep
+[00:13:16] SPEAKER_03: if many buttons are pressed.
+[00:13:18] SPEAKER_03: If suppose a child is playing with the remote controller
+[00:13:21] SPEAKER_03: and she or he is pressing the buttons all at the time
+[00:13:25] SPEAKER_03: then there should be a beep saying that
+[00:13:27] SPEAKER_03: this is not a, you know, action.
+[00:13:32] SPEAKER_03: There can be no action taken to that.
+[00:13:34] SPEAKER_03: So and there should be a child lock
+[00:13:36] SPEAKER_03: like you should be able to lock your remote controller
+[00:13:40] SPEAKER_03: so that whatever buttons are pressed by a child
+[00:13:43] SPEAKER_03: they can't be like if you have kids and all
+[00:13:46] SPEAKER_03: then they'll be playing with remote controller
+[00:13:49] SPEAKER_03: so you can lock the remote controller.
+[00:13:52] SPEAKER_03: Make it usable for more than one device.
+[00:13:54] SPEAKER_03: It's hard but it's possible.
+[00:13:56] SPEAKER_02: Yeah, well that has been eliminated
+[00:13:58] SPEAKER_02: so that's unfortunately a mute point now.
+[00:14:02] SPEAKER_03: And different shapes that we can do
+[00:14:04] SPEAKER_03: like we can have, you know, all animal shapes
+[00:14:07] SPEAKER_03: or, you know, comfortable which can fit into your hands.
 [00:14:12] SPEAKER_01: Now that's good from a marketing point of view
 [00:14:14] SPEAKER_01: the fun shape.
 [00:14:17] SPEAKER_01: You say that won't add too much to the budget.
-[00:14:20] SPEAKER_02: No, no, I don't think it will be.
-[00:14:22] SPEAKER_02: Like you can have, you know, if you want.
-[00:14:24] SPEAKER_00: It just build a mold basically and, you know.
-[00:14:27] SPEAKER_02: It's just a second shape so it doesn't matter.
-[00:14:29] SPEAKER_00: As a budget we're looking at if you build one mold
-[00:14:31] SPEAKER_00: I don't think that's going to make a big difference
-[00:14:33] SPEAKER_00: whether it's going to be square or.
+[00:14:20] SPEAKER_03: No, no, I don't think it will be.
+[00:14:22] SPEAKER_03: Like you can have, you know, if you want.
+[00:14:24] SPEAKER_02: It just build a mold basically and, you know.
+[00:14:27] SPEAKER_03: It's just a second shape so it doesn't matter.
+[00:14:29] SPEAKER_02: As a budget we're looking at if you build one mold
+[00:14:31] SPEAKER_02: I don't think that's going to make a big difference
+[00:14:33] SPEAKER_02: whether it's going to be square or.
 [00:14:35] SPEAKER_01: Do you think there's any chance
 [00:14:36] SPEAKER_01: of having basically the same machine with the same buttons
 [00:14:40] SPEAKER_01: but maybe several different shapes?
-[00:14:43] SPEAKER_00: Yeah, that is also possible.
-[00:14:44] SPEAKER_00: I think we will have to look at the budget on that
-[00:14:48] SPEAKER_00: but I think in principle that that will be
-[00:14:50] SPEAKER_00: that will be kind of fun.
+[00:14:43] SPEAKER_02: Yeah, that is also possible.
+[00:14:44] SPEAKER_02: I think we will have to look at the budget on that
+[00:14:48] SPEAKER_02: but I think in principle that that will be
+[00:14:50] SPEAKER_02: that will be kind of fun.
 [00:14:51] SPEAKER_01: Because we had something sort of sexy for adults.
 [00:14:54] SPEAKER_01: Yeah, it could have something sort of silly for children
-[00:14:56] SPEAKER_01: like an animal, like a dog or a little elephant
+[00:14:56] SPEAKER_02: like an animal, like a dog or a little elephant
 [00:15:00] SPEAKER_01: so they can remember where it is.
-[00:15:02] SPEAKER_02: Yes, and the buttons also I think
-[00:15:06] SPEAKER_02: if you want to have more features in your remote controller
-[00:15:09] SPEAKER_02: then there should be more buttons.
-[00:15:11] SPEAKER_02: If there are more buttons then it will be more complicated.
-[00:15:13] SPEAKER_02: If you have less features then your remote controller
-[00:15:16] SPEAKER_02: won't be attractive.
-[00:15:17] SPEAKER_02: So I think we need to make some buttons
-[00:15:19] SPEAKER_02: which are like intended for two or three operations.
-[00:15:25] SPEAKER_02: Like if you press one button in one mode
-[00:15:27] SPEAKER_02: then it will change the channel.
-[00:15:29] SPEAKER_02: If you press the other button in another mode
-[00:15:31] SPEAKER_02: it will change the color.
-[00:15:33] SPEAKER_02: So if you want to have less buttons
-[00:15:34] SPEAKER_02: we can have that option
-[00:15:35] SPEAKER_02: but I think it will complicate the matter more I think.
+[00:15:02] SPEAKER_03: Yes, and the buttons also I think
+[00:15:06] SPEAKER_03: if you want to have more features in your remote controller
+[00:15:09] SPEAKER_03: then there should be more buttons.
+[00:15:11] SPEAKER_03: If there are more buttons then it will be more complicated.
+[00:15:13] SPEAKER_03: If you have less features then your remote controller
+[00:15:16] SPEAKER_03: won't be attractive.
+[00:15:17] SPEAKER_03: So I think we need to make some buttons
+[00:15:19] SPEAKER_03: which are like intended for two or three operations.
+[00:15:25] SPEAKER_03: Like if you press one button in one mode
+[00:15:27] SPEAKER_03: then it will change the channel.
+[00:15:29] SPEAKER_03: If you press the other button in another mode
+[00:15:31] SPEAKER_03: it will change the color.
+[00:15:33] SPEAKER_03: So if you want to have less buttons
+[00:15:34] SPEAKER_03: we can have that option
+[00:15:35] SPEAKER_03: but I think it will complicate the matter more I think.
 [00:15:38] SPEAKER_01: I think that that's something that we'll have to discuss
 [00:15:42] SPEAKER_01: with the user interface person
 [00:15:43] SPEAKER_01: because I think there's a lot of argument
@@ -343,315 +343,315 @@
 [00:16:01] SPEAKER_01: we work with computers all the time.
 [00:16:03] SPEAKER_01: Changing modes is nothing for us.
 [00:16:05] SPEAKER_01: But people who...
-[00:16:06] SPEAKER_00: A little elderly, a little arthritic hand
-[00:16:08] SPEAKER_00: and it's a small button
-[00:16:10] SPEAKER_00: and they don't press it exactly.
-[00:16:13] SPEAKER_00: Something else happens
-[00:16:14] SPEAKER_00: and not their favorite channel comes up
-[00:16:16] SPEAKER_00: but something else
-[00:16:16] SPEAKER_00: and they're very frustrated.
+[00:16:06] SPEAKER_02: A little elderly, a little arthritic hand
+[00:16:08] SPEAKER_02: and it's a small button
+[00:16:10] SPEAKER_02: and they don't press it exactly.
+[00:16:13] SPEAKER_02: Something else happens
+[00:16:14] SPEAKER_02: and not their favorite channel comes up
+[00:16:16] SPEAKER_02: but something else
+[00:16:16] SPEAKER_02: and they're very frustrated.
 [00:16:18] SPEAKER_01: And it's the kind of thing people learn by feel.
 [00:16:21] SPEAKER_01: And you don't feel the mode change.
 [00:16:25] SPEAKER_01: So maybe having buttons be various shapes might be a help.
-[00:16:30] SPEAKER_02: Yeah, shapes also differentials.
+[00:16:30] SPEAKER_03: Yeah, shapes also differentials.
 [00:16:31] SPEAKER_01: You know, like a triangle is for the volume
 [00:16:34] SPEAKER_01: and a square is for changing channels
 [00:16:36] SPEAKER_01: so that people can develop a tactile sense of it.
 [00:16:40] SPEAKER_01: But we'll get to that with you.
-[00:16:41] SPEAKER_02: Yeah, and also text should be very clear
-[00:16:43] SPEAKER_02: so that there won't be any ambiguities.
-[00:16:45] SPEAKER_02: That's right, yeah.
+[00:16:41] SPEAKER_03: Yeah, and also text should be very clear
+[00:16:43] SPEAKER_03: so that there won't be any ambiguities.
+[00:16:45] SPEAKER_03: That's right, yeah.
 [00:16:46] SPEAKER_01: Now that's a good point, yeah.
-[00:16:49] SPEAKER_02: And display clock,
-[00:16:50] SPEAKER_02: if you want more features,
-[00:16:52] SPEAKER_02: then we can display a clock.
-[00:16:53] SPEAKER_02: I don't think it will take any money,
-[00:16:55] SPEAKER_02: extra money,
-[00:16:56] SPEAKER_02: because maybe we have an integrated circuit.
-[00:16:58] SPEAKER_02: I think we can just definitely fit that feature
-[00:17:00] SPEAKER_02: into the circuit.
+[00:16:49] SPEAKER_03: And display clock,
+[00:16:50] SPEAKER_03: if you want more features,
+[00:16:52] SPEAKER_03: then we can display a clock.
+[00:16:53] SPEAKER_03: I don't think it will take any money,
+[00:16:55] SPEAKER_03: extra money,
+[00:16:56] SPEAKER_03: because maybe we have an integrated circuit.
+[00:16:58] SPEAKER_03: I think we can just definitely fit that feature
+[00:17:00] SPEAKER_03: into the circuit.
 [00:17:01] SPEAKER_01: Yeah, that's a good one.
 [00:17:03] SPEAKER_01: Because the clock could be really friendly.
 [00:17:05] SPEAKER_01: When is your favorite show coming on?
-[00:17:08] SPEAKER_00: Yeah, you see this there already
-[00:17:09] SPEAKER_00: or maybe you have no other...
+[00:17:08] SPEAKER_02: Yeah, you see this there already
+[00:17:09] SPEAKER_02: or maybe you have no other...
 [00:17:11] SPEAKER_01: Yeah, a lot of times there's not a clock on the screen
 [00:17:12] SPEAKER_01: and you have to go somewhere
 [00:17:13] SPEAKER_01: but you just want to look at the news for a minute.
 [00:17:15] SPEAKER_01: Yeah, that's good.
 [00:17:16] SPEAKER_01: The clock is good.
-[00:17:18] SPEAKER_02: Can you go to the next slide, please?
-[00:17:21] SPEAKER_02: Components are the main components we need
-[00:17:23] SPEAKER_02: for it are like buttons.
-[00:17:25] SPEAKER_02: And underneath that there should be switch
-[00:17:28] SPEAKER_02: and bulbs.
-[00:17:30] SPEAKER_02: Like we can have a bulb.
-[00:17:31] SPEAKER_02: Like whenever we are operating a remote controller
-[00:17:34] SPEAKER_02: or whenever the TV is on,
-[00:17:37] SPEAKER_02: suppose then the remote controller
-[00:17:40] SPEAKER_02: should automatically have a light.
-[00:17:43] SPEAKER_02: Then it will be like if you switch on your TV
-[00:17:45] SPEAKER_02: through another source,
-[00:17:48] SPEAKER_02: not from through a remote controller
-[00:17:50] SPEAKER_02: and you lost your remote controller.
-[00:17:51] SPEAKER_02: Maybe you can find with the light.
-[00:17:54] SPEAKER_02: Maybe we can have that.
-[00:17:55] SPEAKER_02: Whenever the TV is on,
-[00:17:57] SPEAKER_02: remote controller will have a light.
-[00:17:59] SPEAKER_02: And then infrared bulbs.
-[00:18:03] SPEAKER_02: This is like when it is done.
-[00:18:06] SPEAKER_02: And battery, there should be a battery for power supply.
-[00:18:10] SPEAKER_02: And a chip, which is like a brain to the remote controller
-[00:18:13] SPEAKER_02: which does all the operations.
-[00:18:15] SPEAKER_02: And why it's connecting all chips,
-[00:18:17] SPEAKER_02: which is lights, everything.
-[00:18:19] SPEAKER_02: So there should be wires.
-[00:18:21] SPEAKER_02: And of course there should be a case
-[00:18:24] SPEAKER_02: where we can keep all the things
-[00:18:26] SPEAKER_02: and different shapes or whatever it is.
-[00:18:28] SPEAKER_02: There should be a case to put,
-[00:18:30] SPEAKER_02: to give a shape.
-[00:18:30] SPEAKER_03: To keep the remote.
-[00:18:31] SPEAKER_03: Yeah, yes.
-[00:18:32] SPEAKER_03: Case.
-[00:18:33] SPEAKER_03: Case holder.
-[00:18:34] SPEAKER_03: Holder.
-[00:18:35] SPEAKER_03: Remote holder.
-[00:18:36] SPEAKER_03: Holder, yeah.
-[00:18:37] SPEAKER_02: I am going to move on to the next slide, please.
-[00:18:47] SPEAKER_02: I have referred the site,
-[00:18:50] SPEAKER_02: the homepage of our website
-[00:18:54] SPEAKER_02: from where I got a few points.
-[00:18:59] SPEAKER_02: That's it.
-[00:19:00] SPEAKER_02: That's it from me now.
-[00:19:01] SPEAKER_02: Okay.
+[00:17:18] SPEAKER_03: Can you go to the next slide, please?
+[00:17:21] SPEAKER_03: Components are the main components we need
+[00:17:23] SPEAKER_03: for it are like buttons.
+[00:17:25] SPEAKER_03: And underneath that there should be switch
+[00:17:28] SPEAKER_03: and bulbs.
+[00:17:30] SPEAKER_03: Like we can have a bulb.
+[00:17:31] SPEAKER_03: Like whenever we are operating a remote controller
+[00:17:34] SPEAKER_03: or whenever the TV is on,
+[00:17:37] SPEAKER_03: suppose then the remote controller
+[00:17:40] SPEAKER_03: should automatically have a light.
+[00:17:43] SPEAKER_03: Then it will be like if you switch on your TV
+[00:17:45] SPEAKER_03: through another source,
+[00:17:48] SPEAKER_03: not from through a remote controller
+[00:17:50] SPEAKER_03: and you lost your remote controller.
+[00:17:51] SPEAKER_03: Maybe you can find with the light.
+[00:17:54] SPEAKER_03: Maybe we can have that.
+[00:17:55] SPEAKER_03: Whenever the TV is on,
+[00:17:57] SPEAKER_03: remote controller will have a light.
+[00:17:59] SPEAKER_03: And then infrared bulbs.
+[00:18:03] SPEAKER_03: This is like when it is done.
+[00:18:06] SPEAKER_03: And battery, there should be a battery for power supply.
+[00:18:10] SPEAKER_03: And a chip, which is like a brain to the remote controller
+[00:18:13] SPEAKER_03: which does all the operations.
+[00:18:15] SPEAKER_03: And why it's connecting all chips,
+[00:18:17] SPEAKER_03: which is lights, everything.
+[00:18:19] SPEAKER_03: So there should be wires.
+[00:18:21] SPEAKER_03: And of course there should be a case
+[00:18:24] SPEAKER_03: where we can keep all the things
+[00:18:26] SPEAKER_03: and different shapes or whatever it is.
+[00:18:28] SPEAKER_03: There should be a case to put,
+[00:18:30] SPEAKER_03: to give a shape.
+[00:18:30] SPEAKER_00: To keep the remote.
+[00:18:31] SPEAKER_00: Yeah, yes.
+[00:18:32] SPEAKER_00: Case.
+[00:18:33] SPEAKER_00: Case holder.
+[00:18:34] SPEAKER_00: Holder.
+[00:18:35] SPEAKER_00: Remote holder.
+[00:18:36] SPEAKER_00: Holder, yeah.
+[00:18:37] SPEAKER_03: I am going to move on to the next slide, please.
+[00:18:47] SPEAKER_03: I have referred the site,
+[00:18:50] SPEAKER_03: the homepage of our website
+[00:18:54] SPEAKER_03: from where I got a few points.
+[00:18:59] SPEAKER_03: That's it.
+[00:19:00] SPEAKER_03: That's it from me now.
+[00:19:01] SPEAKER_03: Okay.
 [00:19:07] SPEAKER_01: So we should visit this site
 [00:19:09] SPEAKER_01: and have a look at what's up there.
-[00:19:11] SPEAKER_00: Well, you don't have to.
-[00:19:12] SPEAKER_02: It's not like that.
-[00:19:13] SPEAKER_02: I have referred the page to get new ideas
-[00:19:16] SPEAKER_02: or like what can be the working design
-[00:19:19] SPEAKER_02: to how it works and all these things.
+[00:19:11] SPEAKER_02: Well, you don't have to.
+[00:19:12] SPEAKER_03: It's not like that.
+[00:19:13] SPEAKER_03: I have referred the page to get new ideas
+[00:19:16] SPEAKER_03: or like what can be the working design
+[00:19:19] SPEAKER_03: to how it works and all these things.
 [00:19:21] SPEAKER_01: So it might be helpful if we had a look at that.
 [00:19:24] SPEAKER_01: Yeah, if you want.
 [00:19:25] SPEAKER_01: Okay, thank you.
 [00:19:32] SPEAKER_01: Could you go back to that slide
 [00:19:33] SPEAKER_01: where she had that slide up, Betsy?
-[00:19:36] SPEAKER_02: It's actually there on the screen.
-[00:19:39] SPEAKER_02: This one?
-[00:19:40] SPEAKER_02: Yeah, okay.
-[00:19:40] SPEAKER_02: Thank you.
-[00:19:58] SPEAKER_03: Friends, you have to spend two.
-[00:20:00] SPEAKER_00: You are number two?
-[00:20:02] SPEAKER_00: No, no, I'm three.
-[00:20:03] SPEAKER_00: You're three.
-[00:20:03] SPEAKER_00: Would you want the full screen?
-[00:20:12] SPEAKER_00: Yes, yes.
-[00:20:13] SPEAKER_00: Okay.
-[00:20:14] SPEAKER_03: As a user interface designer,
-[00:20:16] SPEAKER_03: I did a little research
-[00:20:18] SPEAKER_03: to find out what are the features
-[00:20:20] SPEAKER_03: which a user would like to have on their remote.
-[00:20:24] SPEAKER_03: Yeah, can you please go on to the next slide?
-[00:20:27] SPEAKER_03: So I found out that the main purpose of a remote
-[00:20:31] SPEAKER_03: is to control the function of a television
-[00:20:35] SPEAKER_03: at a far-off distance, at remote distance.
-[00:20:39] SPEAKER_03: Now for that, a remote controller
-[00:20:42] SPEAKER_03: should have a switch-on-off button
-[00:20:45] SPEAKER_03: by which a user can sit anywhere in the room
-[00:20:47] SPEAKER_03: in front of the TV
-[00:20:48] SPEAKER_03: and he can control the functionalities,
-[00:20:50] SPEAKER_03: different functionalities of the TV.
-[00:20:53] SPEAKER_03: There should be a signal,
-[00:20:55] SPEAKER_03: something like a radio wave
-[00:20:56] SPEAKER_03: or a infrared light or a LED,
-[00:20:59] SPEAKER_03: which can be used to change
-[00:21:00] SPEAKER_03: the different functionalities in the television.
-[00:21:02] SPEAKER_03: If the user wants to change the channels
-[00:21:05] SPEAKER_03: or increase the volume, he can change it.
-[00:21:09] SPEAKER_03: Now there should be some timer to set
-[00:21:11] SPEAKER_03: for viewing a particular program
-[00:21:14] SPEAKER_03: or switching on and off a particular program
-[00:21:17] SPEAKER_03: according to the user choice.
-[00:21:19] SPEAKER_03: On the remote?
-[00:21:20] SPEAKER_00: Yes, yes.
-[00:21:23] SPEAKER_03: So if you want to view a particular program
-[00:21:26] SPEAKER_03: at say nine o'clock, he can set the time
-[00:21:29] SPEAKER_03: and the TV will automatically,
-[00:21:31] SPEAKER_03: it will switch on at that particular time.
-[00:21:33] SPEAKER_03: So he can use that kind of properties or features
-[00:21:37] SPEAKER_03: and then there should be a child lock system.
-[00:21:40] SPEAKER_03: If a particular channel is not to be viewed
-[00:21:43] SPEAKER_03: by a particular for a certain age,
-[00:21:46] SPEAKER_03: then the parents can lock that particular channel
-[00:21:49] SPEAKER_03: so that the children cannot view that channel.
-[00:21:55] SPEAKER_03: One of the feature a user would like to have
-[00:21:58] SPEAKER_03: is the compactness of the remote.
-[00:22:03] SPEAKER_03: The remote should be compact
-[00:22:05] SPEAKER_03: and it should have as many buttons as possible
-[00:22:08] SPEAKER_03: for controlling different functionalities
-[00:22:11] SPEAKER_03: of the TV, television.
-[00:22:14] SPEAKER_03: And this is my personal preference
-[00:22:17] SPEAKER_03: that it should be in the shape of a T,
-[00:22:19] SPEAKER_03: an alphabet for more compactability.
-[00:22:24] SPEAKER_03: And there's one more point which I noted it down.
-[00:22:28] SPEAKER_03: Like the material which is used for remote
-[00:22:31] SPEAKER_03: should be human friendly.
-[00:22:32] SPEAKER_03: It should not cause any skin disease
-[00:22:34] SPEAKER_03: or something, some allergy to either children
-[00:22:36] SPEAKER_03: or to an adult person.
-[00:22:39] SPEAKER_03: And it should have, it can have an alarm clock.
-[00:22:43] SPEAKER_03: A person, if somebody wants to get up at around 8 p.m.
-[00:22:48] SPEAKER_03: and he can set the time
-[00:22:49] SPEAKER_03: and it can be used as an alarm clock.
-[00:22:51] SPEAKER_03: And I don't think it will cost much
-[00:22:53] SPEAKER_03: to set an alarm clock inside a remote.
-[00:22:56] SPEAKER_02: If there is a clock, then there can be an alarm clock.
-[00:22:58] SPEAKER_03: And as Janvi said, the buttons can be,
-[00:23:03] SPEAKER_03: we can use the fluorescence to light up the buttons.
-[00:23:08] SPEAKER_03: So different buttons will glow differently.
-[00:23:11] SPEAKER_03: So even in the dark, the user can know
-[00:23:14] SPEAKER_03: what buttons to use to switch on a particular channel.
-[00:23:19] SPEAKER_03: And the design of the remote should be in such a way
-[00:23:23] SPEAKER_03: that there should not be any sharp projections.
-[00:23:25] SPEAKER_03: So that if a child plays with a remote,
-[00:23:28] SPEAKER_03: he should not be harmed in any way.
-[00:23:35] SPEAKER_03: And findings.
-[00:23:37] SPEAKER_03: I found out in different sites
-[00:23:40] SPEAKER_03: that there are different remotes which can be used.
-[00:23:44] SPEAKER_03: There are remotes which use the infrared
-[00:23:46] SPEAKER_03: for controlling the different functionalities.
-[00:23:48] SPEAKER_03: There are remotes which use the radio waves
-[00:23:51] SPEAKER_03: to control the functions.
-[00:23:52] SPEAKER_03: And there are,
-[00:23:55] SPEAKER_03: so then you have different types of remotes
-[00:23:58] SPEAKER_03: with different light source,
-[00:24:00] SPEAKER_03: which I use, which can be used for controlling
-[00:24:02] SPEAKER_03: the different functionalities of a television.
-[00:24:16] SPEAKER_03: And these are my few personal preferences,
-[00:24:19] SPEAKER_03: like it can be used for a multipurpose use,
-[00:24:21] SPEAKER_03: not, no, like it can be used as a TV control
-[00:24:24] SPEAKER_03: as plus an alarm clock to set an alarm timing.
-[00:24:28] SPEAKER_03: And it should have a child lock.
-[00:24:31] SPEAKER_03: And then to save electricity,
-[00:24:34] SPEAKER_03: there should not be much more,
-[00:24:36] SPEAKER_03: lots of circuits and all that.
-[00:24:39] SPEAKER_03: And if a person, if parents wants the television
-[00:24:43] SPEAKER_03: to be switched off by 10 o'clock,
-[00:24:45] SPEAKER_03: then it should be switched off at 10 o'clock automatically
-[00:24:49] SPEAKER_03: so that nobody else comes later and use it.
-[00:24:52] SPEAKER_02: Okay, it's like a timer.
-[00:24:53] SPEAKER_02: Timer here.
-[00:24:54] SPEAKER_02: Timer.
-[00:24:54] SPEAKER_03: Yeah, and then you can use a timer as well.
-[00:24:59] SPEAKER_03: Yes.
-[00:25:02] SPEAKER_03: Okay.
-[00:25:33] SPEAKER_00: On my slideshow, basically we have already done the agenda
-[00:25:37] SPEAKER_00: and on the closing,
-[00:25:40] SPEAKER_00: basically there would be lunch break and all that.
-[00:25:42] SPEAKER_00: However, the decision we have to take in this meeting
-[00:25:46] SPEAKER_00: is who is our target group
-[00:25:51] SPEAKER_00: and what function, working design,
-[00:25:55] SPEAKER_00: how does it work?
-[00:25:57] SPEAKER_00: So these are the two things we should come up with.
-[00:25:59] SPEAKER_00: So the first thing is probably maybe a little easier
-[00:26:04] SPEAKER_00: on who is our target group.
-[00:26:10] SPEAKER_00: I guess in many ways everybody,
-[00:26:14] SPEAKER_00: everybody who has a TV.
-[00:26:16] SPEAKER_03: TV, television viewers.
-[00:26:18] SPEAKER_00: Yeah, and I think today there are probably not many people
-[00:26:20] SPEAKER_00: who don't have a TV.
-[00:26:22] SPEAKER_00: There are a few, but in general not.
-[00:26:26] SPEAKER_00: Now, talking about the target group,
-[00:26:29] SPEAKER_00: which is in a sense everybody,
-[00:26:31] SPEAKER_00: but I think within the target group we have subgroups.
-[00:26:35] SPEAKER_00: We have earlier, it was mentioned about,
-[00:26:39] SPEAKER_00: for example, elderly people who have limited function
-[00:26:43] SPEAKER_00: with their fingers in hands.
-[00:26:44] SPEAKER_00: So I think that's one group that's certainly important.
-[00:26:50] SPEAKER_00: Then we have just the nervous people
-[00:26:52] SPEAKER_00: who can never press a little button on anything
-[00:26:55] SPEAKER_00: unless it's really very clear.
-[00:26:59] SPEAKER_00: And I don't know how much we want to cater to children's use.
-[00:27:04] SPEAKER_00: I mean, that's a question.
-[00:27:07] SPEAKER_00: Whether that's important that children
-[00:27:10] SPEAKER_00: can really use it or not.
-[00:27:14] SPEAKER_00: So these are just some thoughts I have on it.
-[00:27:17] SPEAKER_00: And I don't know what you feel about
-[00:27:20] SPEAKER_00: whether we can just say we have one target group
-[00:27:23] SPEAKER_00: and for this one target group
-[00:27:25] SPEAKER_00: we're going to design this one thing.
-[00:27:28] SPEAKER_00: Or whether we're looking at what we like,
-[00:27:31] SPEAKER_00: we're talking about different shapes,
-[00:27:33] SPEAKER_00: whether that different shape also includes
-[00:27:35] SPEAKER_00: maybe different buttons for different groups.
+[00:19:36] SPEAKER_03: It's actually there on the screen.
+[00:19:39] SPEAKER_03: This one?
+[00:19:40] SPEAKER_03: Yeah, okay.
+[00:19:40] SPEAKER_03: Thank you.
+[00:19:58] SPEAKER_00: Friends, you have to spend two.
+[00:20:00] SPEAKER_02: You are number two?
+[00:20:02] SPEAKER_02: No, no, I'm three.
+[00:20:03] SPEAKER_02: You're three.
+[00:20:03] SPEAKER_02: Would you want the full screen?
+[00:20:12] SPEAKER_02: Yes, yes.
+[00:20:13] SPEAKER_02: Okay.
+[00:20:14] SPEAKER_00: As a user interface designer,
+[00:20:16] SPEAKER_00: I did a little research
+[00:20:18] SPEAKER_00: to find out what are the features
+[00:20:20] SPEAKER_00: which a user would like to have on their remote.
+[00:20:24] SPEAKER_00: Yeah, can you please go on to the next slide?
+[00:20:27] SPEAKER_00: So I found out that the main purpose of a remote
+[00:20:31] SPEAKER_00: is to control the function of a television
+[00:20:35] SPEAKER_00: at a far-off distance, at remote distance.
+[00:20:39] SPEAKER_00: Now for that, a remote controller
+[00:20:42] SPEAKER_00: should have a switch-on-off button
+[00:20:45] SPEAKER_00: by which a user can sit anywhere in the room
+[00:20:47] SPEAKER_00: in front of the TV
+[00:20:48] SPEAKER_00: and he can control the functionalities,
+[00:20:50] SPEAKER_00: different functionalities of the TV.
+[00:20:53] SPEAKER_00: There should be a signal,
+[00:20:55] SPEAKER_00: something like a radio wave
+[00:20:56] SPEAKER_00: or a infrared light or a LED,
+[00:20:59] SPEAKER_00: which can be used to change
+[00:21:00] SPEAKER_00: the different functionalities in the television.
+[00:21:02] SPEAKER_00: If the user wants to change the channels
+[00:21:05] SPEAKER_00: or increase the volume, he can change it.
+[00:21:09] SPEAKER_00: Now there should be some timer to set
+[00:21:11] SPEAKER_00: for viewing a particular program
+[00:21:14] SPEAKER_00: or switching on and off a particular program
+[00:21:17] SPEAKER_00: according to the user choice.
+[00:21:19] SPEAKER_00: On the remote?
+[00:21:20] SPEAKER_02: Yes, yes.
+[00:21:23] SPEAKER_00: So if you want to view a particular program
+[00:21:26] SPEAKER_00: at say nine o'clock, he can set the time
+[00:21:29] SPEAKER_00: and the TV will automatically,
+[00:21:31] SPEAKER_00: it will switch on at that particular time.
+[00:21:33] SPEAKER_00: So he can use that kind of properties or features
+[00:21:37] SPEAKER_00: and then there should be a child lock system.
+[00:21:40] SPEAKER_00: If a particular channel is not to be viewed
+[00:21:43] SPEAKER_00: by a particular for a certain age,
+[00:21:46] SPEAKER_00: then the parents can lock that particular channel
+[00:21:49] SPEAKER_00: so that the children cannot view that channel.
+[00:21:55] SPEAKER_00: One of the feature a user would like to have
+[00:21:58] SPEAKER_00: is the compactness of the remote.
+[00:22:03] SPEAKER_00: The remote should be compact
+[00:22:05] SPEAKER_00: and it should have as many buttons as possible
+[00:22:08] SPEAKER_00: for controlling different functionalities
+[00:22:11] SPEAKER_00: of the TV, television.
+[00:22:14] SPEAKER_00: And this is my personal preference
+[00:22:17] SPEAKER_00: that it should be in the shape of a T,
+[00:22:19] SPEAKER_00: an alphabet for more compactability.
+[00:22:24] SPEAKER_00: And there's one more point which I noted it down.
+[00:22:28] SPEAKER_00: Like the material which is used for remote
+[00:22:31] SPEAKER_00: should be human friendly.
+[00:22:32] SPEAKER_00: It should not cause any skin disease
+[00:22:34] SPEAKER_00: or something, some allergy to either children
+[00:22:36] SPEAKER_00: or to an adult person.
+[00:22:39] SPEAKER_00: And it should have, it can have an alarm clock.
+[00:22:43] SPEAKER_00: A person, if somebody wants to get up at around 8 p.m.
+[00:22:48] SPEAKER_00: and he can set the time
+[00:22:49] SPEAKER_00: and it can be used as an alarm clock.
+[00:22:51] SPEAKER_00: And I don't think it will cost much
+[00:22:53] SPEAKER_00: to set an alarm clock inside a remote.
+[00:22:56] SPEAKER_03: If there is a clock, then there can be an alarm clock.
+[00:22:58] SPEAKER_00: And as Janvi said, the buttons can be,
+[00:23:03] SPEAKER_00: we can use the fluorescence to light up the buttons.
+[00:23:08] SPEAKER_00: So different buttons will glow differently.
+[00:23:11] SPEAKER_00: So even in the dark, the user can know
+[00:23:14] SPEAKER_00: what buttons to use to switch on a particular channel.
+[00:23:19] SPEAKER_00: And the design of the remote should be in such a way
+[00:23:23] SPEAKER_00: that there should not be any sharp projections.
+[00:23:25] SPEAKER_00: So that if a child plays with a remote,
+[00:23:28] SPEAKER_00: he should not be harmed in any way.
+[00:23:35] SPEAKER_00: And findings.
+[00:23:37] SPEAKER_00: I found out in different sites
+[00:23:40] SPEAKER_00: that there are different remotes which can be used.
+[00:23:44] SPEAKER_00: There are remotes which use the infrared
+[00:23:46] SPEAKER_00: for controlling the different functionalities.
+[00:23:48] SPEAKER_00: There are remotes which use the radio waves
+[00:23:51] SPEAKER_00: to control the functions.
+[00:23:52] SPEAKER_00: And there are,
+[00:23:55] SPEAKER_00: so then you have different types of remotes
+[00:23:58] SPEAKER_00: with different light source,
+[00:24:00] SPEAKER_00: which I use, which can be used for controlling
+[00:24:02] SPEAKER_00: the different functionalities of a television.
+[00:24:16] SPEAKER_00: And these are my few personal preferences,
+[00:24:19] SPEAKER_00: like it can be used for a multipurpose use,
+[00:24:21] SPEAKER_00: not, no, like it can be used as a TV control
+[00:24:24] SPEAKER_00: as plus an alarm clock to set an alarm timing.
+[00:24:28] SPEAKER_00: And it should have a child lock.
+[00:24:31] SPEAKER_00: And then to save electricity,
+[00:24:34] SPEAKER_00: there should not be much more,
+[00:24:36] SPEAKER_00: lots of circuits and all that.
+[00:24:39] SPEAKER_00: And if a person, if parents wants the television
+[00:24:43] SPEAKER_00: to be switched off by 10 o'clock,
+[00:24:45] SPEAKER_00: then it should be switched off at 10 o'clock automatically
+[00:24:49] SPEAKER_00: so that nobody else comes later and use it.
+[00:24:52] SPEAKER_03: Okay, it's like a timer.
+[00:24:53] SPEAKER_03: Timer here.
+[00:24:54] SPEAKER_03: Timer.
+[00:24:54] SPEAKER_00: Yeah, and then you can use a timer as well.
+[00:24:59] SPEAKER_00: Yes.
+[00:25:02] SPEAKER_00: Okay.
+[00:25:33] SPEAKER_02: On my slideshow, basically we have already done the agenda
+[00:25:37] SPEAKER_02: and on the closing,
+[00:25:40] SPEAKER_02: basically there would be lunch break and all that.
+[00:25:42] SPEAKER_02: However, the decision we have to take in this meeting
+[00:25:46] SPEAKER_02: is who is our target group
+[00:25:51] SPEAKER_02: and what function, working design,
+[00:25:55] SPEAKER_02: how does it work?
+[00:25:57] SPEAKER_02: So these are the two things we should come up with.
+[00:25:59] SPEAKER_02: So the first thing is probably maybe a little easier
+[00:26:04] SPEAKER_02: on who is our target group.
+[00:26:10] SPEAKER_02: I guess in many ways everybody,
+[00:26:14] SPEAKER_02: everybody who has a TV.
+[00:26:16] SPEAKER_00: TV, television viewers.
+[00:26:18] SPEAKER_02: Yeah, and I think today there are probably not many people
+[00:26:20] SPEAKER_02: who don't have a TV.
+[00:26:22] SPEAKER_02: There are a few, but in general not.
+[00:26:26] SPEAKER_02: Now, talking about the target group,
+[00:26:29] SPEAKER_02: which is in a sense everybody,
+[00:26:31] SPEAKER_02: but I think within the target group we have subgroups.
+[00:26:35] SPEAKER_02: We have earlier, it was mentioned about,
+[00:26:39] SPEAKER_02: for example, elderly people who have limited function
+[00:26:43] SPEAKER_02: with their fingers in hands.
+[00:26:44] SPEAKER_02: So I think that's one group that's certainly important.
+[00:26:50] SPEAKER_02: Then we have just the nervous people
+[00:26:52] SPEAKER_02: who can never press a little button on anything
+[00:26:55] SPEAKER_02: unless it's really very clear.
+[00:26:59] SPEAKER_02: And I don't know how much we want to cater to children's use.
+[00:27:04] SPEAKER_02: I mean, that's a question.
+[00:27:07] SPEAKER_02: Whether that's important that children
+[00:27:10] SPEAKER_02: can really use it or not.
+[00:27:14] SPEAKER_02: So these are just some thoughts I have on it.
+[00:27:17] SPEAKER_02: And I don't know what you feel about
+[00:27:20] SPEAKER_02: whether we can just say we have one target group
+[00:27:23] SPEAKER_02: and for this one target group
+[00:27:25] SPEAKER_02: we're going to design this one thing.
+[00:27:28] SPEAKER_02: Or whether we're looking at what we like,
+[00:27:31] SPEAKER_02: we're talking about different shapes,
+[00:27:33] SPEAKER_02: whether that different shape also includes
+[00:27:35] SPEAKER_02: maybe different buttons for different groups.
 [00:27:42] SPEAKER_01: Well, you know there's the old motto,
 [00:27:44] SPEAKER_01: children under six never shop alone.
 [00:27:46] SPEAKER_01: So if you design something that's very attractive
 [00:27:49] SPEAKER_01: to children, the mommy, please, mommy, please.
 [00:27:54] SPEAKER_01: We want it now, we want to go to the store and see it.
 [00:27:57] SPEAKER_01: That has a lot of marketing pull.
-[00:28:01] SPEAKER_00: That has a lot of appeal,
-[00:28:02] SPEAKER_00: but I think I'm talking about the functionality now on it
-[00:28:07] SPEAKER_00: whether we're looking at different groups.
-[00:28:08] SPEAKER_00: I think the children issue can be addressed
-[00:28:10] SPEAKER_00: with the shape and with colors.
-[00:28:12] SPEAKER_00: That's right.
-[00:28:13] SPEAKER_00: Like you make it nice and pink,
-[00:28:15] SPEAKER_00: fluorescent banana color or whatever.
+[00:28:01] SPEAKER_02: That has a lot of appeal,
+[00:28:02] SPEAKER_02: but I think I'm talking about the functionality now on it
+[00:28:07] SPEAKER_02: whether we're looking at different groups.
+[00:28:08] SPEAKER_02: I think the children issue can be addressed
+[00:28:10] SPEAKER_02: with the shape and with colors.
+[00:28:12] SPEAKER_02: That's right.
+[00:28:13] SPEAKER_02: Like you make it nice and pink,
+[00:28:15] SPEAKER_02: fluorescent banana color or whatever.
 [00:28:17] SPEAKER_01: You make a banana shaped one.
-[00:28:19] SPEAKER_00: Yeah, for example, you know.
-[00:28:21] SPEAKER_00: But the question is really who is our target group?
-[00:28:26] SPEAKER_00: Do we look at one target group
-[00:28:30] SPEAKER_00: and with the 25 euros,
-[00:28:33] SPEAKER_00: can we afford to have,
-[00:28:35] SPEAKER_00: I'm asking the technical people here
-[00:28:37] SPEAKER_00: whether to look at
-[00:28:42] SPEAKER_00: sort of subgroups with maybe different buttons
-[00:28:46] SPEAKER_00: for each group,
-[00:28:47] SPEAKER_00: how much would that throw us
-[00:28:50] SPEAKER_00: out of the cost we are supposed to respect?
-[00:28:57] SPEAKER_03: Generally, we can design a remote
-[00:28:59] SPEAKER_03: which is mainly for people with age from 10 to 40.
-[00:29:07] SPEAKER_03: And then we can add on specific functional buttons
-[00:29:11] SPEAKER_03: for children as well as the elderly people
-[00:29:14] SPEAKER_03: or the people who have nervous problems.
-[00:29:17] SPEAKER_02: Maybe we can design different remotes for different people.
-[00:29:20] SPEAKER_02: Like for aged people, there will be big buttons.
-[00:29:22] SPEAKER_03: Well, in a family,
-[00:29:24] SPEAKER_03: there will be an aged person, children and middle aged,
-[00:29:27] SPEAKER_03: but they cannot buy three different remotes.
-[00:29:30] SPEAKER_03: They would like to buy just one,
-[00:29:32] SPEAKER_03: and just one which can be used by all the three.
-[00:29:36] SPEAKER_02: Of course, that we can do,
-[00:29:37] SPEAKER_02: but specifically if elderly people want big buttons,
-[00:29:41] SPEAKER_02: then you can't really make a big remote controller.
-[00:29:44] SPEAKER_02: So maybe specifically,
-[00:29:45] SPEAKER_02: you can design a big remote controller for elderly
-[00:29:48] SPEAKER_02: and for children.
+[00:28:19] SPEAKER_02: Yeah, for example, you know.
+[00:28:21] SPEAKER_02: But the question is really who is our target group?
+[00:28:26] SPEAKER_02: Do we look at one target group
+[00:28:30] SPEAKER_02: and with the 25 euros,
+[00:28:33] SPEAKER_02: can we afford to have,
+[00:28:35] SPEAKER_02: I'm asking the technical people here
+[00:28:37] SPEAKER_02: whether to look at
+[00:28:42] SPEAKER_02: sort of subgroups with maybe different buttons
+[00:28:46] SPEAKER_02: for each group,
+[00:28:47] SPEAKER_02: how much would that throw us
+[00:28:50] SPEAKER_02: out of the cost we are supposed to respect?
+[00:28:57] SPEAKER_00: Generally, we can design a remote
+[00:28:59] SPEAKER_00: which is mainly for people with age from 10 to 40.
+[00:29:07] SPEAKER_00: And then we can add on specific functional buttons
+[00:29:11] SPEAKER_00: for children as well as the elderly people
+[00:29:14] SPEAKER_00: or the people who have nervous problems.
+[00:29:17] SPEAKER_03: Maybe we can design different remotes for different people.
+[00:29:20] SPEAKER_03: Like for aged people, there will be big buttons.
+[00:29:22] SPEAKER_00: Well, in a family,
+[00:29:24] SPEAKER_00: there will be an aged person, children and middle aged,
+[00:29:27] SPEAKER_00: but they cannot buy three different remotes.
+[00:29:30] SPEAKER_00: They would like to buy just one,
+[00:29:32] SPEAKER_00: and just one which can be used by all the three.
+[00:29:36] SPEAKER_03: Of course, that we can do,
+[00:29:37] SPEAKER_03: but specifically if elderly people want big buttons,
+[00:29:41] SPEAKER_03: then you can't really make a big remote controller.
+[00:29:44] SPEAKER_03: So maybe specifically,
+[00:29:45] SPEAKER_03: you can design a big remote controller for elderly
+[00:29:48] SPEAKER_03: and for children.
 [00:29:49] SPEAKER_01: What about the electronics?
 [00:29:51] SPEAKER_01: That's not really going to change much, is it?
 [00:29:53] SPEAKER_01: Well, it doesn't cost.
 [00:29:54] SPEAKER_01: No, that won't change much, will it?
-[00:29:58] SPEAKER_00: The question to be addressed here is only
-[00:30:00] SPEAKER_00: who is a target group and how will it function?
-[00:30:03] SPEAKER_00: And I think the how will it function
-[00:30:05] SPEAKER_00: is probably the question of the buttons,
-[00:30:09] SPEAKER_00: you know, within the target group or subgroups.
-[00:30:12] SPEAKER_00: The question is only whether our budget will allow
-[00:30:17] SPEAKER_00: to have more than one design in a sense.
-[00:30:22] SPEAKER_00: I mean, the basic design I understand will be the same,
-[00:30:24] SPEAKER_00: but the question is how much will that set us back
-[00:30:27] SPEAKER_00: if, let's say, 40% we make large buttons
-[00:30:31] SPEAKER_00: and the rest we make regular buttons, for example.
-[00:30:35] SPEAKER_00: So that remains to be seen,
-[00:30:37] SPEAKER_00: but the target group as a whole
-[00:30:40] SPEAKER_00: is basically everybody who's a TV.
+[00:29:58] SPEAKER_02: The question to be addressed here is only
+[00:30:00] SPEAKER_02: who is a target group and how will it function?
+[00:30:03] SPEAKER_02: And I think the how will it function
+[00:30:05] SPEAKER_02: is probably the question of the buttons,
+[00:30:09] SPEAKER_02: you know, within the target group or subgroups.
+[00:30:12] SPEAKER_02: The question is only whether our budget will allow
+[00:30:17] SPEAKER_02: to have more than one design in a sense.
+[00:30:22] SPEAKER_02: I mean, the basic design I understand will be the same,
+[00:30:24] SPEAKER_02: but the question is how much will that set us back
+[00:30:27] SPEAKER_02: if, let's say, 40% we make large buttons
+[00:30:31] SPEAKER_02: and the rest we make regular buttons, for example.
+[00:30:35] SPEAKER_02: So that remains to be seen,
+[00:30:37] SPEAKER_02: but the target group as a whole
+[00:30:40] SPEAKER_02: is basically everybody who's a TV.
 [00:30:43] SPEAKER_01: That's right, and can we, is it even feasible
 [00:30:46] SPEAKER_01: to make one remote control with something for everyone
 [00:30:52] SPEAKER_01: or we have to try to use the same electronics
 [00:30:53] SPEAKER_01: and make three different shapes?
-[00:30:55] SPEAKER_00: Yeah, well, that's the question.
+[00:30:55] SPEAKER_02: Yeah, well, that's the question.
 [00:30:57] SPEAKER_01: The same electronics and basically all that's going to be
 [00:30:59] SPEAKER_01: different is the plastic case.
 [00:31:01] SPEAKER_01: And in that case, we could probably,
@@ -659,66 +659,66 @@
 [00:31:05] SPEAKER_01: is it?
 [00:31:06] SPEAKER_01: You're an industrial person.
 [00:31:07] SPEAKER_01: I don't think so.
-[00:31:08] SPEAKER_00: Well, maybe there's an idea,
-[00:31:10] SPEAKER_00: you know, the new, for example, new portable phones,
-[00:31:14] SPEAKER_00: they have like removable plastic cases.
-[00:31:17] SPEAKER_00: So you can have a striped one
-[00:31:19] SPEAKER_00: or you can have a fluorescent blue one or whatever.
-[00:31:22] SPEAKER_00: And maybe something like that, that in each package,
+[00:31:08] SPEAKER_02: Well, maybe there's an idea,
+[00:31:10] SPEAKER_02: you know, the new, for example, new portable phones,
+[00:31:14] SPEAKER_02: they have like removable plastic cases.
+[00:31:17] SPEAKER_02: So you can have a striped one
+[00:31:19] SPEAKER_02: or you can have a fluorescent blue one or whatever.
+[00:31:22] SPEAKER_02: And maybe something like that, that in each package,
 [00:31:26] SPEAKER_01: you know, you have, there's a real idea.
-[00:31:28] SPEAKER_00: You have, for example, you have,
-[00:31:32] SPEAKER_00: let's say a fluorescent blue on it,
-[00:31:34] SPEAKER_00: but then you have another color or a stripe,
-[00:31:38] SPEAKER_00: whatever that already comes in a package.
-[00:31:40] SPEAKER_00: And then if people really want more colors,
-[00:31:42] SPEAKER_00: they can buy it separately.
-[00:31:44] SPEAKER_00: Right.
-[00:31:45] SPEAKER_02: Like for mobile phones, we have different, you know,
-[00:31:47] SPEAKER_02: covers.
-[00:31:48] SPEAKER_02: That's right.
-[00:31:50] SPEAKER_00: But like if then everybody is tired of the fluorescent blue
-[00:31:53] SPEAKER_00: and of the striped or whatever they have
-[00:31:55] SPEAKER_00: as another one in the package,
-[00:31:56] SPEAKER_00: then they can go to the store
-[00:31:58] SPEAKER_00: and for a few francs or euros, whatever,
-[00:32:01] SPEAKER_00: they can buy.
+[00:31:28] SPEAKER_02: You have, for example, you have,
+[00:31:32] SPEAKER_02: let's say a fluorescent blue on it,
+[00:31:34] SPEAKER_02: but then you have another color or a stripe,
+[00:31:38] SPEAKER_02: whatever that already comes in a package.
+[00:31:40] SPEAKER_02: And then if people really want more colors,
+[00:31:42] SPEAKER_02: they can buy it separately.
+[00:31:44] SPEAKER_02: Right.
+[00:31:45] SPEAKER_03: Like for mobile phones, we have different, you know,
+[00:31:47] SPEAKER_03: covers.
+[00:31:48] SPEAKER_03: That's right.
+[00:31:50] SPEAKER_02: But like if then everybody is tired of the fluorescent blue
+[00:31:53] SPEAKER_02: and of the striped or whatever they have
+[00:31:55] SPEAKER_02: as another one in the package,
+[00:31:56] SPEAKER_02: then they can go to the store
+[00:31:58] SPEAKER_02: and for a few francs or euros, whatever,
+[00:32:01] SPEAKER_02: they can buy.
 [00:32:02] SPEAKER_01: An alternate package.
-[00:32:03] SPEAKER_00: An alternate package with another two colors in it,
-[00:32:05] SPEAKER_00: you know, for example, you know.
-[00:32:07] SPEAKER_03: But yeah, I have a doubt like,
-[00:32:10] SPEAKER_03: will it be cause twice effective
-[00:32:12] SPEAKER_03: if we design a remote having all the different features
-[00:32:18] SPEAKER_03: for different people
-[00:32:19] SPEAKER_03: or designing three different remotes
-[00:32:22] SPEAKER_03: for three different categories of people?
-[00:32:25] SPEAKER_00: Well, I think the idea here is to design one remote.
-[00:32:29] SPEAKER_00: Okay.
-[00:32:30] SPEAKER_00: And the only change is going to be the functional cosmetics,
-[00:32:39] SPEAKER_00: if you want to put it that way,
-[00:32:41] SPEAKER_00: having maybe larger buttons or buttons that light up
-[00:32:44] SPEAKER_00: or buttons that are slightly differently shaped
-[00:32:46] SPEAKER_00: for people either for children.
-[00:32:52] SPEAKER_00: Five minutes.
-[00:32:53] SPEAKER_00: I guess that's the old message.
-[00:32:57] SPEAKER_00: Warning.
+[00:32:03] SPEAKER_02: An alternate package with another two colors in it,
+[00:32:05] SPEAKER_02: you know, for example, you know.
+[00:32:07] SPEAKER_00: But yeah, I have a doubt like,
+[00:32:10] SPEAKER_00: will it be cause twice effective
+[00:32:12] SPEAKER_00: if we design a remote having all the different features
+[00:32:18] SPEAKER_00: for different people
+[00:32:19] SPEAKER_00: or designing three different remotes
+[00:32:22] SPEAKER_00: for three different categories of people?
+[00:32:25] SPEAKER_02: Well, I think the idea here is to design one remote.
+[00:32:29] SPEAKER_02: Okay.
+[00:32:30] SPEAKER_02: And the only change is going to be the functional cosmetics,
+[00:32:39] SPEAKER_02: if you want to put it that way,
+[00:32:41] SPEAKER_02: having maybe larger buttons or buttons that light up
+[00:32:44] SPEAKER_02: or buttons that are slightly differently shaped
+[00:32:46] SPEAKER_02: for people either for children.
+[00:32:52] SPEAKER_02: Five minutes.
+[00:32:53] SPEAKER_02: I guess that's the old message.
+[00:32:57] SPEAKER_02: Warning.
 [00:32:58] SPEAKER_01: Finish meeting now.
 [00:33:04] SPEAKER_01: Well, we may have to come back to one or two
 [00:33:06] SPEAKER_01: of these points at our next meeting.
-[00:33:08] SPEAKER_00: But I think to sum it up,
-[00:33:12] SPEAKER_00: the target group is basically everybody.
-[00:33:14] SPEAKER_00: If money permits,
-[00:33:15] SPEAKER_00: we can address some features for some subgroups within that.
-[00:33:21] SPEAKER_00: Do we agree on that in principle?
-[00:33:27] SPEAKER_00: Like money will tell whether we will be able to do that
-[00:33:29] SPEAKER_00: or not.
-[00:33:30] SPEAKER_00: Okay.
-[00:33:31] SPEAKER_00: Fair enough.
-[00:33:31] SPEAKER_00: Okay.
-[00:33:32] SPEAKER_00: So now I understand it's lunch break.
-[00:33:35] SPEAKER_00: And so that's what we will do.
-[00:33:39] SPEAKER_00: Okay.
-[00:33:39] SPEAKER_00: Okay.
-[00:33:42] SPEAKER_00: So thank you very much.
-[00:33:42] SPEAKER_00: Thank you.
-[00:33:43] SPEAKER_00: Thank you.
-[00:33:44] SPEAKER_00: And we'll see you once we're left.
+[00:33:08] SPEAKER_02: But I think to sum it up,
+[00:33:12] SPEAKER_02: the target group is basically everybody.
+[00:33:14] SPEAKER_02: If money permits,
+[00:33:15] SPEAKER_02: we can address some features for some subgroups within that.
+[00:33:21] SPEAKER_02: Do we agree on that in principle?
+[00:33:27] SPEAKER_02: Like money will tell whether we will be able to do that
+[00:33:29] SPEAKER_02: or not.
+[00:33:30] SPEAKER_02: Okay.
+[00:33:31] SPEAKER_02: Fair enough.
+[00:33:31] SPEAKER_02: Okay.
+[00:33:32] SPEAKER_02: So now I understand it's lunch break.
+[00:33:35] SPEAKER_02: And so that's what we will do.
+[00:33:39] SPEAKER_02: Okay.
+[00:33:39] SPEAKER_02: Okay.
+[00:33:42] SPEAKER_02: So thank you very much.
+[00:33:42] SPEAKER_02: Thank you.
+[00:33:43] SPEAKER_02: Thank you.
+[00:33:44] SPEAKER_02: And we'll see you once we're left.

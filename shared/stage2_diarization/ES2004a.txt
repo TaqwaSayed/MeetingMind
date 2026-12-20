@@ -1,7 +1,7 @@
 [00:00:10] SPEAKER_00: We were not allowed to do the lights, so we wouldn't be able to see that.
 [00:00:22] SPEAKER_00: Am I supposed to be standing up there?
-[00:00:25] SPEAKER_00: So you've got both of these clipped on?
-[00:00:29] SPEAKER_00: Yeah, I've got both of them.
+[00:00:25] SPEAKER_01: So you've got both of these clipped on?
+[00:00:29] SPEAKER_01: Yeah, I've got both of them.
 [00:01:21] SPEAKER_00: Okay, hello everybody.
 [00:01:24] SPEAKER_00: I'm Sarah, project manager.
 [00:01:27] SPEAKER_00: And this is our first meeting.
@@ -39,7 +39,7 @@
 [00:02:58] SPEAKER_00: I'll go first.
 [00:03:00] SPEAKER_00: And sum up the characteristics of that animal.
 [00:03:03] SPEAKER_00: So, this space for everyone else.
-[00:03:12] SPEAKER_01: We're running out of glue.
+[00:03:12] SPEAKER_02: We're running out of glue.
 [00:04:06] SPEAKER_00: Okay, I'm not going to ask you to guess,
 [00:04:08] SPEAKER_00: I'm going to tell you that it's supposed to be a tiger.
 [00:04:14] SPEAKER_00: And I see them as majestic, independent.
@@ -47,10 +47,10 @@
 [00:04:35] SPEAKER_00: Okay?
 [00:04:37] SPEAKER_00: Wish.
 [00:04:38] SPEAKER_02: God, where did this come from?
-[00:04:48] SPEAKER_00: Oh, yeah.
-[00:04:50] SPEAKER_00: Thank you.
+[00:04:48] SPEAKER_02: Oh, yeah.
+[00:04:50] SPEAKER_02: Thank you.
 [00:04:53] SPEAKER_03: Maybe you can guess what I'm trying to make.
-[00:05:06] SPEAKER_00: A kind of dog?
+[00:05:06] SPEAKER_01: A kind of dog?
 [00:05:13] SPEAKER_03: It's actually a sitting.
 [00:05:15] SPEAKER_03: Sorry?
 [00:05:16] SPEAKER_03: It's sitting, it's not standing.
@@ -67,14 +67,14 @@
 [00:05:45] SPEAKER_03: So basically, these are the three unique features
 [00:05:47] SPEAKER_03: I think belong to a dog.
 [00:05:54] SPEAKER_03: Okay.
-[00:05:56] SPEAKER_00: Please leave me a space at the bottom,
-[00:05:58] SPEAKER_00: I'm a little bit at the top.
-[00:06:00] SPEAKER_00: We're standing on a chair.
+[00:05:56] SPEAKER_01: Please leave me a space at the bottom,
+[00:05:58] SPEAKER_01: I'm a little bit at the top.
+[00:06:00] SPEAKER_01: We're standing on a chair.
 [00:06:01] SPEAKER_02: Well, since you guys have chosen the ones I wanted to do.
 [00:06:04] SPEAKER_02: Okay.
 [00:06:11] SPEAKER_02: And also my drawing skill, isn't that great?
 [00:06:13] SPEAKER_00: Well, as you can see the quality of the work today.
-[00:06:16] SPEAKER_00: I think it's outstandingly good.
+[00:06:16] SPEAKER_01: I think it's outstandingly good.
 [00:06:19] SPEAKER_02: Okay, now I'm going to have to change
 [00:06:20] SPEAKER_02: what it was originally going to be,
 [00:06:22] SPEAKER_02: because that looks like a beak now.
@@ -91,44 +91,44 @@
 [00:07:12] SPEAKER_02: Strong.
 [00:07:18] SPEAKER_02: Yeah, that's about it, I think.
 [00:07:21] SPEAKER_02: Okay.
-[00:07:23] SPEAKER_00: I'm very impressed with your artistic skills.
-[00:07:25] SPEAKER_00: Minds are dreadful.
-[00:07:27] SPEAKER_00: Oops, this is now coming apart.
-[00:07:29] SPEAKER_00: Let me just put the top in.
-[00:07:30] SPEAKER_00: I hope that clicks in.
-[00:07:35] SPEAKER_00: I'll hold it on.
-[00:07:37] SPEAKER_00: Oops, oh dear.
-[00:07:39] SPEAKER_00: What happened there?
+[00:07:23] SPEAKER_01: I'm very impressed with your artistic skills.
+[00:07:25] SPEAKER_01: Minds are dreadful.
+[00:07:27] SPEAKER_01: Oops, this is now coming apart.
+[00:07:29] SPEAKER_01: Let me just put the top in.
+[00:07:30] SPEAKER_01: I hope that clicks in.
+[00:07:35] SPEAKER_01: I'll hold it on.
+[00:07:37] SPEAKER_01: Oops, oh dear.
+[00:07:39] SPEAKER_01: What happened there?
 [00:07:41] SPEAKER_00: Technical help.
-[00:07:45] SPEAKER_00: Hopefully that'll stay on.
-[00:07:46] SPEAKER_00: Two-handed worship.
-[00:07:54] SPEAKER_00: Again, this is off the top of my head.
-[00:07:55] SPEAKER_00: I was going to do a big cat, too.
-[00:08:01] SPEAKER_00: Oh dear, it doesn't look like what I want it to be.
-[00:08:08] SPEAKER_00: It's not a vampire bat, honestly.
-[00:08:11] SPEAKER_00: And where there's a body behind.
-[00:08:17] SPEAKER_00: That's my dreadful, that's the worst.
-[00:08:19] SPEAKER_00: Yeah, it's meant to be an eagle.
-[00:08:21] SPEAKER_00: You can tell it's a flying animal.
-[00:08:25] SPEAKER_00: Could have been a seagull, I never thought of a seagull.
-[00:08:28] SPEAKER_00: An eagle.
-[00:08:28] SPEAKER_00: Again, I'm thinking on my feet, goodness.
-[00:08:31] SPEAKER_00: I suppose they're also independent.
-[00:08:32] SPEAKER_00: I'll put that one down again.
-[00:08:39] SPEAKER_00: They're good at golf.
-[00:08:41] SPEAKER_00: Independent, right?
-[00:08:43] SPEAKER_00: Did you say they're good at golf?
-[00:08:44] SPEAKER_00: Yeah.
-[00:08:47] SPEAKER_00: I'm not good at golf.
-[00:08:48] SPEAKER_00: I'll say they're quite free-spirited.
-[00:08:51] SPEAKER_00: Flying around everywhere.
-[00:08:55] SPEAKER_00: Doing their own thing.
-[00:09:01] SPEAKER_00: And birds of prey, aren't they?
-[00:09:05] SPEAKER_00: Oh dear.
-[00:09:06] SPEAKER_00: Intrepid.
-[00:09:08] SPEAKER_00: Intrepid.
-[00:09:13] SPEAKER_00: There we go.
-[00:09:14] SPEAKER_00: I hope that pen's going to be okay.
+[00:07:45] SPEAKER_01: Hopefully that'll stay on.
+[00:07:46] SPEAKER_01: Two-handed worship.
+[00:07:54] SPEAKER_01: Again, this is off the top of my head.
+[00:07:55] SPEAKER_01: I was going to do a big cat, too.
+[00:08:01] SPEAKER_01: Oh dear, it doesn't look like what I want it to be.
+[00:08:08] SPEAKER_01: It's not a vampire bat, honestly.
+[00:08:11] SPEAKER_01: And where there's a body behind.
+[00:08:17] SPEAKER_01: That's my dreadful, that's the worst.
+[00:08:19] SPEAKER_01: Yeah, it's meant to be an eagle.
+[00:08:21] SPEAKER_01: You can tell it's a flying animal.
+[00:08:25] SPEAKER_01: Could have been a seagull, I never thought of a seagull.
+[00:08:28] SPEAKER_01: An eagle.
+[00:08:28] SPEAKER_01: Again, I'm thinking on my feet, goodness.
+[00:08:31] SPEAKER_01: I suppose they're also independent.
+[00:08:32] SPEAKER_01: I'll put that one down again.
+[00:08:39] SPEAKER_01: They're good at golf.
+[00:08:41] SPEAKER_01: Independent, right?
+[00:08:43] SPEAKER_01: Did you say they're good at golf?
+[00:08:44] SPEAKER_01: Yeah.
+[00:08:47] SPEAKER_01: I'm not good at golf.
+[00:08:48] SPEAKER_01: I'll say they're quite free-spirited.
+[00:08:51] SPEAKER_01: Flying around everywhere.
+[00:08:55] SPEAKER_01: Doing their own thing.
+[00:09:01] SPEAKER_01: And birds of prey, aren't they?
+[00:09:05] SPEAKER_01: Oh dear.
+[00:09:06] SPEAKER_01: Intrepid.
+[00:09:08] SPEAKER_01: Intrepid.
+[00:09:13] SPEAKER_01: There we go.
+[00:09:14] SPEAKER_01: I hope that pen's going to be okay.
 [00:09:25] SPEAKER_00: Finance-wise, we've got a selling price at 25 euros.
 [00:09:30] SPEAKER_00: Which I don't actually know what that is in pounds at all.
 [00:09:34] SPEAKER_00: Any ideas?
@@ -137,18 +137,18 @@
 [00:09:40] SPEAKER_02: Yeah, same like that.
 [00:09:43] SPEAKER_02: Yeah, about £17.
 [00:09:45] SPEAKER_02: £17.
-[00:09:48] SPEAKER_00: Should we be making notes of this?
-[00:09:49] SPEAKER_00: We can just refer to this later, can't we?
-[00:09:50] SPEAKER_00: I think so.
+[00:09:48] SPEAKER_01: Should we be making notes of this?
+[00:09:49] SPEAKER_01: We can just refer to this later, can't we?
+[00:09:50] SPEAKER_01: I think so.
 [00:09:51] SPEAKER_00: I think I'd be able to put it up.
 [00:09:53] SPEAKER_02: Having said that though, if you want to get one of those,
 [00:09:57] SPEAKER_02: the ones on the market at the moment,
 [00:09:59] SPEAKER_02: they're about £20 anyway.
 [00:10:03] SPEAKER_02: Right.
 [00:10:03] SPEAKER_02: Yeah, we have spy one.
-[00:10:07] SPEAKER_00: So I suppose later it depends if we want to undercut the price
-[00:10:10] SPEAKER_00: or is it going to make our product look a cheapy-chefy option?
-[00:10:13] SPEAKER_00: Yeah.
+[00:10:07] SPEAKER_01: So I suppose later it depends if we want to undercut the price
+[00:10:10] SPEAKER_01: or is it going to make our product look a cheapy-chefy option?
+[00:10:13] SPEAKER_01: Yeah.
 [00:10:14] SPEAKER_00: Production costs at 12.50.
 [00:10:17] SPEAKER_00: So...
 [00:10:17] SPEAKER_03: Pretty huge margin.
@@ -158,14 +158,14 @@
 [00:10:29] SPEAKER_00: In our first year?
 [00:10:31] SPEAKER_00: Yes.
 [00:10:31] SPEAKER_00: Yeah.
-[00:10:37] SPEAKER_00: You've got Market Range International
-[00:10:39] SPEAKER_00: and you did say earlier it's got to be accessible
-[00:10:42] SPEAKER_00: and usable by all age groups.
-[00:10:45] SPEAKER_00: We're not focusing on business market,
-[00:10:48] SPEAKER_00: any particular thing.
-[00:10:49] SPEAKER_00: It's everyone, user-friendly to everyone.
-[00:10:51] SPEAKER_00: Okay.
-[00:10:53] SPEAKER_00: Big target group.
+[00:10:37] SPEAKER_01: You've got Market Range International
+[00:10:39] SPEAKER_01: and you did say earlier it's got to be accessible
+[00:10:42] SPEAKER_01: and usable by all age groups.
+[00:10:45] SPEAKER_01: We're not focusing on business market,
+[00:10:48] SPEAKER_01: any particular thing.
+[00:10:49] SPEAKER_01: It's everyone, user-friendly to everyone.
+[00:10:51] SPEAKER_01: Okay.
+[00:10:53] SPEAKER_01: Big target group.
 [00:10:55] SPEAKER_00: I don't think it's a case of worrying about
 [00:10:59] SPEAKER_00: different languages and things like that.
 [00:11:02] SPEAKER_00: Making that key point.
@@ -191,17 +191,17 @@
 [00:11:49] SPEAKER_03: You wanted to include everything into one, like...
 [00:11:51] SPEAKER_03: Yeah.
 [00:11:52] SPEAKER_03: Okay.
-[00:11:52] SPEAKER_00: My experience has only been given the remote control
-[00:11:55] SPEAKER_00: with the object I buy.
-[00:11:57] SPEAKER_00: Not doing any tampering with it and programming.
-[00:11:59] SPEAKER_00: Using it to program TV videos and things.
-[00:12:01] SPEAKER_00: But basically on off volume, up and down.
-[00:12:05] SPEAKER_00: Channel one to that basic function.
-[00:12:07] SPEAKER_00: I don't think I could go any further with it than that.
-[00:12:11] SPEAKER_00: So I suppose it's got to be something usable
-[00:12:13] SPEAKER_00: by someone like me as well.
-[00:12:15] SPEAKER_00: Yeah.
-[00:12:15] SPEAKER_00: The main...
+[00:11:52] SPEAKER_01: My experience has only been given the remote control
+[00:11:55] SPEAKER_01: with the object I buy.
+[00:11:57] SPEAKER_01: Not doing any tampering with it and programming.
+[00:11:59] SPEAKER_01: Using it to program TV videos and things.
+[00:12:01] SPEAKER_01: But basically on off volume, up and down.
+[00:12:05] SPEAKER_01: Channel one to that basic function.
+[00:12:07] SPEAKER_01: I don't think I could go any further with it than that.
+[00:12:11] SPEAKER_01: So I suppose it's got to be something usable
+[00:12:13] SPEAKER_01: by someone like me as well.
+[00:12:15] SPEAKER_01: Yeah.
+[00:12:15] SPEAKER_01: The main...
 [00:12:15] SPEAKER_00: That's the main stuff anyway.
 [00:12:17] SPEAKER_00: I mean...
 [00:12:18] SPEAKER_00: And you don't want to...
@@ -211,8 +211,8 @@
 [00:12:25] SPEAKER_00: with tiny little words saying what they all do
 [00:12:27] SPEAKER_00: and just sitting there searching
 [00:12:29] SPEAKER_00: for the tele-text button or something like that.
-[00:12:31] SPEAKER_00: And symbols that you don't necessarily understand.
-[00:12:33] SPEAKER_00: Symbols you're meant to understand that you don't.
+[00:12:31] SPEAKER_01: And symbols that you don't necessarily understand.
+[00:12:33] SPEAKER_01: Symbols you're meant to understand that you don't.
 [00:12:38] SPEAKER_00: When you've got the main things on the front of it
 [00:12:41] SPEAKER_00: and a section opens up or something
 [00:12:44] SPEAKER_00: to the other functions when you can do sound
@@ -222,14 +222,14 @@
 [00:12:53] SPEAKER_00: When you pick it up,
 [00:12:54] SPEAKER_00: it doesn't make it really complicated to look at.
 [00:12:56] SPEAKER_00: It's obvious what you're doing.
-[00:12:59] SPEAKER_00: Actually that just raises a point.
-[00:13:01] SPEAKER_00: I wonder what our design people think.
-[00:13:03] SPEAKER_00: But you know on a mobile phone
-[00:13:04] SPEAKER_00: you can press a key and it gives you a menu.
-[00:13:07] SPEAKER_00: It's got a menu display.
-[00:13:08] SPEAKER_00: I wonder if incorporating that into the design
-[00:13:10] SPEAKER_00: of a remote control might be useful.
-[00:13:12] SPEAKER_00: So you've got a little LCD display.
+[00:12:59] SPEAKER_01: Actually that just raises a point.
+[00:13:01] SPEAKER_01: I wonder what our design people think.
+[00:13:03] SPEAKER_01: But you know on a mobile phone
+[00:13:04] SPEAKER_01: you can press a key and it gives you a menu.
+[00:13:07] SPEAKER_01: It's got a menu display.
+[00:13:08] SPEAKER_01: I wonder if incorporating that into the design
+[00:13:10] SPEAKER_01: of a remote control might be useful.
+[00:13:12] SPEAKER_01: So you've got a little LCD display.
 [00:13:14] SPEAKER_03: I was thinking on the same lines.
 [00:13:16] SPEAKER_03: Instead of having too many buttons
 [00:13:18] SPEAKER_03: and make it complicated for the user,
@@ -246,19 +246,19 @@
 [00:13:37] SPEAKER_00: My grandad can answer his mobile phone.
 [00:13:39] SPEAKER_00: But he couldn't even dream of texting
 [00:13:42] SPEAKER_00: or something like that.
-[00:13:43] SPEAKER_00: Can he program his remote control
-[00:13:45] SPEAKER_00: or is he basic with that too?
+[00:13:43] SPEAKER_01: Can he program his remote control
+[00:13:45] SPEAKER_01: or is he basic with that too?
 [00:13:48] SPEAKER_00: I don't think they taped him.
 [00:13:50] SPEAKER_02: My grandad is actually better than me
 [00:13:51] SPEAKER_02: using tele-text.
 [00:13:53] SPEAKER_02: Right.
-[00:13:54] SPEAKER_00: So that's the problem regardless
-[00:13:55] SPEAKER_00: of any design modifications you come up with.
-[00:13:58] SPEAKER_00: Yeah.
-[00:13:59] SPEAKER_00: That's going to be a problem anyway
-[00:14:00] SPEAKER_00: with the older generation perhaps.
-[00:14:02] SPEAKER_00: And that's another issue.
-[00:14:03] SPEAKER_00: Have you tackled that?
+[00:13:54] SPEAKER_01: So that's the problem regardless
+[00:13:55] SPEAKER_01: of any design modifications you come up with.
+[00:13:58] SPEAKER_01: Yeah.
+[00:13:59] SPEAKER_01: That's going to be a problem anyway
+[00:14:00] SPEAKER_01: with the older generation perhaps.
+[00:14:02] SPEAKER_01: And that's another issue.
+[00:14:03] SPEAKER_01: Have you tackled that?
 [00:14:04] SPEAKER_02: Well, it just needs to be,
 [00:14:05] SPEAKER_02: as long as it's sort of self-intuitive
 [00:14:07] SPEAKER_02: and you can work out
@@ -286,15 +286,15 @@
 [00:14:53] SPEAKER_02: you could get.
 [00:14:53] SPEAKER_02: You'd have to sort of
 [00:14:55] SPEAKER_02: keep it down to black and white LCD.
-[00:14:58] SPEAKER_00: Is it possible that for the older generation
-[00:15:00] SPEAKER_00: you could have like an extra button
-[00:15:02] SPEAKER_00: that you press for large print
-[00:15:03] SPEAKER_00: like you do in large print books?
-[00:15:05] SPEAKER_00: Obviously it displays less on the screen.
-[00:15:07] SPEAKER_00: It displays less on the screen
-[00:15:09] SPEAKER_00: but as long as they can read it
-[00:15:10] SPEAKER_00: that's the main thing.
-[00:15:12] SPEAKER_00: Yeah.
+[00:14:58] SPEAKER_01: Is it possible that for the older generation
+[00:15:00] SPEAKER_01: you could have like an extra button
+[00:15:02] SPEAKER_01: that you press for large print
+[00:15:03] SPEAKER_01: like you do in large print books?
+[00:15:05] SPEAKER_01: Obviously it displays less on the screen.
+[00:15:07] SPEAKER_01: It displays less on the screen
+[00:15:09] SPEAKER_01: but as long as they can read it
+[00:15:10] SPEAKER_01: that's the main thing.
+[00:15:12] SPEAKER_01: Yeah.
 [00:15:13] SPEAKER_00: Or Warbank kind of a dual function
 [00:15:17] SPEAKER_00: in that you've got the basic buttons
 [00:15:19] SPEAKER_00: just for your play, volume,
@@ -304,24 +304,24 @@
 [00:15:29] SPEAKER_00: obvious symbols
 [00:15:30] SPEAKER_00: and that's where you control recording
 [00:15:33] SPEAKER_00: and things like that.
-[00:15:35] SPEAKER_00: The other thing is just
-[00:15:36] SPEAKER_00: tacking into mobile phone design features again
-[00:15:39] SPEAKER_00: you could have a flip top remote control
-[00:15:41] SPEAKER_00: so that when you flip over the top
-[00:15:43] SPEAKER_00: your screen is, you can have a bigger screen
-[00:15:45] SPEAKER_00: in the flip over.
+[00:15:35] SPEAKER_01: The other thing is just
+[00:15:36] SPEAKER_01: tacking into mobile phone design features again
+[00:15:39] SPEAKER_01: you could have a flip top remote control
+[00:15:41] SPEAKER_01: so that when you flip over the top
+[00:15:43] SPEAKER_01: your screen is, you can have a bigger screen
+[00:15:45] SPEAKER_01: in the flip over.
 [00:15:48] SPEAKER_00: I think that's a cost thing.
 [00:15:49] SPEAKER_00: I don't know how much we're going to know about it.
 [00:15:52] SPEAKER_03: It might save a bit of space
 [00:15:54] SPEAKER_03: instead of looking bulky it might look small.
 [00:15:57] SPEAKER_03: But it might have cost implications.
-[00:15:59] SPEAKER_00: And there's no reason we need to make it look
-[00:16:01] SPEAKER_00: as fashionable and stylish as a mobile phone
-[00:16:03] SPEAKER_00: it can still be lightweight plastic.
-[00:16:05] SPEAKER_00: You know, something that's easily moulded
-[00:16:07] SPEAKER_00: and produced.
-[00:16:09] SPEAKER_00: Sorry I'm treading on your territory guys.
-[00:16:12] SPEAKER_00: Right.
+[00:15:59] SPEAKER_01: And there's no reason we need to make it look
+[00:16:01] SPEAKER_01: as fashionable and stylish as a mobile phone
+[00:16:03] SPEAKER_01: it can still be lightweight plastic.
+[00:16:05] SPEAKER_01: You know, something that's easily moulded
+[00:16:07] SPEAKER_01: and produced.
+[00:16:09] SPEAKER_01: Sorry I'm treading on your territory guys.
+[00:16:12] SPEAKER_01: Right.
 [00:16:13] SPEAKER_00: Right, okay we've got half an hour
 [00:16:15] SPEAKER_00: for the next meeting
 [00:16:16] SPEAKER_00: so we're all going to go off
@@ -342,12 +342,12 @@
 [00:16:48] SPEAKER_02: I mean you don't
 [00:16:50] SPEAKER_02: you can still have plastic
 [00:16:52] SPEAKER_02: and it looks quite good.
-[00:16:54] SPEAKER_00: Yeah, I mean it doesn't have to be
-[00:16:56] SPEAKER_00: that was my main point
-[00:16:58] SPEAKER_00: we do have to use metal
-[00:16:59] SPEAKER_00: I don't know if using plastic
-[00:17:00] SPEAKER_00: does make it cheaper
-[00:17:01] SPEAKER_00: I presume it would.
+[00:16:54] SPEAKER_01: Yeah, I mean it doesn't have to be
+[00:16:56] SPEAKER_01: that was my main point
+[00:16:58] SPEAKER_01: we do have to use metal
+[00:16:59] SPEAKER_01: I don't know if using plastic
+[00:17:00] SPEAKER_01: does make it cheaper
+[00:17:01] SPEAKER_01: I presume it would.
 [00:17:02] SPEAKER_00: I mean the sky remote controls
 [00:17:06] SPEAKER_00: they're kind of moulded
 [00:17:07] SPEAKER_00: and look a bit different
@@ -360,5 +360,5 @@
 [00:17:20] SPEAKER_00: So let's break it up there.
 [00:17:22] SPEAKER_00: Okay.
 [00:17:23] SPEAKER_00: So see you in half an hour.
-[00:17:26] SPEAKER_00: Do we go back to our room?
-[00:17:27] SPEAKER_00: Yeah.
+[00:17:26] SPEAKER_01: Do we go back to our room?
+[00:17:27] SPEAKER_01: Yeah.

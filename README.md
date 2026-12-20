@@ -53,6 +53,16 @@ Only Taqwa downloads from AMI (see `docs/WHO_DOWNLOADS_WHAT.md`):
 
 AMI Manual Annotations are distributed as an NXT archive. Converting them to per-recording reference text is not implemented yet, so do not report WER/DER against a reference until that is done.
 
+## Pipeline Status
+
+| Stage | Folder | Output | Status |
+|---|---|---|---|
+| Speech-to-text | `Taqwa/` | `shared/stage1_transcripts/` | done for the 20 recordings |
+| Speaker diarization | `Farha/` | `shared/stage2_diarization/` | done for the 20 recordings (segment-level, see `Farha/README.md` for limitations) |
+| Text preprocessing | `Malak/` | to be agreed | not started |
+| Summarization, decisions, action items | `Manna/` `Hend/` `Fatma/` | to be agreed | not started |
+| Integration | `Dina/` | - | not started |
+
 ## Quick Start (Windows, from the repository root)
 
 ```powershell

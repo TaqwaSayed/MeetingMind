@@ -82,7 +82,7 @@
 [00:08:57] SPEAKER_02: If we're going to have a speech recognition,
 [00:08:59] SPEAKER_02: we'd have to probably get an advanced one, I guess.
 [00:09:02] SPEAKER_02: But I don't know.
-[00:09:04] SPEAKER_01: But are we going?
+[00:09:04] SPEAKER_03: But are we going?
 [00:09:06] SPEAKER_02: That's the last decision for us.
 [00:09:10] SPEAKER_01: So we're able to make that decision now,
 [00:09:13] SPEAKER_01: in the sense that this is the point at which
@@ -298,7 +298,7 @@
 [00:17:42] SPEAKER_01: but that wouldn't necessarily preclude.
 [00:17:45] SPEAKER_01: The one thing that you can often do
 [00:17:46] SPEAKER_01: with products is you can
-[00:17:49] SPEAKER_01: make
+[00:17:49] SPEAKER_03: make
 [00:17:50] SPEAKER_01: small modifications. You have your basic
 [00:17:52] SPEAKER_01: model which you would sell at
 [00:17:54] SPEAKER_01: whatever and then you could have
@@ -322,7 +322,7 @@
 [00:18:30] SPEAKER_01: segments.
 [00:18:34] SPEAKER_01: So what are we deciding
 [00:18:36] SPEAKER_01: to do
-[00:18:37] SPEAKER_01: here?
+[00:18:37] SPEAKER_03: here?
 [00:18:39] SPEAKER_00: I think because there's already
 [00:18:41] SPEAKER_00: very good voice recognition
 [00:18:43] SPEAKER_00: technology out there
@@ -416,7 +416,7 @@
 [00:21:41] SPEAKER_01: limited number of buttons
 [00:21:44] SPEAKER_01: because there were 16 buttons
 [00:21:45] SPEAKER_01: wasn't it?
-[00:21:47] SPEAKER_02: That's all I had to see for that.
+[00:21:47] SPEAKER_00: That's all I had to see for that.
 [00:21:59] SPEAKER_00: So what was the decision on the
 [00:22:01] SPEAKER_00: design of the volume button?
 [00:22:04] SPEAKER_02: Go through the design of all the buttons at the moment
@@ -439,7 +439,7 @@
 [00:22:59] SPEAKER_03: consumer goods at the moment.
 [00:23:02] SPEAKER_03: So we've had people in Paris and Milan
 [00:23:03] SPEAKER_03: watching the fashion trends.
-[00:23:07] SPEAKER_01: You know better yourself.
+[00:23:07] SPEAKER_03: You know better yourself.
 [00:23:11] SPEAKER_03: So just to summarise
 [00:23:13] SPEAKER_03: the most important things
 [00:23:14] SPEAKER_03: which came out of the remote control market investigation
@@ -769,7 +769,7 @@
 [00:34:21] SPEAKER_01: we're meant to be
 [00:34:22] SPEAKER_01: we're meant to be finishing this
 [00:34:24] SPEAKER_01: meeting in about a minute or so
-[00:34:26] SPEAKER_02: we're going for a single curve
+[00:34:26] SPEAKER_00: we're going for a single curve
 [00:34:28] SPEAKER_00: just to compromise
 [00:34:30] SPEAKER_01: okay, curved or double curved so it's
 [00:34:32] SPEAKER_01: a single curve

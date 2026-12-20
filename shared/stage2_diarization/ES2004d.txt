@@ -97,134 +97,134 @@
 [00:07:28] SPEAKER_02: I think this was a good shoot.
 [00:07:32] SPEAKER_00: It's quite similar to what it was before though.
 [00:07:34] SPEAKER_00: Okay.
-[00:07:35] SPEAKER_00: This stage of the evaluation is really for us as a team
-[00:07:39] SPEAKER_00: to evaluate if we have now got a product specification
-[00:07:43] SPEAKER_00: and prototype design that meets the criteria
-[00:07:46] SPEAKER_00: that we got from our market research.
-[00:07:49] SPEAKER_00: So this is the first stage of the evaluation.
-[00:07:52] SPEAKER_00: Now, the collection of the criteria,
-[00:07:54] SPEAKER_00: as we saw in our previous meeting,
-[00:07:55] SPEAKER_00: was based on the user requirements and trends
-[00:07:57] SPEAKER_00: found in the marketing reports
-[00:07:59] SPEAKER_00: and marketing strategy of our company.
-[00:08:01] SPEAKER_00: So it's what we've discussed in the last meeting.
-[00:08:03] SPEAKER_00: Are we actually meeting those trends and requirements?
-[00:08:08] SPEAKER_00: Now, the findings that we came up with
-[00:08:09] SPEAKER_00: just to recap are here.
-[00:08:11] SPEAKER_00: The criteria that we want in this remote control
-[00:08:13] SPEAKER_00: are a fancy look and feel,
-[00:08:16] SPEAKER_00: technological innovation.
-[00:08:18] SPEAKER_00: It should be easy to use.
-[00:08:19] SPEAKER_00: It should incorporate current fashion trends
-[00:08:21] SPEAKER_00: and those, the two main ones,
-[00:08:23] SPEAKER_00: they were the spongy texture
-[00:08:24] SPEAKER_00: and the fruit and vegetable strong design colors.
-[00:08:28] SPEAKER_00: The design should minimize RSI
-[00:08:30] SPEAKER_00: and be easy to locate.
-[00:08:32] SPEAKER_00: And we were still a slightly ambivalent
-[00:08:35] SPEAKER_00: as to whether to use voice recognition there,
-[00:08:37] SPEAKER_00: though that did seem to be the favored strategy,
-[00:08:39] SPEAKER_00: but there was also on the sideline
-[00:08:41] SPEAKER_00: the thought of maybe having a beeper function.
-[00:08:45] SPEAKER_00: Okay, so we can come back to that slide
-[00:08:47] SPEAKER_00: if you don't have a note of those.
-[00:08:48] SPEAKER_00: I'll just show you how we're going to evaluate
-[00:08:51] SPEAKER_00: our own feedback to this, to what we have so far.
-[00:08:54] SPEAKER_00: We're going to use a seven-point scale
-[00:08:56] SPEAKER_00: where one is true and seven is false.
-[00:08:58] SPEAKER_00: We'll look at each of those criteria
-[00:09:00] SPEAKER_00: that I've just mentioned, I'll call that slide back up,
-[00:09:03] SPEAKER_00: and I will just do a preliminary rating
-[00:09:05] SPEAKER_00: of all those criteria on the white board here.
-[00:09:08] SPEAKER_00: Is that seem clear, any questions there?
-[00:09:11] SPEAKER_00: So we're going to look at these criteria.
+[00:07:35] SPEAKER_03: This stage of the evaluation is really for us as a team
+[00:07:39] SPEAKER_03: to evaluate if we have now got a product specification
+[00:07:43] SPEAKER_03: and prototype design that meets the criteria
+[00:07:46] SPEAKER_03: that we got from our market research.
+[00:07:49] SPEAKER_03: So this is the first stage of the evaluation.
+[00:07:52] SPEAKER_03: Now, the collection of the criteria,
+[00:07:54] SPEAKER_03: as we saw in our previous meeting,
+[00:07:55] SPEAKER_03: was based on the user requirements and trends
+[00:07:57] SPEAKER_03: found in the marketing reports
+[00:07:59] SPEAKER_03: and marketing strategy of our company.
+[00:08:01] SPEAKER_03: So it's what we've discussed in the last meeting.
+[00:08:03] SPEAKER_03: Are we actually meeting those trends and requirements?
+[00:08:08] SPEAKER_03: Now, the findings that we came up with
+[00:08:09] SPEAKER_03: just to recap are here.
+[00:08:11] SPEAKER_03: The criteria that we want in this remote control
+[00:08:13] SPEAKER_03: are a fancy look and feel,
+[00:08:16] SPEAKER_03: technological innovation.
+[00:08:18] SPEAKER_03: It should be easy to use.
+[00:08:19] SPEAKER_03: It should incorporate current fashion trends
+[00:08:21] SPEAKER_03: and those, the two main ones,
+[00:08:23] SPEAKER_03: they were the spongy texture
+[00:08:24] SPEAKER_03: and the fruit and vegetable strong design colors.
+[00:08:28] SPEAKER_03: The design should minimize RSI
+[00:08:30] SPEAKER_03: and be easy to locate.
+[00:08:32] SPEAKER_03: And we were still a slightly ambivalent
+[00:08:35] SPEAKER_03: as to whether to use voice recognition there,
+[00:08:37] SPEAKER_03: though that did seem to be the favored strategy,
+[00:08:39] SPEAKER_03: but there was also on the sideline
+[00:08:41] SPEAKER_03: the thought of maybe having a beeper function.
+[00:08:45] SPEAKER_03: Okay, so we can come back to that slide
+[00:08:47] SPEAKER_03: if you don't have a note of those.
+[00:08:48] SPEAKER_03: I'll just show you how we're going to evaluate
+[00:08:51] SPEAKER_03: our own feedback to this, to what we have so far.
+[00:08:54] SPEAKER_03: We're going to use a seven-point scale
+[00:08:56] SPEAKER_03: where one is true and seven is false.
+[00:08:58] SPEAKER_03: We'll look at each of those criteria
+[00:09:00] SPEAKER_03: that I've just mentioned, I'll call that slide back up,
+[00:09:03] SPEAKER_03: and I will just do a preliminary rating
+[00:09:05] SPEAKER_03: of all those criteria on the white board here.
+[00:09:08] SPEAKER_03: Is that seem clear, any questions there?
+[00:09:11] SPEAKER_03: So we're going to look at these criteria.
 [00:09:13] SPEAKER_02: Is it everybody's going to evaluate or just the model?
-[00:09:15] SPEAKER_00: Yes, we're going to come to,
-[00:09:17] SPEAKER_00: we'll discuss each one and we'll come to
-[00:09:19] SPEAKER_00: our consensus rating between one and seven.
-[00:09:22] SPEAKER_00: One is true, seven is false.
-[00:09:29] SPEAKER_00: So I won't write all of that out again.
-[00:09:30] SPEAKER_00: It will just be criteria one, two, three, four, five, six,
-[00:09:33] SPEAKER_00: or A, B, C, D, E, F
-[00:09:35] SPEAKER_00: to confuse it with the number rating.
-[00:09:37] SPEAKER_00: B, C, D, E, F.
-[00:09:40] SPEAKER_00: This is where I realise how tiny I actually am.
+[00:09:15] SPEAKER_03: Yes, we're going to come to,
+[00:09:17] SPEAKER_03: we'll discuss each one and we'll come to
+[00:09:19] SPEAKER_03: our consensus rating between one and seven.
+[00:09:22] SPEAKER_03: One is true, seven is false.
+[00:09:29] SPEAKER_03: So I won't write all of that out again.
+[00:09:30] SPEAKER_03: It will just be criteria one, two, three, four, five, six,
+[00:09:33] SPEAKER_03: or A, B, C, D, E, F
+[00:09:35] SPEAKER_03: to confuse it with the number rating.
+[00:09:37] SPEAKER_03: B, C, D, E, F.
+[00:09:40] SPEAKER_03: This is where I realise how tiny I actually am.
 [00:09:44] SPEAKER_00: Just right, Molly.
-[00:09:47] SPEAKER_00: Criteria and rating.
-[00:09:55] SPEAKER_00: Actually, it might be an idea
-[00:09:56] SPEAKER_00: if we each did give our own individual rating
-[00:09:58] SPEAKER_00: and we could take an average at the end.
-[00:10:00] SPEAKER_00: How about that?
-[00:10:00] SPEAKER_00: So I'll just separate the ratings by your bleaks
-[00:10:04] SPEAKER_00: and if we go one, two, three, four,
-[00:10:06] SPEAKER_00: we know who's here.
-[00:10:18] SPEAKER_00: Criteria A, the fancy look and feel.
-[00:10:21] SPEAKER_00: How do we feel about this prototype model
-[00:10:24] SPEAKER_00: relating to, it is a fancy look and feel.
-[00:10:26] SPEAKER_00: One is true, seven is false.
-[00:10:28] SPEAKER_00: My own rating for that would be a two.
-[00:10:32] SPEAKER_00: One is true and seven is false.
+[00:09:47] SPEAKER_03: Criteria and rating.
+[00:09:55] SPEAKER_03: Actually, it might be an idea
+[00:09:56] SPEAKER_03: if we each did give our own individual rating
+[00:09:58] SPEAKER_03: and we could take an average at the end.
+[00:10:00] SPEAKER_03: How about that?
+[00:10:00] SPEAKER_03: So I'll just separate the ratings by your bleaks
+[00:10:04] SPEAKER_03: and if we go one, two, three, four,
+[00:10:06] SPEAKER_03: we know who's here.
+[00:10:18] SPEAKER_03: Criteria A, the fancy look and feel.
+[00:10:21] SPEAKER_03: How do we feel about this prototype model
+[00:10:24] SPEAKER_03: relating to, it is a fancy look and feel.
+[00:10:26] SPEAKER_03: One is true, seven is false.
+[00:10:28] SPEAKER_03: My own rating for that would be a two.
+[00:10:32] SPEAKER_03: One is true and seven is false.
 [00:10:39] SPEAKER_01: Yeah, I'd probably put it
 [00:10:42] SPEAKER_01: two, yeah, two or three.
 [00:10:45] SPEAKER_01: No, three, three.
 [00:10:46] SPEAKER_02: Okay, I would say four.
-[00:10:54] SPEAKER_00: Okay, adding those up.
-[00:10:56] SPEAKER_00: We've got six and a five, 11,
-[00:10:58] SPEAKER_00: divided by four is what?
-[00:11:02] SPEAKER_00: Two and three quarters for that?
-[00:11:03] SPEAKER_00: Yeah.
+[00:10:54] SPEAKER_03: Okay, adding those up.
+[00:10:56] SPEAKER_03: We've got six and a five, 11,
+[00:10:58] SPEAKER_03: divided by four is what?
+[00:11:02] SPEAKER_03: Two and three quarters for that?
+[00:11:03] SPEAKER_03: Yeah.
 [00:11:05] SPEAKER_03: Two and three quarters?
 [00:11:07] SPEAKER_02: I think so.
 [00:11:08] SPEAKER_02: Yeah.
-[00:11:11] SPEAKER_00: 2.75, there we go.
-[00:11:14] SPEAKER_00: Okay, criteria B, criteria on B.
-[00:11:17] SPEAKER_00: Technologically innovative.
-[00:11:20] SPEAKER_00: I would give that a three.
+[00:11:11] SPEAKER_03: 2.75, there we go.
+[00:11:14] SPEAKER_03: Okay, criteria B, criteria on B.
+[00:11:17] SPEAKER_03: Technologically innovative.
+[00:11:20] SPEAKER_03: I would give that a three.
 [00:11:26] SPEAKER_01: I'd give it a one.
-[00:11:27] SPEAKER_00: Okay, not that you're biased.
+[00:11:27] SPEAKER_03: Okay, not that you're biased.
 [00:11:30] SPEAKER_01: No, no, not at all.
-[00:11:32] SPEAKER_00: A two.
+[00:11:32] SPEAKER_03: A two.
 [00:11:38] SPEAKER_02: Oh, sorry, I got it wrong.
 [00:11:40] SPEAKER_02: The first one reading, I'm sorry.
 [00:11:42] SPEAKER_02: Can you just make it two?
 [00:11:45] SPEAKER_02: The average?
 [00:11:46] SPEAKER_02: Yeah, I just thought it out.
-[00:11:47] SPEAKER_00: You want your rating to be a two?
-[00:11:49] SPEAKER_00: Is that what you're saying?
+[00:11:47] SPEAKER_03: You want your rating to be a two?
+[00:11:49] SPEAKER_03: Is that what you're saying?
 [00:11:51] SPEAKER_02: Yeah, I just got it.
-[00:11:54] SPEAKER_00: So I'll work out the average for that again at the end.
-[00:11:56] SPEAKER_00: It's a very slightly altered.
-[00:11:59] SPEAKER_00: Okay, we're just waiting for your rating.
+[00:11:54] SPEAKER_03: So I'll work out the average for that again at the end.
+[00:11:56] SPEAKER_03: It's a very slightly altered.
+[00:11:59] SPEAKER_03: Okay, we're just waiting for your rating.
 [00:12:01] SPEAKER_00: 2.5 for that one.
-[00:12:02] SPEAKER_00: 2.5, okay.
-[00:12:07] SPEAKER_00: Using one decimal place.
-[00:12:09] SPEAKER_00: So you're rating for this one part?
-[00:12:13] SPEAKER_00: Okay, so that is eight.
-[00:12:17] SPEAKER_00: So that brings it down to two.
-[00:12:18] SPEAKER_00: Two.
-[00:12:23] SPEAKER_00: Easy to use,
-[00:12:25] SPEAKER_00: based on what you've said there,
-[00:12:27] SPEAKER_00: I would say one.
-[00:12:28] SPEAKER_00: Two.
+[00:12:02] SPEAKER_03: 2.5, okay.
+[00:12:07] SPEAKER_03: Using one decimal place.
+[00:12:09] SPEAKER_03: So you're rating for this one part?
+[00:12:13] SPEAKER_03: Okay, so that is eight.
+[00:12:17] SPEAKER_03: So that brings it down to two.
+[00:12:18] SPEAKER_03: Two.
+[00:12:23] SPEAKER_03: Easy to use,
+[00:12:25] SPEAKER_03: based on what you've said there,
+[00:12:27] SPEAKER_03: I would say one.
+[00:12:28] SPEAKER_03: Two.
 [00:12:38] SPEAKER_00: I would say a two.
-[00:12:46] SPEAKER_00: I should have said a two to make the arithmetic.
-[00:12:50] SPEAKER_00: We'll just put almost two
-[00:12:52] SPEAKER_00: because I'm not going to get into silly decimal places.
-[00:12:54] SPEAKER_00: Okay, okay.
-[00:12:55] SPEAKER_00: We want to really bring it down.
-[00:12:57] SPEAKER_00: We can do later.
-[00:13:00] SPEAKER_00: Now we are looking at
-[00:13:02] SPEAKER_00: it incorporates current fashion trends,
-[00:13:04] SPEAKER_00: and that's particularly in relation
-[00:13:06] SPEAKER_00: to our market research findings
-[00:13:07] SPEAKER_00: about the spongy texture
-[00:13:09] SPEAKER_00: to the exterior
-[00:13:10] SPEAKER_00: and the fruit and vegetable design colour.
-[00:13:13] SPEAKER_00: Yeah.
-[00:13:14] SPEAKER_00: So I'm just thinking, before I give it my rating,
-[00:13:18] SPEAKER_00: you were limited in the use of materials
-[00:13:19] SPEAKER_00: for your prototype here.
-[00:13:21] SPEAKER_00: Is this actually going to be the colours that you choose?
+[00:12:46] SPEAKER_03: I should have said a two to make the arithmetic.
+[00:12:50] SPEAKER_03: We'll just put almost two
+[00:12:52] SPEAKER_03: because I'm not going to get into silly decimal places.
+[00:12:54] SPEAKER_03: Okay, okay.
+[00:12:55] SPEAKER_03: We want to really bring it down.
+[00:12:57] SPEAKER_03: We can do later.
+[00:13:00] SPEAKER_03: Now we are looking at
+[00:13:02] SPEAKER_03: it incorporates current fashion trends,
+[00:13:04] SPEAKER_03: and that's particularly in relation
+[00:13:06] SPEAKER_03: to our market research findings
+[00:13:07] SPEAKER_03: about the spongy texture
+[00:13:09] SPEAKER_03: to the exterior
+[00:13:10] SPEAKER_03: and the fruit and vegetable design colour.
+[00:13:13] SPEAKER_03: Yeah.
+[00:13:14] SPEAKER_03: So I'm just thinking, before I give it my rating,
+[00:13:18] SPEAKER_03: you were limited in the use of materials
+[00:13:19] SPEAKER_03: for your prototype here.
+[00:13:21] SPEAKER_03: Is this actually going to be the colours that you choose?
 [00:13:23] SPEAKER_01: No, the base colour was
 [00:13:25] SPEAKER_01: white or blue.
 [00:13:28] SPEAKER_01: Or light blue.
@@ -234,30 +234,30 @@
 [00:13:35] SPEAKER_01: basically any one of a number of colours
 [00:13:38] SPEAKER_01: that it's full custom made.
 [00:13:40] SPEAKER_01: So you couldn't get any strong fruit and vegetable colours
-[00:13:41] SPEAKER_00: and that's what we're intending to do.
-[00:13:43] SPEAKER_00: And the spongy feel is no problem with that.
-[00:13:45] SPEAKER_00: No, no, because
+[00:13:41] SPEAKER_03: and that's what we're intending to do.
+[00:13:43] SPEAKER_03: And the spongy feel is no problem with that.
+[00:13:45] SPEAKER_03: No, no, because
 [00:13:46] SPEAKER_01: the spongy feel would be
 [00:13:49] SPEAKER_01: in the rubber that you put around it.
 [00:13:52] SPEAKER_01: Otherwise it's just
 [00:13:53] SPEAKER_01: hard plastic.
-[00:13:54] SPEAKER_00: In that case it's got to be a one for me.
+[00:13:54] SPEAKER_03: In that case it's got to be a one for me.
 [00:13:57] SPEAKER_01: Yeah, I'll give it a one as well.
-[00:14:00] SPEAKER_00: Everybody? Okay.
-[00:14:03] SPEAKER_00: One.
-[00:14:04] SPEAKER_00: That part was no for me.
-[00:14:05] SPEAKER_00: Yeah.
-[00:14:08] SPEAKER_00: Moving on to
-[00:14:09] SPEAKER_00: does the design minimise
-[00:14:11] SPEAKER_00: repetitive strain injury?
-[00:14:15] SPEAKER_00: I don't think we've really touched on that or not.
-[00:14:17] SPEAKER_00: We've discussed it. We haven't really come up with anything
-[00:14:19] SPEAKER_00: that
-[00:14:21] SPEAKER_00: we felt could feasibly reduce that.
-[00:14:23] SPEAKER_00: We've talked about pointers, but the very use of a remote control,
-[00:14:25] SPEAKER_00: if you're someone who's zapping,
-[00:14:27] SPEAKER_00: who's sitting like that, we've found so many people did,
-[00:14:29] SPEAKER_00: how do you minimise that in such a small device?
+[00:14:00] SPEAKER_03: Everybody? Okay.
+[00:14:03] SPEAKER_03: One.
+[00:14:04] SPEAKER_03: That part was no for me.
+[00:14:05] SPEAKER_03: Yeah.
+[00:14:08] SPEAKER_03: Moving on to
+[00:14:09] SPEAKER_03: does the design minimise
+[00:14:11] SPEAKER_03: repetitive strain injury?
+[00:14:15] SPEAKER_03: I don't think we've really touched on that or not.
+[00:14:17] SPEAKER_03: We've discussed it. We haven't really come up with anything
+[00:14:19] SPEAKER_03: that
+[00:14:21] SPEAKER_03: we felt could feasibly reduce that.
+[00:14:23] SPEAKER_03: We've talked about pointers, but the very use of a remote control,
+[00:14:25] SPEAKER_03: if you're someone who's zapping,
+[00:14:27] SPEAKER_03: who's sitting like that, we've found so many people did,
+[00:14:29] SPEAKER_03: how do you minimise that in such a small device?
 [00:14:31] SPEAKER_00: Well the type of button that we're going to use
 [00:14:32] SPEAKER_00: in the bottom half,
 [00:14:34] SPEAKER_00: the material.
@@ -272,29 +272,29 @@
 [00:14:52] SPEAKER_00: hit accurately the buttons in between,
 [00:14:55] SPEAKER_00: it's quite obvious just
 [00:14:56] SPEAKER_00: big buttons.
-[00:14:58] SPEAKER_00: I think I'm going to have to be neutral on that
-[00:15:01] SPEAKER_00: and give it a four.
+[00:14:58] SPEAKER_03: I think I'm going to have to be neutral on that
+[00:15:01] SPEAKER_03: and give it a four.
 [00:15:05] SPEAKER_01: Yeah, I'd
 [00:15:06] SPEAKER_01: go for a five actually.
 [00:15:08] SPEAKER_01: Five, okay.
 [00:15:11] SPEAKER_01: Four.
-[00:15:17] SPEAKER_00: 21, so that's
-[00:15:20] SPEAKER_00: 4.25.
-[00:15:25] SPEAKER_00: And finally,
-[00:15:26] SPEAKER_00: last but not least,
-[00:15:28] SPEAKER_00: easy to locate.
-[00:15:29] SPEAKER_00: So we talked about voice recognition, we talked about a beeper.
-[00:15:32] SPEAKER_00: We really, in the past, come to any.
+[00:15:17] SPEAKER_03: 21, so that's
+[00:15:20] SPEAKER_03: 4.25.
+[00:15:25] SPEAKER_03: And finally,
+[00:15:26] SPEAKER_03: last but not least,
+[00:15:28] SPEAKER_03: easy to locate.
+[00:15:29] SPEAKER_03: So we talked about voice recognition, we talked about a beeper.
+[00:15:32] SPEAKER_03: We really, in the past, come to any.
 [00:15:34] SPEAKER_01: Yeah, it was a voice
 [00:15:37] SPEAKER_01: recognition.
-[00:15:39] SPEAKER_00: And we're happy with the costs
-[00:15:41] SPEAKER_00: and that.
+[00:15:39] SPEAKER_03: And we're happy with the costs
+[00:15:41] SPEAKER_03: and that.
 [00:15:42] SPEAKER_01: Yeah, that was feasible.
-[00:15:45] SPEAKER_00: That sounds good then.
-[00:15:47] SPEAKER_00: We can adjust the volume on that
-[00:15:48] SPEAKER_00: just as we could volume on TV.
+[00:15:45] SPEAKER_03: That sounds good then.
+[00:15:47] SPEAKER_03: We can adjust the volume on that
+[00:15:48] SPEAKER_03: just as we could volume on TV.
 [00:15:51] SPEAKER_01: I think it would.
-[00:15:52] SPEAKER_00: Some is in the other room or TVs in different rooms.
+[00:15:52] SPEAKER_03: Some is in the other room or TVs in different rooms.
 [00:15:55] SPEAKER_01: I think it would probably
 [00:15:57] SPEAKER_01: be a standard.
 [00:15:59] SPEAKER_01: It would be a standard, it would be quite loud.
@@ -302,47 +302,47 @@
 [00:16:03] SPEAKER_00: And if you didn't hear it in the room you were standing in,
 [00:16:05] SPEAKER_00: then you realised it wasn't in that room.
 [00:16:07] SPEAKER_00: Okay, logical.
-[00:16:09] SPEAKER_00: Is that the one for me?
+[00:16:09] SPEAKER_03: Is that the one for me?
 [00:16:11] SPEAKER_01: Yeah, one.
 [00:16:13] SPEAKER_01: One.
 [00:16:15] SPEAKER_01: I do realise that we might be being
 [00:16:19] SPEAKER_01: fairly biased because it isn't a product.
 [00:16:22] SPEAKER_01: So,
-[00:16:24] SPEAKER_00: how do we feel about this?
-[00:16:25] SPEAKER_00: We've got our, we've got the highest
-[00:16:27] SPEAKER_00: rating of meeting the specifications.
-[00:16:29] SPEAKER_00: That is definitely true
-[00:16:31] SPEAKER_00: for two of the
-[00:16:32] SPEAKER_00: six criteria there.
-[00:16:34] SPEAKER_00: That is for
-[00:16:37] SPEAKER_00: incorporates current fashion trends
-[00:16:38] SPEAKER_00: and is easy to locate.
-[00:16:40] SPEAKER_00: The lowest rating we've got,
-[00:16:42] SPEAKER_00: it's not terribly low, it's close
-[00:16:44] SPEAKER_00: around neutral, is for
-[00:16:46] SPEAKER_00: the minimisation of repetitive strain
-[00:16:49] SPEAKER_00: injury.
-[00:16:50] SPEAKER_00: Do we feel on the basis of
-[00:16:52] SPEAKER_00: evaluation findings that we can go ahead
-[00:16:55] SPEAKER_00: and produce this as a prototype
-[00:16:56] SPEAKER_00: and market it or do we have to make further
-[00:16:58] SPEAKER_00: modification?
-[00:17:01] SPEAKER_00: I don't think so.
-[00:17:06] SPEAKER_00: I think the most of those ratings
-[00:17:08] SPEAKER_00: is high enough that the upper end
-[00:17:09] SPEAKER_00: of the scale for us to go ahead with that.
-[00:17:11] SPEAKER_00: And I really doubt if on the basis
-[00:17:13] SPEAKER_00: of current technology
-[00:17:15] SPEAKER_00: and our current capabilities we could
-[00:17:17] SPEAKER_00: actually do much more.
+[00:16:24] SPEAKER_03: how do we feel about this?
+[00:16:25] SPEAKER_03: We've got our, we've got the highest
+[00:16:27] SPEAKER_03: rating of meeting the specifications.
+[00:16:29] SPEAKER_03: That is definitely true
+[00:16:31] SPEAKER_03: for two of the
+[00:16:32] SPEAKER_03: six criteria there.
+[00:16:34] SPEAKER_03: That is for
+[00:16:37] SPEAKER_03: incorporates current fashion trends
+[00:16:38] SPEAKER_03: and is easy to locate.
+[00:16:40] SPEAKER_03: The lowest rating we've got,
+[00:16:42] SPEAKER_03: it's not terribly low, it's close
+[00:16:44] SPEAKER_03: around neutral, is for
+[00:16:46] SPEAKER_03: the minimisation of repetitive strain
+[00:16:49] SPEAKER_03: injury.
+[00:16:50] SPEAKER_03: Do we feel on the basis of
+[00:16:52] SPEAKER_03: evaluation findings that we can go ahead
+[00:16:55] SPEAKER_03: and produce this as a prototype
+[00:16:56] SPEAKER_03: and market it or do we have to make further
+[00:16:58] SPEAKER_03: modification?
+[00:17:01] SPEAKER_03: I don't think so.
+[00:17:06] SPEAKER_03: I think the most of those ratings
+[00:17:08] SPEAKER_03: is high enough that the upper end
+[00:17:09] SPEAKER_03: of the scale for us to go ahead with that.
+[00:17:11] SPEAKER_03: And I really doubt if on the basis
+[00:17:13] SPEAKER_03: of current technology
+[00:17:15] SPEAKER_03: and our current capabilities we could
+[00:17:17] SPEAKER_03: actually do much more.
 [00:17:18] SPEAKER_00: I hope that
-[00:17:24] SPEAKER_00: clear to the tune.
-[00:17:25] SPEAKER_00: Is there anything you would like
-[00:17:25] SPEAKER_00: to ask me about the findings
-[00:17:27] SPEAKER_00: for some of the
-[00:17:30] SPEAKER_00: research?
-[00:17:32] SPEAKER_00: Fine.
-[00:17:33] SPEAKER_00: I'll just leave it there.
+[00:17:24] SPEAKER_03: clear to the tune.
+[00:17:25] SPEAKER_03: Is there anything you would like
+[00:17:25] SPEAKER_03: to ask me about the findings
+[00:17:27] SPEAKER_03: for some of the
+[00:17:30] SPEAKER_03: research?
+[00:17:32] SPEAKER_03: Fine.
+[00:17:33] SPEAKER_03: I'll just leave it there.
 [00:17:34] SPEAKER_00: Okay, thank you.
 [00:17:45] SPEAKER_00: Finance here now.
 [00:17:47] SPEAKER_00: I'm going to plug this in so you can all see it.
@@ -382,17 +382,17 @@
 [00:19:49] SPEAKER_01: No.
 [00:19:50] SPEAKER_00: One double-curve?
 [00:19:52] SPEAKER_00: Two.
-[00:19:54] SPEAKER_00: But it has a slightly flattened bottom so it can fit.
+[00:19:54] SPEAKER_03: But it has a slightly flattened bottom so it can fit.
 [00:19:57] SPEAKER_00: So what's a single-curve?
-[00:19:58] SPEAKER_00: Is it a flat bottom with one curve?
-[00:20:00] SPEAKER_00: Yeah.
+[00:19:58] SPEAKER_03: Is it a flat bottom with one curve?
+[00:20:00] SPEAKER_03: Yeah.
 [00:20:00] SPEAKER_01: I think it's...
 [00:20:02] SPEAKER_00: So just one double-curve?
 [00:20:04] SPEAKER_01: One double-curve.
 [00:20:06] SPEAKER_01: No, because one...
 [00:20:09] SPEAKER_01: Yeah, one's double-curved.
-[00:20:10] SPEAKER_00: And then the other one's...
-[00:20:17] SPEAKER_00: Plastic.
+[00:20:10] SPEAKER_03: And then the other one's...
+[00:20:17] SPEAKER_03: Plastic.
 [00:20:18] SPEAKER_00: We've got plastic and rubber, haven't we?
 [00:20:20] SPEAKER_02: Yeah, plastic one
 [00:20:22] SPEAKER_02: and maybe a little point of colour.
@@ -403,7 +403,7 @@
 [00:20:33] SPEAKER_02: Yeah, because there are...
 [00:20:35] SPEAKER_02: I think it allows 0.5 here.
 [00:20:37] SPEAKER_02: We can use that.
-[00:20:39] SPEAKER_00: What does it mean if you put 0.5 for that?
+[00:20:39] SPEAKER_03: What does it mean if you put 0.5 for that?
 [00:20:42] SPEAKER_02: It means we're not using a lot of rubber, actually.
 [00:20:44] SPEAKER_00: It would be like saying we're using
 [00:20:46] SPEAKER_02: a very low quantity of rubber
@@ -417,12 +417,12 @@
 [00:21:00] SPEAKER_01: So that shouldn't be actually on there
 [00:21:03] SPEAKER_01: because that's not incorporated
 [00:21:04] SPEAKER_01: in the cost of the remote, you get...
-[00:21:07] SPEAKER_00: But it's going to be part of the total cost
-[00:21:08] SPEAKER_00: and there's nowhere else we can put that in, is there?
-[00:21:11] SPEAKER_00: There's nowhere else we can code
-[00:21:12] SPEAKER_00: for the rubber used in the casing.
-[00:21:14] SPEAKER_00: So do we not have to account for it in the cost somewhere there?
-[00:21:18] SPEAKER_00: Okay.
+[00:21:07] SPEAKER_03: But it's going to be part of the total cost
+[00:21:08] SPEAKER_03: and there's nowhere else we can put that in, is there?
+[00:21:11] SPEAKER_03: There's nowhere else we can code
+[00:21:12] SPEAKER_03: for the rubber used in the casing.
+[00:21:14] SPEAKER_03: So do we not have to account for it in the cost somewhere there?
+[00:21:18] SPEAKER_03: Okay.
 [00:21:19] SPEAKER_00: We'll just put it in as...
 [00:21:21] SPEAKER_00: We should just put it in as 1
 [00:21:24] SPEAKER_00: because plastic is 0 anyway.
@@ -430,30 +430,30 @@
 [00:21:29] SPEAKER_01: Okay.
 [00:21:31] SPEAKER_00: Okay, special color.
 [00:21:33] SPEAKER_00: Do we need that?
-[00:21:34] SPEAKER_00: We might do if we go for some of the more exotic
-[00:21:36] SPEAKER_00: Uber jeans and such like color.
-[00:21:40] SPEAKER_00: Interface.
-[00:21:41] SPEAKER_00: Push button.
+[00:21:34] SPEAKER_03: We might do if we go for some of the more exotic
+[00:21:36] SPEAKER_03: Uber jeans and such like color.
+[00:21:40] SPEAKER_03: Interface.
+[00:21:41] SPEAKER_03: Push button.
 [00:21:43] SPEAKER_01: Yeah, the push buttons
 [00:21:45] SPEAKER_01: one and LC display one.
 [00:21:51] SPEAKER_01: Buttons.
 [00:22:51] SPEAKER_02: I think we could change the battery also.
 [00:22:53] SPEAKER_02: Instead of going for kinetic, how about
 [00:22:54] SPEAKER_02: going for a standard battery?
-[00:22:57] SPEAKER_00: Is that not made any...
-[00:23:00] SPEAKER_00: It's not made any difference.
-[00:23:01] SPEAKER_00: What?
+[00:22:57] SPEAKER_03: Is that not made any...
+[00:23:00] SPEAKER_03: It's not made any difference.
+[00:23:01] SPEAKER_03: What?
 [00:23:02] SPEAKER_00: Oh no, it's 7.5.
 [00:23:04] SPEAKER_00: It's changed.
-[00:23:06] SPEAKER_00: So it's uncurved completely and just actually
-[00:23:08] SPEAKER_00: making the rubber K to the curve thing.
-[00:23:10] SPEAKER_00: Yeah.
-[00:23:15] SPEAKER_00: It's not made any difference, right?
+[00:23:06] SPEAKER_03: So it's uncurved completely and just actually
+[00:23:08] SPEAKER_03: making the rubber K to the curve thing.
+[00:23:10] SPEAKER_03: Yeah.
+[00:23:15] SPEAKER_03: It's not made any difference, right?
 [00:23:17] SPEAKER_01: No, well...
 [00:23:19] SPEAKER_01: No, no, you've got to click off to
 [00:23:21] SPEAKER_01: calculate it again.
 [00:23:22] SPEAKER_01: Okay, there we go.
-[00:23:23] SPEAKER_00: It might...
+[00:23:23] SPEAKER_03: It might...
 [00:23:26] SPEAKER_01: You might be assuming
 [00:23:28] SPEAKER_01: that that is in euros.
 [00:23:30] SPEAKER_01: It could be in dollars.
@@ -465,10 +465,10 @@
 [00:23:42] SPEAKER_00: is the electronics here.
 [00:23:47] SPEAKER_00: Um...
 [00:23:47] SPEAKER_00: If we...
-[00:23:48] SPEAKER_00: If we moved away from our much-loved
-[00:23:51] SPEAKER_00: idea of a kinetic battery
-[00:23:53] SPEAKER_00: just like a standard battery
-[00:23:54] SPEAKER_00: would that make a huge difference?
+[00:23:48] SPEAKER_03: If we moved away from our much-loved
+[00:23:51] SPEAKER_03: idea of a kinetic battery
+[00:23:53] SPEAKER_03: just like a standard battery
+[00:23:54] SPEAKER_03: would that make a huge difference?
 [00:23:56] SPEAKER_01: Yeah, the standard...
 [00:23:58] SPEAKER_01: It would make one difference.
 [00:24:00] SPEAKER_01: The biggest one would be taking away
@@ -481,8 +481,8 @@
 [00:24:12] SPEAKER_01: I don't like to say it, but if you take away
 [00:24:15] SPEAKER_01: the voice recognition, then you've got it.
 [00:24:18] SPEAKER_02: Where's that special form?
-[00:24:21] SPEAKER_00: Do we see what difference it makes?
-[00:24:22] SPEAKER_00: Where's the...
+[00:24:21] SPEAKER_03: Do we see what difference it makes?
+[00:24:22] SPEAKER_03: Where's the...
 [00:24:24] SPEAKER_00: Where's the voice recognition?
 [00:24:25] SPEAKER_01: It's samples...
 [00:24:27] SPEAKER_01: sensor samples speaker.
@@ -503,46 +503,46 @@
 [00:25:05] SPEAKER_01: we have to sell it for 25 years now
 [00:25:07] SPEAKER_01: because they were saying they were quite willing
 [00:25:09] SPEAKER_01: to pay more for a better product.
-[00:25:11] SPEAKER_00: But we're still working to
+[00:25:11] SPEAKER_03: But we're still working to
 [00:25:13] SPEAKER_00: So should we just change it to the voice recognition then?
 [00:25:16] SPEAKER_00: In our recognition.
-[00:25:16] SPEAKER_00: If we're working to head off the specifications
-[00:25:20] SPEAKER_00: this is what this project team is working for.
-[00:25:21] SPEAKER_00: We can put in our recommendations for what we
-[00:25:23] SPEAKER_00: found and what the consensus
-[00:25:25] SPEAKER_00: that we've come to is not needed.
-[00:25:27] SPEAKER_00: But we need to work to that specification
-[00:25:29] SPEAKER_00: to start with.
-[00:25:30] SPEAKER_00: And I think the voice recognition sounds wonderful
-[00:25:32] SPEAKER_00: but our object is so distinctive
-[00:25:34] SPEAKER_00: that that in itself is going to make it easier
-[00:25:36] SPEAKER_00: to locate in our first instance.
-[00:25:39] SPEAKER_00: As you say
-[00:25:40] SPEAKER_00: we can offer the voice recognition
-[00:25:42] SPEAKER_00: initially to business class customers.
+[00:25:16] SPEAKER_03: If we're working to head off the specifications
+[00:25:20] SPEAKER_03: this is what this project team is working for.
+[00:25:21] SPEAKER_03: We can put in our recommendations for what we
+[00:25:23] SPEAKER_03: found and what the consensus
+[00:25:25] SPEAKER_03: that we've come to is not needed.
+[00:25:27] SPEAKER_03: But we need to work to that specification
+[00:25:29] SPEAKER_03: to start with.
+[00:25:30] SPEAKER_03: And I think the voice recognition sounds wonderful
+[00:25:32] SPEAKER_03: but our object is so distinctive
+[00:25:34] SPEAKER_03: that that in itself is going to make it easier
+[00:25:36] SPEAKER_03: to locate in our first instance.
+[00:25:39] SPEAKER_03: As you say
+[00:25:40] SPEAKER_03: we can offer the voice recognition
+[00:25:42] SPEAKER_03: initially to business class customers.
 [00:25:44] SPEAKER_00: Okay, we can
 [00:25:47] SPEAKER_00: make the price fit
 [00:25:48] SPEAKER_00: and then say if we had our product
 [00:25:51] SPEAKER_00: we would have had this
 [00:25:53] SPEAKER_00: because it also sets it apart
-[00:25:54] SPEAKER_00: because we've done all the background work
+[00:25:54] SPEAKER_03: because we've done all the background work
 [00:25:56] SPEAKER_00: to go for that if they want to
 [00:25:57] SPEAKER_00: like something that's completely different
 [00:25:59] SPEAKER_00: because I'm a completely different associated with your company.
 [00:26:03] SPEAKER_00: Right, okay.
-[00:26:04] SPEAKER_00: So if we take voice recognition out
+[00:26:04] SPEAKER_03: So if we take voice recognition out
 [00:26:07] SPEAKER_01: Spell the
-[00:26:11] SPEAKER_03: 12.35
+[00:26:11] SPEAKER_00: 12.35
 [00:26:12] SPEAKER_02: Yeah, we're close to the budget.
 [00:26:13] SPEAKER_01: Is it 12.50?
 [00:26:17] SPEAKER_00: No, it's 12.25.
 [00:26:19] SPEAKER_00: Are you sure?
-[00:26:20] SPEAKER_00: Sorry, it's not meaning to doubt your word.
+[00:26:20] SPEAKER_03: Sorry, it's not meaning to doubt your word.
 [00:26:22] SPEAKER_00: Yeah, 12.25 times 2
 [00:26:27] SPEAKER_00: 12.25
-[00:26:27] SPEAKER_00: Are they going to really quibble about 10p?
-[00:26:31] SPEAKER_00: 0.01 of a euro
-[00:26:34] SPEAKER_00: which is less than 10p.
+[00:26:27] SPEAKER_03: Are they going to really quibble about 10p?
+[00:26:31] SPEAKER_03: 0.01 of a euro
+[00:26:34] SPEAKER_03: which is less than 10p.
 [00:26:41] SPEAKER_02: I don't know, but it said 50%
 [00:26:43] SPEAKER_02: is the cost.
 [00:26:44] SPEAKER_02: So half of the price would be okay.
@@ -550,8 +550,8 @@
 [00:26:48] SPEAKER_02: No, I think that was the first one.
 [00:26:54] SPEAKER_02: That's today.
 [00:27:03] SPEAKER_02: Oh, so we are under the budget.
-[00:27:07] SPEAKER_00: So we're okay.
-[00:27:10] SPEAKER_00: Okay.
+[00:27:07] SPEAKER_03: So we're okay.
+[00:27:10] SPEAKER_03: Okay.
 [00:27:10] SPEAKER_00: So has that got us covered
 [00:27:12] SPEAKER_00: for the electronics then?
 [00:27:14] SPEAKER_00: We don't need something else to take that place?
@@ -577,14 +577,14 @@
 [00:28:14] SPEAKER_00: All right.
 [00:28:15] SPEAKER_00: I would say it was a team.
 [00:28:16] SPEAKER_00: I think it was a nice try.
-[00:28:18] SPEAKER_00: There was so much interaction, so much that we needed to
-[00:28:20] SPEAKER_00: find out from each other.
-[00:28:22] SPEAKER_00: And I've certainly felt
-[00:28:24] SPEAKER_00: heard, listened to
-[00:28:25] SPEAKER_00: and that in relevant areas
-[00:28:27] SPEAKER_00: we've been able to give and take
-[00:28:29] SPEAKER_00: and adjust our remit
-[00:28:31] SPEAKER_00: if we're necessary.
+[00:28:18] SPEAKER_03: There was so much interaction, so much that we needed to
+[00:28:20] SPEAKER_03: find out from each other.
+[00:28:22] SPEAKER_03: And I've certainly felt
+[00:28:24] SPEAKER_03: heard, listened to
+[00:28:25] SPEAKER_03: and that in relevant areas
+[00:28:27] SPEAKER_03: we've been able to give and take
+[00:28:29] SPEAKER_03: and adjust our remit
+[00:28:31] SPEAKER_03: if we're necessary.
 [00:28:32] SPEAKER_02: Yeah, I think it was a very constructive feedback
 [00:28:36] SPEAKER_02: by everybody.
 [00:28:37] SPEAKER_02: It's not like people trying to cut to each other.
@@ -628,17 +628,17 @@
 [00:29:55] SPEAKER_02: I think that was the best part of the
 [00:30:00] SPEAKER_00: I'm still not caught up
 [00:30:01] SPEAKER_00: but that's nothing to do with the teamwork at all.
-[00:30:06] SPEAKER_00: Maybe we should think of
-[00:30:07] SPEAKER_00: branching out into children's toys
-[00:30:09] SPEAKER_00: maybe.
-[00:30:10] SPEAKER_00: Maybe.
+[00:30:06] SPEAKER_03: Maybe we should think of
+[00:30:07] SPEAKER_03: branching out into children's toys
+[00:30:09] SPEAKER_03: maybe.
+[00:30:10] SPEAKER_03: Maybe.
 [00:30:10] SPEAKER_00: It means whiteboard digital pens
 [00:30:18] SPEAKER_00: etc.
 [00:30:20] SPEAKER_00: Could we evaluate the materials
-[00:30:22] SPEAKER_00: we had for communicating
-[00:30:23] SPEAKER_00: and sharing information?
-[00:30:25] SPEAKER_00: Could it have been better?
-[00:30:27] SPEAKER_00: Was it adequate?
+[00:30:22] SPEAKER_03: we had for communicating
+[00:30:23] SPEAKER_03: and sharing information?
+[00:30:25] SPEAKER_03: Could it have been better?
+[00:30:27] SPEAKER_03: Was it adequate?
 [00:30:29] SPEAKER_01: I think we probably would have used
 [00:30:31] SPEAKER_01: the actual email system more
 [00:30:33] SPEAKER_01: had we actually
@@ -656,14 +656,14 @@
 [00:31:34] SPEAKER_02: I never thought of a remote control
 [00:31:36] SPEAKER_02: with a flip top.
 [00:31:37] SPEAKER_00: Yeah, I think it's
-[00:31:40] SPEAKER_00: actually borrowing from other areas
-[00:31:42] SPEAKER_00: bringing things from other areas in
-[00:31:44] SPEAKER_00: I mean nothing in me
-[00:31:46] SPEAKER_00: but it's applying it in a different area.
-[00:31:49] SPEAKER_00: Vegetables.
-[00:31:50] SPEAKER_00: That's mine.
+[00:31:40] SPEAKER_03: actually borrowing from other areas
+[00:31:42] SPEAKER_03: bringing things from other areas in
+[00:31:44] SPEAKER_03: I mean nothing in me
+[00:31:46] SPEAKER_03: but it's applying it in a different area.
+[00:31:49] SPEAKER_03: Vegetables.
+[00:31:50] SPEAKER_03: That's mine.
 [00:31:56] SPEAKER_00: Well they have to come from somewhere.
-[00:31:58] SPEAKER_00: Absolutely, yeah.
+[00:31:58] SPEAKER_03: Absolutely, yeah.
 [00:32:00] SPEAKER_00: And as we're shown
 [00:32:03] SPEAKER_00: by your presentation
 [00:32:05] SPEAKER_00: with all of the other
@@ -710,30 +710,30 @@
 [00:33:25] SPEAKER_02: and new television products coming up
 [00:33:28] SPEAKER_02: but nobody giving much idea to this
 [00:33:30] SPEAKER_02: I think it's really good
-[00:33:32] SPEAKER_00: that this has been very
-[00:33:34] SPEAKER_00: market research based
-[00:33:36] SPEAKER_00: because just going back to mobile phones
-[00:33:38] SPEAKER_00: I mean this is the fresh change in remote control devices
-[00:33:40] SPEAKER_00: that I can really
-[00:33:41] SPEAKER_00: say is obvious and visible
-[00:33:43] SPEAKER_00: we see it in mobile phones a lot
-[00:33:45] SPEAKER_00: and that's where we've borrowed a lot of ideas from
-[00:33:48] SPEAKER_00: there are innovations in that
-[00:33:49] SPEAKER_00: that people don't really want
-[00:33:51] SPEAKER_00: I see people wanting a model of the phone
-[00:33:52] SPEAKER_00: they're really happy with and they can't get it anymore
-[00:33:54] SPEAKER_00: it's innovation for innovation's sake
-[00:33:56] SPEAKER_00: and I think it's wonderful that our companies so R&D based
+[00:33:32] SPEAKER_03: that this has been very
+[00:33:34] SPEAKER_03: market research based
+[00:33:36] SPEAKER_03: because just going back to mobile phones
+[00:33:38] SPEAKER_03: I mean this is the fresh change in remote control devices
+[00:33:40] SPEAKER_03: that I can really
+[00:33:41] SPEAKER_03: say is obvious and visible
+[00:33:43] SPEAKER_03: we see it in mobile phones a lot
+[00:33:45] SPEAKER_03: and that's where we've borrowed a lot of ideas from
+[00:33:48] SPEAKER_03: there are innovations in that
+[00:33:49] SPEAKER_03: that people don't really want
+[00:33:51] SPEAKER_03: I see people wanting a model of the phone
+[00:33:52] SPEAKER_03: they're really happy with and they can't get it anymore
+[00:33:54] SPEAKER_03: it's innovation for innovation's sake
+[00:33:56] SPEAKER_03: and I think it's wonderful that our companies so R&D based
 [00:33:59] SPEAKER_00: Well it's innovation for money's sake
 [00:34:02] SPEAKER_00: that people have to keep buying
-[00:34:04] SPEAKER_00: but forcing it on to people
-[00:34:05] SPEAKER_00: they might want to buy the thing
+[00:34:04] SPEAKER_03: but forcing it on to people
+[00:34:05] SPEAKER_03: they might want to buy the thing
 [00:34:07] SPEAKER_00: and you've got your hands at the works fine
 [00:34:10] SPEAKER_00: but you can't get the battery anymore
 [00:34:11] SPEAKER_00: for that type of phone because the phones have moved on
 [00:34:14] SPEAKER_00: things like that
-[00:34:14] SPEAKER_00: there's a cupboard to fit it on
-[00:34:22] SPEAKER_00: Closing
+[00:34:14] SPEAKER_03: there's a cupboard to fit it on
+[00:34:22] SPEAKER_03: Closing
 [00:34:26] SPEAKER_00: our costs are below budget
 [00:34:29] SPEAKER_00: with recommendations that
 [00:34:30] SPEAKER_00: the budget be increased
@@ -746,7 +746,7 @@
 [00:34:44] SPEAKER_00: and the heating for the building
 [00:34:46] SPEAKER_00: do you think our budget includes everything
 [00:34:48] SPEAKER_00: all the costs that are growing out
-[00:34:50] SPEAKER_00: I think that was just the physical
+[00:34:50] SPEAKER_03: I think that was just the physical
 [00:34:52] SPEAKER_00: so it looks like
 [00:34:54] SPEAKER_00: it's going to be 50% profit
 [00:34:56] SPEAKER_00: still got all of the overheads from out of that
@@ -754,22 +754,22 @@
 [00:35:02] SPEAKER_00: you would also have to increase the price
 [00:35:04] SPEAKER_00: they sold it
 [00:35:05] SPEAKER_00: but you were saying that
-[00:35:07] SPEAKER_00: yeah I don't
+[00:35:07] SPEAKER_01: yeah I don't
 [00:35:08] SPEAKER_00: from the market
-[00:35:09] SPEAKER_00: I think we've done what we're required to do
-[00:35:12] SPEAKER_00: and I think like the other project team
-[00:35:14] SPEAKER_00: or any project for us to look at
-[00:35:16] SPEAKER_00: those kind of things
-[00:35:17] SPEAKER_00: I don't think that's something we have to look at
-[00:35:20] SPEAKER_00: no
-[00:35:21] SPEAKER_00: we've done very well to get within budget
-[00:35:25] SPEAKER_00: and it still makes such an innovative
-[00:35:28] SPEAKER_00: item
-[00:35:29] SPEAKER_00: I think people are really going to want
+[00:35:09] SPEAKER_03: I think we've done what we're required to do
+[00:35:12] SPEAKER_03: and I think like the other project team
+[00:35:14] SPEAKER_03: or any project for us to look at
+[00:35:16] SPEAKER_03: those kind of things
+[00:35:17] SPEAKER_03: I don't think that's something we have to look at
+[00:35:20] SPEAKER_03: no
+[00:35:21] SPEAKER_03: we've done very well to get within budget
+[00:35:25] SPEAKER_03: and it still makes such an innovative
+[00:35:28] SPEAKER_03: item
+[00:35:29] SPEAKER_03: I think people are really going to want
 [00:35:31] SPEAKER_00: to shame it
 [00:35:33] SPEAKER_00: we'll never get
-[00:35:35] SPEAKER_03: maybe it will
-[00:35:36] SPEAKER_00: maybe it's top secret
+[00:35:35] SPEAKER_02: maybe it will
+[00:35:36] SPEAKER_03: maybe it's top secret
 [00:35:39] SPEAKER_01: what is this
 [00:35:41] SPEAKER_01: conspiracy going on here
 [00:35:42] SPEAKER_00: the project has been evaluated
@@ -792,14 +792,14 @@
 [00:36:32] SPEAKER_00: I think I've got minutes for two of the meetings
 [00:36:34] SPEAKER_00: and the last thing
 [00:36:37] SPEAKER_00: that's done
-[00:36:38] SPEAKER_00: well I didn't have to rate you
-[00:36:42] SPEAKER_00: on how much you increase the meeting this time
+[00:36:38] SPEAKER_03: well I didn't have to rate you
+[00:36:42] SPEAKER_03: on how much you increase the meeting this time
 [00:36:44] SPEAKER_01: is that not the question
 [00:36:45] SPEAKER_01: about how you felt you'd done
-[00:36:47] SPEAKER_01: in the
-[00:36:49] SPEAKER_01: thing
-[00:36:50] SPEAKER_00: but do we not sometimes evaluate when we've
-[00:36:53] SPEAKER_00: needed to
+[00:36:47] SPEAKER_02: in the
+[00:36:49] SPEAKER_02: thing
+[00:36:50] SPEAKER_03: but do we not sometimes evaluate when we've
+[00:36:53] SPEAKER_03: needed to
 [00:36:53] SPEAKER_01: I think question 7
 [00:36:56] SPEAKER_01: is the one
 [00:36:57] SPEAKER_01: I just got the

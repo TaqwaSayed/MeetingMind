@@ -77,30 +77,30 @@
 [00:12:51] SPEAKER_03: So quite. Any place so and other functions for subtitle one button for sound.
 [00:13:04] SPEAKER_03: And overall design we have to discuss about it I think so the form of it so.
 [00:13:13] SPEAKER_02: Okay and that's it. Thank you. Okay about the components design
-[00:13:36] SPEAKER_00: for the energy source we can use a basic battery or as an optional thing
-[00:13:42] SPEAKER_00: a kinetic energy like in a watch which you just shake and it produces energy but
-[00:13:48] SPEAKER_00: if we choose for that option the docking station would become obsolete so I don't think
-[00:13:54] SPEAKER_00: it's really an option for the casing the manufacturing department can deliver
-[00:14:01] SPEAKER_00: a flat casing single or double curved casing it's really up to the design that we're going to use
-[00:14:08] SPEAKER_00: it's doesn't imply any technical restrictions as a case supplement we could I thought of that
-[00:14:17] SPEAKER_00: later a rubber belt like anti-slip
-[00:14:23] SPEAKER_00: for the buttons we can use plastic or rubber and the chipset it says simple here but it
-[00:14:30] SPEAKER_00: should be advanced because we're using an LCD screen and as the trend watch here
-[00:14:37] SPEAKER_00: presentation showed people like wood but it raises the price and it doesn't really fit
-[00:14:42] SPEAKER_00: the image unless we would start to product lines form should follow function overall
-[00:14:51] SPEAKER_00: well the kinetic energy source is rather fancy but depends on what we want I think we should
-[00:14:58] SPEAKER_00: discuss that for the case the supplement and the buttons really depends on the designer
-[00:15:06] SPEAKER_00: and the chipset really should be advanced because otherwise it would really be a simple
+[00:13:36] SPEAKER_02: for the energy source we can use a basic battery or as an optional thing
+[00:13:42] SPEAKER_02: a kinetic energy like in a watch which you just shake and it produces energy but
+[00:13:48] SPEAKER_02: if we choose for that option the docking station would become obsolete so I don't think
+[00:13:54] SPEAKER_02: it's really an option for the casing the manufacturing department can deliver
+[00:14:01] SPEAKER_02: a flat casing single or double curved casing it's really up to the design that we're going to use
+[00:14:08] SPEAKER_02: it's doesn't imply any technical restrictions as a case supplement we could I thought of that
+[00:14:17] SPEAKER_02: later a rubber belt like anti-slip
+[00:14:23] SPEAKER_02: for the buttons we can use plastic or rubber and the chipset it says simple here but it
+[00:14:30] SPEAKER_02: should be advanced because we're using an LCD screen and as the trend watch here
+[00:14:37] SPEAKER_02: presentation showed people like wood but it raises the price and it doesn't really fit
+[00:14:42] SPEAKER_02: the image unless we would start to product lines form should follow function overall
+[00:14:51] SPEAKER_02: well the kinetic energy source is rather fancy but depends on what we want I think we should
+[00:14:58] SPEAKER_02: discuss that for the case the supplement and the buttons really depends on the designer
+[00:15:06] SPEAKER_02: and the chipset really should be advanced because otherwise it would really be a simple
 [00:15:12] SPEAKER_00: remote control that's it okay thank you so that brings us to the discussion about our concepts
 [00:15:44] SPEAKER_00: so these are the points we have to discuss
 [00:15:51] SPEAKER_00: first I think we can talk about the energy source since that's
 [00:16:01] SPEAKER_00: has a pretty big influence on production price and image so
 [00:16:10] SPEAKER_00: I think first of all we have to see it is possible to introduce kinetic energy
-[00:16:18] SPEAKER_00: there are four options we could use the basic normal battery a hand dynamo but I don't think
-[00:16:25] SPEAKER_00: that's really an option you don't want to swing before you can watch television a solar cells
-[00:16:32] SPEAKER_00: but not every room is very light so it's not a very good option or the kinetic energy
-[00:16:39] SPEAKER_01: yeah okay and how exactly does the kinetic energy works well you just you basically shake your
-[00:16:45] SPEAKER_01: remote and then it powers up yeah okay well personally I don't think that older people like
+[00:16:18] SPEAKER_02: there are four options we could use the basic normal battery a hand dynamo but I don't think
+[00:16:25] SPEAKER_02: that's really an option you don't want to swing before you can watch television a solar cells
+[00:16:32] SPEAKER_02: but not every room is very light so it's not a very good option or the kinetic energy
+[00:16:39] SPEAKER_02: yeah okay and how exactly does the kinetic energy works well you just you basically shake your
+[00:16:45] SPEAKER_02: remote and then it powers up yeah okay well personally I don't think that older people like
 [00:16:53] SPEAKER_01: to shake their remote control before they use it yeah that's true and besides that you mentioned
 [00:17:00] SPEAKER_01: it would make the docking station obsolete and I think our docking station could be one of the
 [00:17:09] SPEAKER_01: marketing issues with which we could get great popularity for a product yeah but
@@ -115,13 +115,13 @@
 [00:18:30] SPEAKER_00: on your docking station which you can push and then it starts beeping okay and then we can we can
 [00:18:37] SPEAKER_00: still use the voice recognition but maybe then for only the channels I'm wondering
 [00:18:44] SPEAKER_01: what will the voice recognition mean for the production price yeah that's a good point I don't
-[00:18:52] SPEAKER_00: have any information on pricing so I'll have to ask the manufacturing department because in our
+[00:18:52] SPEAKER_02: have any information on pricing so I'll have to ask the manufacturing department because in our
 [00:18:58] SPEAKER_01: earlier market research if you'd allow me to yeah go ahead so it was open here we also
 [00:19:18] SPEAKER_01: asked if they would if people would pay more for speed recognition in a remote control
 [00:19:23] SPEAKER_01: well you can see here our target group would not do that no so if they would increase the
 [00:19:30] SPEAKER_01: price for which we're selling our remote control I would greatly advise not to do it
 [00:19:36] SPEAKER_01: I think that would be better to insert in our other product that is meant for the younger people
-[00:19:44] SPEAKER_00: but that would also go for the LCD screen then I guess it's a bit higher percentage but
+[00:19:44] SPEAKER_02: but that would also go for the LCD screen then I guess it's a bit higher percentage but
 [00:19:54] SPEAKER_01: well this is yeah but this is here the question was would you prefer it
 [00:19:58] SPEAKER_01: so that doesn't really mean they wouldn't pay extra for it and on top of that
 [00:20:03] SPEAKER_01: the LCD screen would help in making the remote control easier to use yeah and I think a voice
@@ -137,8 +137,8 @@
 [00:21:26] SPEAKER_00: it will it won't use a lot of energy to use
 [00:21:33] SPEAKER_00: so in that case we could use kinetic energy but I think just a simple battery which you can
 [00:21:40] SPEAKER_00: reload on a docking station is just as good and much cheaper as well and that's the best choice
-[00:21:47] SPEAKER_00: okay let me just choose for the battery that brings us to the chip well there isn't any choice there
-[00:21:56] SPEAKER_00: because we're using the the the display so it's got to be advanced okay that's
+[00:21:47] SPEAKER_02: okay let me just choose for the battery that brings us to the chip well there isn't any choice there
+[00:21:56] SPEAKER_02: because we're using the the the display so it's got to be advanced okay that's
 [00:22:03] SPEAKER_00: advanced chip to the point of the case which brings us a little bit back to marketing as well
 [00:22:19] SPEAKER_00: well if you want to choose for wood or the black and gray or both
 [00:22:29] SPEAKER_00: as we saw there is not yeah wood is a lot more expensive to produce
@@ -164,11 +164,11 @@
 [00:25:09] SPEAKER_00: okay so but that shouldn't be too much of a problem so everybody is okay with the
 [00:25:15] SPEAKER_00: changing covers I think that's a good option changing case covers I heard our industrial
 [00:25:27] SPEAKER_01: designer talk about flat single and double curved yes yeah could you explain it a little more
-[00:25:33] SPEAKER_00: well the the general like most older remotes are flat just straight and are the manufacturing
-[00:25:42] SPEAKER_00: department can also deliver single curved or double curved curved cases and what would single curved
-[00:25:48] SPEAKER_00: and double curved mean it would just only affect the form for as far as I know so it's really
-[00:25:56] SPEAKER_00: just up to the design department what we're going to use it doesn't really matter for the price
-[00:26:01] SPEAKER_00: or the functionality so we can pretty much just pick one you like yes okay that's good
+[00:25:33] SPEAKER_02: well the the general like most older remotes are flat just straight and are the manufacturing
+[00:25:42] SPEAKER_02: department can also deliver single curved or double curved curved cases and what would single curved
+[00:25:48] SPEAKER_02: and double curved mean it would just only affect the form for as far as I know so it's really
+[00:25:56] SPEAKER_02: just up to the design department what we're going to use it doesn't really matter for the price
+[00:26:01] SPEAKER_02: or the functionality so we can pretty much just pick one you like yes okay that's good
 [00:26:09] SPEAKER_00: but the form has to be it has to it's has to be possible to stand up or just only to lay down
 [00:26:20] SPEAKER_00: and the cover of the the docking station is also on top of the television then
 [00:26:27] SPEAKER_00: or not well besides it and you can just yeah click it in that's okay
@@ -197,12 +197,12 @@
 [00:30:28] SPEAKER_00: use a different hand I think the functions are that basic that nobody should have any
 [00:30:36] SPEAKER_03: problems with uh yeah choosing a channel yeah it's just uh using uh your thumb so um yeah
 [00:30:46] SPEAKER_00: I think we could just leave it the normal shape yeah but maybe we have to
-[00:30:55] SPEAKER_00: make it a bit more fancy one another way um I think we should start by by choosing a case
-[00:31:05] SPEAKER_00: because that's the basis you're building on yeah so I could draw them out let's get the flat case
-[00:31:22] SPEAKER_00: oh it's from the side so this is rather normal yeah the single curve so I'm not really sure what
-[00:31:37] SPEAKER_00: they're gonna look like but I think it's something like this so this type should be better for you
-[00:31:50] SPEAKER_00: or better should prevent repetitive strain injury a bit and the double curve
-[00:31:59] SPEAKER_00: looks something like this I guess so those are the three options we have okay
+[00:30:55] SPEAKER_02: make it a bit more fancy one another way um I think we should start by by choosing a case
+[00:31:05] SPEAKER_02: because that's the basis you're building on yeah so I could draw them out let's get the flat case
+[00:31:22] SPEAKER_02: oh it's from the side so this is rather normal yeah the single curve so I'm not really sure what
+[00:31:37] SPEAKER_02: they're gonna look like but I think it's something like this so this type should be better for you
+[00:31:50] SPEAKER_02: or better should prevent repetitive strain injury a bit and the double curve
+[00:31:59] SPEAKER_02: looks something like this I guess so those are the three options we have okay
 [00:32:17] SPEAKER_00: I suggest the single curve because maybe the curve is pretty good to put the screen in
 [00:32:25] SPEAKER_00: uh so that elderly people can use the remote control and at the same time
 [00:32:33] SPEAKER_00: look easily at the screen because it's a bit it has a bit of an angle you say it's um
@@ -217,8 +217,8 @@
 [00:34:12] SPEAKER_00: uh on top so just flip it 180 degrees around and you get this plate um that's about here
 [00:34:23] SPEAKER_00: if you can have this one you turn it like this and then flip it upside down
 [00:34:28] SPEAKER_00: I don't know um because maybe your hand is in the way if you have to display here
-[00:34:36] SPEAKER_00: it's more logical to have it on top as well because I think it's like on your mobile phone
-[00:34:40] SPEAKER_00: it's always above top yeah maybe you should just start on a blank page right yeah so then we get
+[00:34:36] SPEAKER_02: it's more logical to have it on top as well because I think it's like on your mobile phone
+[00:34:40] SPEAKER_02: it's always above top yeah maybe you should just start on a blank page right yeah so then we get
 [00:34:52] SPEAKER_00: this the curve here the display and then buttons yeah and then we can have a little bit
 [00:35:28] SPEAKER_00: off here and here maybe just that's for left hand and right hand users and then the rest of the
 [00:35:38] SPEAKER_03: buttons over here but um the on-off button um still on the top yeah still here yeah I'd prefer the

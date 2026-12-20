@@ -161,7 +161,7 @@
 [00:13:09] SPEAKER_00: Okay.
 [00:13:09] SPEAKER_03: This time I'm going to concentrate more on the components
 [00:13:22] SPEAKER_03: and the technical side of the remote controller design.
-[00:13:27] SPEAKER_03: Can you go on to the next slide, please?
+[00:13:27] SPEAKER_02: Can you go on to the next slide, please?
 [00:13:30] SPEAKER_03: I have just briefed down a few components
 [00:13:33] SPEAKER_03: which we require for the remote control construction.
 [00:13:37] SPEAKER_03: The first one is case to keep all the components
@@ -173,7 +173,7 @@
 [00:13:55] SPEAKER_03: So it should be strong.
 [00:13:57] SPEAKER_03: And there are no harmful materials used in that
 [00:14:01] SPEAKER_03: and it should be recyclable.
-[00:14:05] SPEAKER_03: Good point.
+[00:14:05] SPEAKER_02: Good point.
 [00:14:06] SPEAKER_03: Yeah, and also using of coloring components
 [00:14:09] SPEAKER_03: like if we want to have different colors, blue, red, green.
 [00:14:14] SPEAKER_03: So we have to use some coloring component components.
@@ -194,7 +194,7 @@
 [00:15:13] SPEAKER_03: through the remote controller.
 [00:15:16] SPEAKER_03: And also a capacitor which is a...
 [00:15:18] SPEAKER_03: I think it's like a battery capacitor.
-[00:15:22] SPEAKER_03: Can you go into the next slide please?
+[00:15:22] SPEAKER_02: Can you go into the next slide please?
 [00:15:26] SPEAKER_03: A diode, a transistor, a resonator.
 [00:15:30] SPEAKER_03: These are all the technical electronic components
 [00:15:33] SPEAKER_03: which we have to use in a remote controller.
@@ -209,7 +209,7 @@
 [00:16:00] SPEAKER_03: So in that way we can cut the cost,
 [00:16:03] SPEAKER_03: but that we have to make the battery as rechargeable one.
 [00:16:08] SPEAKER_03: And we have a circuit board in a remote controller.
-[00:16:12] SPEAKER_03: Can you go to the next slide please?
+[00:16:12] SPEAKER_02: Can you go to the next slide please?
 [00:16:14] SPEAKER_03: And how it works, how the remote controller works.
 [00:16:17] SPEAKER_03: When you press a button...
 [00:16:25] SPEAKER_03: Thank you.
@@ -243,7 +243,7 @@
 [00:17:52] SPEAKER_03: then it will know what action it has to do.
 [00:17:58] SPEAKER_03: Then it will do the appropriate action.
 [00:18:01] SPEAKER_03: So this is how the remote controller works.
-[00:18:05] SPEAKER_03: Can you go to the next slide please?
+[00:18:05] SPEAKER_02: Can you go to the next slide please?
 [00:18:08] SPEAKER_03: I have few pictures.
 [00:18:09] SPEAKER_03: When you look at the remote controller,
 [00:18:13] SPEAKER_03: this is a normal remote controller.
@@ -290,7 +290,7 @@
 [00:20:17] SPEAKER_03: the circuit under the button will be activated.
 [00:20:20] SPEAKER_03: It will get some signals from it.
 [00:20:23] SPEAKER_03: And it will send the signals to the integrated circuit.
-[00:20:29] SPEAKER_03: Can you go to the next slide please?
+[00:20:29] SPEAKER_02: Can you go to the next slide please?
 [00:20:31] SPEAKER_03: So these are the circuits underneath the buttons.
 [00:20:35] SPEAKER_03: Can you see the black round marks?
 [00:20:37] SPEAKER_03: They are the circuits.
@@ -323,8 +323,8 @@
 [00:22:03] SPEAKER_03: or an advanced chip on the print.
 [00:22:06] SPEAKER_03: Also it includes infrared sender.
 [00:22:10] SPEAKER_03: Yeah, and for the movie just to develop a sample sensor speaker.
-[00:22:17] SPEAKER_03: Yeah, that's it.
-[00:22:19] SPEAKER_03: That's all for me now.
+[00:22:17] SPEAKER_02: Yeah, that's it.
+[00:22:19] SPEAKER_02: That's all for me now.
 [00:22:20] SPEAKER_00: Okay, well thank you.
 [00:22:22] SPEAKER_00: Any particular comments by anybody?
 [00:22:26] SPEAKER_01: On the scroll and the push button.

@@ -53,6 +53,13 @@ Official download page: https://groups.inf.ed.ac.uk/ami/download/
 
 The speaker diarization stage adds `speaker_id` to each segment. The original `start`, `end`, `text` and `words` fields must remain unchanged.
 
+## Notes on `speaker_id`
+
+- Speaker IDs (`SPEAKER_00`, `SPEAKER_01`, ...) are only meaningful inside one meeting.
+- A meeting can contain fewer than 4 speaker IDs; see `diarization.warnings` in its JSON.
+- Each segment has exactly one speaker. Overlapping speech is not modelled.
+- Do not depend on a specific label such as `SPEAKER_00` being the same person across meetings.
+
 ## Integration Rules
 
 - Keep one output JSON per meeting recording.

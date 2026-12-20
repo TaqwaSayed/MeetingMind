@@ -392,7 +392,7 @@
           "text": " voice."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 78.02,
@@ -545,7 +545,7 @@
           "text": " it."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 91.28,
@@ -706,7 +706,7 @@
           "text": " administrator."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 110.98,
@@ -952,7 +952,7 @@
           "text": " itself."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 134.77,
@@ -1030,7 +1030,7 @@
           "text": " project."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 140.28,
@@ -1462,7 +1462,7 @@
           "text": " bit."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 179.24,
@@ -1510,7 +1510,7 @@
           "text": " already?"
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 182.64,
@@ -1533,7 +1533,7 @@
           "text": " it."
         }
       ],
-      "speaker_id": "SPEAKER_01"
+      "speaker_id": "SPEAKER_02"
     },
     {
       "start": 183.98,
@@ -1601,7 +1601,7 @@
           "text": " one."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 190.12,
@@ -1654,7 +1654,7 @@
           "text": " but..."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 195.9,
@@ -1730,7 +1730,7 @@
           "text": " here."
         }
       ],
-      "speaker_id": "SPEAKER_01"
+      "speaker_id": "SPEAKER_02"
     },
     {
       "start": 198.98,
@@ -1831,7 +1831,7 @@
           "text": " reaction."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 212.32,
@@ -1909,7 +1909,7 @@
           "text": " little."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 219.84,
@@ -2020,7 +2020,7 @@
           "text": " control."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 226.4,
@@ -2073,7 +2073,7 @@
           "text": "-friendly."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 231.18,
@@ -2131,7 +2131,7 @@
           "text": " you."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 237.86,
@@ -2199,7 +2199,7 @@
           "text": " look."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 246.24,
@@ -2267,7 +2267,7 @@
           "text": " original."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 251.9,
@@ -2310,7 +2310,7 @@
           "text": " designer."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 259.96,
@@ -2411,7 +2411,7 @@
           "text": " through."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 270.8,
@@ -2454,7 +2454,7 @@
           "text": " meetings."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 275.38,
@@ -2610,7 +2610,7 @@
           "text": " yourself."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 291.81,
@@ -2683,7 +2683,7 @@
           "text": " design,"
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 298.29,
@@ -2736,7 +2736,7 @@
           "text": " design."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 301.43,
@@ -2804,7 +2804,7 @@
           "text": " design,"
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 306.39,
@@ -2920,7 +2920,7 @@
           "text": " specification,"
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 316.79,
@@ -2953,7 +2953,7 @@
           "text": " evaluation."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 321.57,
@@ -3064,7 +3064,7 @@
           "text": " meetings."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 331.8,
@@ -3107,7 +3107,7 @@
           "text": " training."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 334.98,
@@ -3175,7 +3175,7 @@
           "text": " here."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 337.66,
@@ -3243,7 +3243,7 @@
           "text": " first."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 342.48,
@@ -3331,7 +3331,7 @@
           "text": " boards."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 350.26,
@@ -3442,7 +3442,7 @@
           "text": " save."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 358.04,
@@ -3902,7 +3902,7 @@
           "text": " width."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 392.68,
@@ -3960,7 +3960,7 @@
           "text": " function."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 396.48,
@@ -4096,7 +4096,7 @@
           "text": " there."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 411.5,
@@ -4134,7 +4134,7 @@
           "text": " documents."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 415.1,
@@ -4167,7 +4167,7 @@
           "text": " folder."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 419.4,
@@ -4278,7 +4278,7 @@
           "text": " already,"
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 426.54,
@@ -4311,7 +4311,7 @@
           "text": " okay."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 430.04,
@@ -4364,7 +4364,7 @@
           "text": " well."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 432.94,
@@ -4447,7 +4447,7 @@
           "text": " folder."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 439.4,
@@ -4561,7 +4561,7 @@
           "text": " page."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 447.08,
@@ -4657,7 +4657,7 @@
           "text": " board."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 456.79,
@@ -4763,7 +4763,7 @@
           "text": " it."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 467.68,
@@ -4920,7 +4920,7 @@
           "text": " characteristics."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 485.0,
@@ -4998,7 +4998,7 @@
           "text": " colors"
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 489.72,
@@ -5021,7 +5021,7 @@
           "text": " lines."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 492.78,
@@ -5407,7 +5407,7 @@
           "text": " appropriate."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 528.72,
@@ -5731,7 +5731,7 @@
           "text": " shortfish."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 580.43,
@@ -6091,7 +6091,7 @@
           "text": " it."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 645.89,
@@ -6582,7 +6582,7 @@
           "text": " width."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 724.73,
@@ -6620,7 +6620,7 @@
           "text": " black."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 732.62,
@@ -6678,7 +6678,7 @@
           "text": " go."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 743.49,
@@ -6736,7 +6736,7 @@
           "text": " width."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 748.19,
@@ -6789,7 +6789,7 @@
           "text": " did."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 805.08,
@@ -6817,7 +6817,7 @@
           "text": " sheep."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 818.28,
@@ -6835,7 +6835,7 @@
           "text": " nice."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 820.12,
@@ -6903,7 +6903,7 @@
           "text": " butts."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 834.62,
@@ -6994,7 +6994,7 @@
           "text": " somewhere."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 846.72,
@@ -7037,7 +7037,7 @@
           "text": " writing."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 879.04,
@@ -7060,7 +7060,7 @@
           "text": " animals."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 881.42,
@@ -7098,7 +7098,7 @@
           "text": " thing."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 888.26,
@@ -7136,7 +7136,7 @@
           "text": " her."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 891.6,
@@ -7179,7 +7179,7 @@
           "text": " head."
         }
       ],
-      "speaker_id": "SPEAKER_01"
+      "speaker_id": "SPEAKER_02"
     },
     {
       "start": 969.64,
@@ -7192,7 +7192,7 @@
           "text": " Sweet."
         }
       ],
-      "speaker_id": "SPEAKER_01"
+      "speaker_id": "SPEAKER_02"
     },
     {
       "start": 971.38,
@@ -7230,7 +7230,7 @@
           "text": " is?"
         }
       ],
-      "speaker_id": "SPEAKER_03"
+      "speaker_id": "SPEAKER_02"
     },
     {
       "start": 975.62,
@@ -7243,7 +7243,7 @@
           "text": " Garfield."
         }
       ],
-      "speaker_id": "SPEAKER_03"
+      "speaker_id": "SPEAKER_02"
     },
     {
       "start": 990.54,
@@ -7266,7 +7266,7 @@
           "text": " blank?"
         }
       ],
-      "speaker_id": "SPEAKER_01"
+      "speaker_id": "SPEAKER_02"
     },
     {
       "start": 996.62,
@@ -7478,7 +7478,7 @@
           "text": " street?"
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1058.25,
@@ -7648,7 +7648,7 @@
           "text": " now."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1088.44,
@@ -7731,7 +7731,7 @@
           "text": " whiteboard,"
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1091.92,
@@ -7764,7 +7764,7 @@
           "text": " ahead."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1094.86,
@@ -7939,7 +7939,7 @@
           "text": " control,"
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1121.17,
@@ -7977,7 +7977,7 @@
           "text": " euros."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1124.35,
@@ -8000,7 +8000,7 @@
           "text": " price."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1126.31,
@@ -8043,7 +8043,7 @@
           "text": " euros."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1129.61,
@@ -8106,7 +8106,7 @@
           "text": " controls."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1133.97,
@@ -8159,7 +8159,7 @@
           "text": " aims."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1137.69,
@@ -8192,7 +8192,7 @@
           "text": " international."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1140.01,
@@ -8245,7 +8245,7 @@
           "text": " users,"
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1143.39,
@@ -8273,7 +8273,7 @@
           "text": " cultures,"
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1144.83,
@@ -8316,7 +8316,7 @@
           "text": " well."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1149.13,
@@ -8359,7 +8359,7 @@
           "text": " stadium."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1152.27,
@@ -8422,7 +8422,7 @@
           "text": " euros."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1159.35,
@@ -8480,7 +8480,7 @@
           "text": " mind"
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1162.27,
@@ -8538,7 +8538,7 @@
           "text": " inside."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1168.41,
@@ -8609,7 +8609,7 @@
           "text": " points."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1173.91,
@@ -8652,7 +8652,7 @@
           "text": " million."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1177.69,
@@ -8720,7 +8720,7 @@
           "text": " on."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1183.73,
@@ -8773,7 +8773,7 @@
           "text": " euros."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1189.4,
@@ -8879,7 +8879,7 @@
           "text": " discussion."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1198.16,
@@ -9019,7 +9019,7 @@
           "text": " timing."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1209.9,
@@ -9117,7 +9117,7 @@
           "text": " screen?"
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1215.24,
@@ -9279,7 +9279,7 @@
           "text": " now."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1237.18,
@@ -9297,7 +9297,7 @@
           "text": " off."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1240.16,
@@ -9320,7 +9320,7 @@
           "text": " laptops."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1246.89,
@@ -9343,7 +9343,7 @@
           "text": " are."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1248.39,
@@ -9356,7 +9356,7 @@
           "text": " Nice."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1250.47,
@@ -9399,7 +9399,7 @@
           "text": " controls."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1256.85,
@@ -9482,7 +9482,7 @@
           "text": " ones."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1262.03,
@@ -9520,7 +9520,7 @@
           "text": " other."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1264.25,
@@ -9538,7 +9538,7 @@
           "text": " really."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1268.81,
@@ -9596,7 +9596,7 @@
           "text": " player."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1272.21,
@@ -9714,7 +9714,7 @@
           "text": " player."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1280.05,
@@ -9812,7 +9812,7 @@
           "text": " all."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1284.75,
@@ -9850,7 +9850,7 @@
           "text": " home."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1287.83,
@@ -9908,7 +9908,7 @@
           "text": " it."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1293.03,
@@ -10012,7 +10012,7 @@
           "text": " infrared."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1299.11,
@@ -10065,7 +10065,7 @@
           "text": " room."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1303.21,
@@ -10133,7 +10133,7 @@
           "text": " floor."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1308.23,
@@ -10211,7 +10211,7 @@
           "text": " downstairs."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1313.81,
@@ -10274,7 +10274,7 @@
           "text": " floor."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1316.75,
@@ -10312,7 +10312,7 @@
           "text": " thing."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1322.97,
@@ -10405,7 +10405,7 @@
           "text": " control,"
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1331.33,
@@ -10453,7 +10453,7 @@
           "text": " well."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1336.09,
@@ -10529,7 +10529,7 @@
           "text": " again."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1339.87,
@@ -10552,7 +10552,7 @@
           "text": " nice."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_02"
     },
     {
       "start": 1341.43,
@@ -10585,7 +10585,7 @@
           "text": " functions."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1345.71,
@@ -10598,7 +10598,7 @@
           "text": " Yeah."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1348.51,
@@ -10666,7 +10666,7 @@
           "text": " infrared."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1353.81,
@@ -10729,7 +10729,7 @@
           "text": " costs."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1357.61,
@@ -10782,7 +10782,7 @@
           "text": " think."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1360.51,
@@ -10850,7 +10850,7 @@
           "text": " that."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1366.19,
@@ -10888,7 +10888,7 @@
           "text": " control."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1370.37,
@@ -10921,7 +10921,7 @@
           "text": " it..."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1373.9,
@@ -10969,7 +10969,7 @@
           "text": "-proof."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1376.7,
@@ -11035,7 +11035,7 @@
           "text": " lot."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1382.2,
@@ -11053,7 +11053,7 @@
           "text": " mind."
         }
       ],
-      "speaker_id": "SPEAKER_01"
+      "speaker_id": "SPEAKER_02"
     },
     {
       "start": 1386.06,
@@ -11076,7 +11076,7 @@
           "text": " proof."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_02"
     },
     {
       "start": 1389.76,
@@ -11134,7 +11134,7 @@
           "text": " of."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1395.92,
@@ -11202,7 +11202,7 @@
           "text": " folder."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1401.3,
@@ -11235,7 +11235,7 @@
           "text": " thing."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1403.3,
@@ -11313,7 +11313,7 @@
           "text": " it."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1408.44,
@@ -11341,7 +11341,7 @@
           "text": " see..."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1409.58,
@@ -11359,7 +11359,7 @@
           "text": " status."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1410.54,
@@ -11372,7 +11372,7 @@
           "text": " Okay."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1410.8,
@@ -11415,7 +11415,7 @@
           "text": " battery."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1414.29,
@@ -11468,7 +11468,7 @@
           "text": " costs."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1418.37,
@@ -11481,7 +11481,7 @@
           "text": " Yeah."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1418.93,
@@ -11524,7 +11524,7 @@
           "text": " too."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1421.63,
@@ -11562,7 +11562,7 @@
           "text": " lead."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1424.05,
@@ -11585,7 +11585,7 @@
           "text": " know."
         }
       ],
-      "speaker_id": "SPEAKER_02"
+      "speaker_id": "SPEAKER_03"
     },
     {
       "start": 1425.47,
@@ -11741,7 +11741,7 @@
           "text": " presentation?"
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1436.87,
@@ -11764,7 +11764,7 @@
           "text": " presentation?"
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1438.87,
@@ -11777,7 +11777,7 @@
           "text": " Nope."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1441.22,
@@ -11805,7 +11805,7 @@
           "text": " so."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1442.42,
@@ -11818,7 +11818,7 @@
           "text": " Nope."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1443.7,
@@ -11831,7 +11831,7 @@
           "text": " Okay."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1444.36,
@@ -11899,7 +11899,7 @@
           "text": " folder."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1448.9,
@@ -11937,7 +11937,7 @@
           "text": " work..."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1451.46,
@@ -11960,7 +11960,7 @@
           "text": " now."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1453.56,
@@ -11973,7 +11973,7 @@
           "text": " Okay."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1455.02,
@@ -12026,7 +12026,7 @@
           "text": " projects."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1468.14,
@@ -12039,7 +12039,7 @@
           "text": " Okay."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1468.48,
@@ -12102,7 +12102,7 @@
           "text": " think."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1474.04,
@@ -12115,7 +12115,7 @@
           "text": " Okay."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1474.56,
@@ -12138,7 +12138,7 @@
           "text": " luck."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     },
     {
       "start": 1475.4,
@@ -12151,24 +12151,29 @@
           "text": " Yep."
         }
       ],
-      "speaker_id": "SPEAKER_00"
+      "speaker_id": "SPEAKER_01"
     }
   ],
   "transcript": "Good morning, I see you'll find your places, everybody's sitting on the right place, I guess so, first I'll introduce myself, I don't know if everybody knows me so, I'm Bart, hello, Bart, welcome, let's see, let's start off with a little presentation. First I'll tell you a little bit about the setting, you can see a few cameras here, they'll record our actions, and you'll have wires and microphones, they'll record your voice. There are also some microphones there, but you don't have to pay a lot of attention on those because it will disappear when you don't intend to do it. This is our project documents folder, there are some notes in it already I see, some documents. I'll start with the presentation kick off, being modified by the administrator. Okay, let's do it read only. Well, I don't know if you've noticed, but we're working for Real Reaction, it's a company in electronics, we put fashion in electronics, we make it work, we put a lot of effort in design and in the product itself. I'm Bart Boet, I'm a project manager, so I'll direct you through the project. This is our agenda, we have our opening acquaintance tool training project plan discussion closing, maybe I can sit down, then I can take some notes, or let's see, maybe you can take the minutes once in a while. Sure. I don't know, it's not a lot of work, but just, if you hear something, write it down, just write it down. As you can see, it's the opening acquaintance tool training, acquaintance is a point we've done a bit. Have you all seen the corporate website already? Yep, that's it. Have you seen any flaws in it? I think I found one. I'm sorry, I paid much attention to it, but... I'll see if it works this way. No, it doesn't work here. Okay, no problem. But on the corporate information side, there was real remote instead of real reaction. Real remote is not really the company we are, but it's just a little. Okay, what are we going to do? Our project aim is, as you can see, a new remote control. It has to be original, trendy, and user-friendly. So these are the points why we also hired you. We've got the marketing expert for the trendy and user-friendly look. And the industrial designer, that's also user-friendly and a bit original. And we've got our user interface designer. That's about the new remote control. Our project method is, there are three phases we're going through. First is functional design, individual work, meetings. After the functional design, then the conceptual design and the detailed design. I had some role indications on here, but I think you know it already by yourself. The industrial designer is going to work on the working design, components design, and a bit of the look and feel design. The user interface designer is going to do the technical function design, user interface concept, and user interface design. And the marketing expert is doing a little bit of user-requirement specification, trend-watching, and product evaluation. So that's a bit what you're going to do. But that will be all worked out in other meetings. Then we've got our first tool training. We're going to work with a lot of high-tech tools here. So it's handy if we have a little bit of training first. As you can see, we've got the smart boards here and here, and the white boards. In the white board here, there's a little toolbar on this side. Here are some functions you can save. These functions we don't have anything to do with. Only undo, you can undo a little piece of drawing. A blank new document for each person. Select a pen, razor. Capture where you don't have to do anything with. Then we've got our pen. This pen. It's really funny because you can draw with it on this page. In the, I think it is, format, you can also select the current color and the line width. But then first you have to select the pen function. But we're going to work with it in a minute. That's very simple, and it's easy to draw your findings and drawings in there. Then a short thing about documents. We've got our shared folder. Project documents, I think. You will find that already because there are a lot of documents in it already, so it will be okay. These are available on the smart boards as well. If you have a document you want to show, just open it from the folder. Here is the simple toolbar. It's what I just said. Save, print, move back or forward one page. You can switch between the different drawings. Then we're going to try out the white board. As you can see, we're going to draw an animal. Just to get a bit familiar with it. Mouse was running away. Is anybody playing with the mouse? We're going to draw an animal. Just sum up a few of its favorite characteristics. The only thing we have to look after is that we use different colors and different lines. I can start from now. You can use this pen by holding it like a little child. If you hold it like this, the sensors will get blocked and the drawing won't get good. Another thing is you have to be a bit slow. If you're going to draw really fast, the pen won't hold up. We choose format, current color. I think gray is appropriate. Then the line width. I think seven will be nice. Now you will see my drawing capabilities. These are not very much. You have to do it real slow. I was trying to draw a dolphin. I think his nose has to be a little bit close. I'm thinking about a shortfish. It's a bit of a shortfish. Now we've got another function. We've got the eraser. You can undo this easily. I've got to write down a few of its characteristics. You've got no text tool? No. This is typically an undo action. Maybe you have to hold it a bit upside down. I think that's it. If you want to do it like this, it will be a stripe. I don't know, I'm just trying. This is not my work. Maybe you have to... I think it wants to draw another animal. It lives for the fun. It's my characteristic about the dolphin. It lives for the fun. Now I'm going to hand over the pen on the new blank sheet to you. Go ahead. Thank you. I'm going to use a different line width. I'm going to draw in black. I'm not much of an artist, but here we go. Maybe it's easier to draw with a smaller line width. This is going a lot better than I did. This is my sheep. It's nice. With, of course, blue dot they always get sprayed on their butts. It's a real dead sheep for recognition. Maybe you can also write your name somewhere. They go really slow when you're writing. They're brilliant animals. That's just a little me thing. I'll pass the pen to her. I'm just going to draw its head. Sweet. Do you know what it is? Garfield. Use the blank? I was going to draw a cat, too, so I'll just try something else. Something different than Garfield. Mine is a bit more skinny. Is it your cat or did you find him on the street? It's supposed to be a cat. I like cats because they are independent. Okay. That's pretty clear. Everybody knows how to work with the whiteboard now. If you have any ideas or if you want to draw anything on the whiteboard, just ask and go ahead. It's pretty easy. And a haunted whiteboard. We've got the tool introduction. We move along to the project finance. As you can see, for a remote control, the selling price is 25 euros. Our selling price. Our profit aim is 50 million euros. That's the least we have to get from our remote controls. We have to work together to reach our aims. We can do it international. We have to focus on different kinds of users, different kinds of cultures, and different kinds of trends, as well. But that's all in the later stadium. Our production cost can be a maximum of 12.5 euros. That's also a point we have to keep in mind that we won't make remote controls with small televisions inside. It won't work. So I'll just try to remember these points. Selling price 25, profit aims 50 million. But more important is the international market we're trying to focus on. And production costs a maximum of 12.5 euros. So that leads us to our little discussion. We've got about 5 or 10 minutes left for discussion. So I'm going to sit down and think. It's easier. I've got a message. Five minutes. That's a good timing. So just on the side note, why is it my laptop is only giving me a black screen? Maybe you have to say the magic word. Does it do anything? Maybe you have to just clap it down, back up again. It's off now. It's off. It's those laptops. There we are. Nice. But everybody has experiences with remote controls. And I mean, not the ordinary remote controls, but also a little bit different ones. Like you can use for other. No, really. Kind of broad TV at home and the DVD player. So we got a lot of remote controls, one for the TV, one for the video recorder, one for the DVD player. And I think it would be best to just make one remote control that can operate them all. Yeah, I've got one at home. You can program, I think, eight different devices in it. And you can use it for your television. Anything else. And it also operates on infrared. So you've got a little device inside your room. And then you can operate it from the third or second floor. So that's pretty handy when you have a video recorder or DVD player downstairs. You've got a link to your TV on the second floor. So that's a pretty handy thing. But only the, I think, if you can put different kind of devices in one remote control, it makes it a lot easier as well. It's good to remember. So I think you can take minutes again. Yeah, it's nice. So we want different functions. Yeah. And we can maybe see if we can do something with infrared. But I don't know if it will exceed the production costs. There's something we have to find out, I think. Yeah, but that would be really good if we could do that. And other functions for remote control. Maybe we can make it... I think it has to be shock-proof. Shock-proof? My remote control tends to fall a lot. Never mind. What a proof. So these are a few things we can think of. I will put the minutes from this meeting in our project folder. Yeah, one other little thing. I thought it might be handy to put a battery status display on it. So I can see... Battery status. Okay. How much is left in the battery. But they'll also really drag up the production costs. Yeah. We'll have to see about that, too. But maybe just a little lead. I don't know. That's an idea as well. Other ideas? Quick ideas? Nope. They were all mentioned. Okay. Any questions about this presentation? Click of presentation? Nope. I don't think so. Nope. Okay. Then I'll put the minutes from this meeting in the project folder. And then we can all work... Finish meeting now. Okay. And we can all work on our own projects. Okay. Then I'll meet you in about half an hour, I think. Okay. So good luck. Yep.",
   "diarization": {
-    "method": "ECAPA-TDNN speaker embeddings per transcript segment + agglomerative clustering",
+    "method": "ECAPA-TDNN speaker embeddings per transcript segment + clustering",
     "granularity": "segment (one speaker per Whisper segment; overlapping speech not modelled)",
+    "clustering_method": "kmeans",
+    "tiny_clusters_merged": 0,
+    "min_speaker_seconds": 15.0,
     "requested_num_speakers": 4,
     "num_speakers_found": 4,
     "speaker_seconds": {
-      "SPEAKER_00": 682.36,
-      "SPEAKER_01": 10.5,
-      "SPEAKER_02": 125.13,
-      "SPEAKER_03": 2.36
+      "SPEAKER_00": 278.81,
+      "SPEAKER_01": 401.21,
+      "SPEAKER_02": 47.18,
+      "SPEAKER_03": 93.15
     },
     "segments_total": 255,
     "segments_clustered": 218,
     "segments_short_filled": 37,
-    "processing_time_seconds": 182.07
+    "embeddings_from_cache": false,
+    "processing_time_seconds": 188.15,
+    "warnings": []
   }
 }

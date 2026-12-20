@@ -5,7 +5,7 @@
 [00:01:21] SPEAKER_03: Okay. And I'm a marketing person. I want to figure out how to sell them.
 [00:01:27] SPEAKER_02: And your name is? My name is Eileen. Okay. Yeah, I'm John V. I'm my role as industrial designer
 [00:01:35] SPEAKER_02: and my responsibilities are deal with the technical functional designs and specifications of user
-[00:01:44] SPEAKER_01: interface and dealing with user interface design. Very good. And as you already know,
+[00:01:44] SPEAKER_02: interface and dealing with user interface design. Very good. And as you already know,
 [00:01:49] SPEAKER_01: I'm Betsy. I'm the project manager for today. So why don't we look at the presentation to see what
 [00:01:56] SPEAKER_01: we really are supposed to do? Okay. Yes, opening, quaintance, tool training. Well, the tools,
 [00:02:07] SPEAKER_01: I think we already, I guess the tool is really the computer as far as I can see.
@@ -18,17 +18,17 @@
 [00:03:29] SPEAKER_01: what we have come up with. The same goes for the conceptual design. There will be individual work
 [00:03:36] SPEAKER_01: and then discussion afterwards. Detailed design. Okay. Same thing, basically.
 [00:03:42] SPEAKER_03: Three different types of design that we're going to be concerned with.
-[00:03:45] SPEAKER_03: Mm-hmm. I can't write this thing. Maybe we should redesign it.
+[00:03:45] SPEAKER_00: Mm-hmm. I can't write this thing. Maybe we should redesign it.
 [00:04:11] SPEAKER_03: Yes. After we finish the remote control, we'll get to that.
 [00:04:19] SPEAKER_01: Then tool training, try out the whiteboard, but it's even control their favorite animal. Does
 [00:04:24] SPEAKER_01: anybody want to go and see how the whiteboard works so that in case we have to in the next
 [00:04:30] SPEAKER_01: meeting present something on the whiteboard, you want to go Eileen and. Okay, I'll see what
 [00:04:36] SPEAKER_03: I can do. Without hanging yourself. See if I remember how to draw a kitty cat or a rabbit or something.
 [00:04:47] SPEAKER_01: And remember you have to press so it works. So that it will record. Okay.
-[00:04:56] SPEAKER_03: Traditional kitty cat. That's a fat cat. I'm a very fat cat.
+[00:04:56] SPEAKER_00: Traditional kitty cat. That's a fat cat. I'm a very fat cat.
 [00:05:15] SPEAKER_01: And it likes to sit like that. Okay. Okay. And you're Francine, right? Would you like just to
 [00:05:23] SPEAKER_01: see how it feels so that you have a little idea? Am I supposed to wipe off that? No, no, no, that's
-[00:05:31] SPEAKER_03: okay. No, okay. I don't know. Get to that later. Okay. What should I draw? I'm going to draw a snake.
+[00:05:31] SPEAKER_00: okay. No, okay. I don't know. Get to that later. Okay. What should I draw? I'm going to draw a snake.
 [00:05:56] SPEAKER_03: Oh, okay. I hope the kitty cat is hungry because I don't like snakes.
 [00:06:07] SPEAKER_01: Here's a project finance, which of course we all have to think about when we design this thing.
 [00:06:13] SPEAKER_01: Selling price is supposed to be 25 euro. Profit aim for the company is 50 million euro.
@@ -44,7 +44,7 @@
 [00:07:42] SPEAKER_02: remote should be very compact. Small, right. Those which we get here nowadays, it's very long.
 [00:07:49] SPEAKER_02: And it should have multipurpose, like the remote control which we use for TV, it should be used
 [00:07:57] SPEAKER_02: for some other purpose also, like controlling the temperature inside the house or for air
-[00:08:04] SPEAKER_01: conditioners or for heating systems. So it should be a multifunctional gadget that would
+[00:08:04] SPEAKER_02: conditioners or for heating systems. So it should be a multifunctional gadget that would
 [00:08:11] SPEAKER_01: control all your household machines, basically. 12.50 euros per. Well, who knows if we get a really
 [00:08:25] SPEAKER_03: good designer, maybe we can do that. We certainly can try to, I agree with her, that to market
 [00:08:31] SPEAKER_03: something successfully, it should do some more things. It should be something new, it should
@@ -78,14 +78,14 @@
 [00:11:05] SPEAKER_03: Because you're silly, because people are silly.
 [00:11:07] SPEAKER_01: Oh yeah, well, but then those people, we can't help everybody.
 [00:11:10] SPEAKER_03: Well, if we're like on top of your bookcase and you usually kept it on the coffee table,
-[00:11:17] SPEAKER_03: you know, you have to move along.
+[00:11:17] SPEAKER_01: you know, you have to move along.
 [00:11:19] SPEAKER_01: Yeah, we have to move along, but I think we have some good points to start
 [00:11:23] SPEAKER_01: with here. Okay, the next meeting will be in 30 minutes.
 [00:11:28] SPEAKER_01: I think you all, did you get the notices on your computer for this?
 [00:11:32] SPEAKER_01: Okay, so will you get the notice?
 [00:11:36] SPEAKER_01: The working design, I guess that's the function ID.
 [00:11:41] SPEAKER_01: Who is this industrial designer?
-[00:11:43] SPEAKER_01: Yeah, that's you.
+[00:11:43] SPEAKER_02: Yeah, that's you.
 [00:11:44] SPEAKER_02: Yeah, it's functional.
 [00:11:45] SPEAKER_02: Yeah, exactly.
 [00:11:46] SPEAKER_01: Okay, so we're looking for a working design when we come back.

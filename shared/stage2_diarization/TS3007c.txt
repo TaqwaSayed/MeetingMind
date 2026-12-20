@@ -1,236 +1,236 @@
 [00:00:02] SPEAKER_00: Hello again, hey project manager. Project manager, I have something to tell you. I have a little problem with my laptop
 [00:00:12] SPEAKER_00: Okay, so I had a little less time to complete. Okay
-[00:00:27] SPEAKER_00: What was it?
+[00:00:27] SPEAKER_01: What was it?
 [00:00:29] SPEAKER_00: It didn't work anymore. The laptop. The entire windows. It hung.
-[00:00:34] SPEAKER_01: It hung.
-[00:00:40] SPEAKER_00: Project manager. Yes.
-[00:00:44] SPEAKER_00: Yes, our project manager. Your project manager.
-[00:00:49] SPEAKER_00: Welcome to the conceptual design meeting for real reaction.
-[00:00:56] SPEAKER_00: Hello again, it's the same as last time.
-[00:01:02] SPEAKER_00: Also this time there will be three presentations and we
-[00:01:06] SPEAKER_00: must reach a decision on the remote control concepts.
-[00:01:14] SPEAKER_00: And at the end I
-[00:01:17] SPEAKER_00: when I finish it off I have some info from a master class. I
-[00:01:33] SPEAKER_00: The concepts on we where we must reach a decision on
-[00:01:41] SPEAKER_00: Are from our of two sorts component concepts and user interface concepts
-[00:01:48] SPEAKER_00: the first one is really about the
-[00:01:52] SPEAKER_00: total package with
-[00:01:53] SPEAKER_00: Well, we have decided to do with a touchscreen, but mr. Be a case around it. So it won't be
-[00:02:01] SPEAKER_00: as breakable
-[00:02:03] SPEAKER_00: How about the energy? Can you can you reload it or just berries which you must act change?
-[00:02:10] SPEAKER_00: the user interface concept
-[00:02:12] SPEAKER_00: with the type and
-[00:02:14] SPEAKER_00: the supplement so where to put what button and
-[00:02:20] SPEAKER_00: I would say yes, can you begin? Yeah, sure. Okay. At the end I will take notes
-[00:02:26] SPEAKER_00: Okay, and the minutes will be at the share folder
-[00:02:35] SPEAKER_02: Figures this one, huh, right? Well, I'll be talking about components
-[00:02:52] SPEAKER_02: What I did was I reviewed previously used items by two two different
-[00:03:00] SPEAKER_02: age groups
-[00:03:01] SPEAKER_02: below 45 and above and
-[00:03:04] SPEAKER_02: I just
-[00:03:05] SPEAKER_02: Watched what the differences are and checked. Well, what to do we want and how can we?
-[00:03:12] SPEAKER_02: Aim at the target group. Well, what I found was that a senior
-[00:03:20] SPEAKER_02: Senior citizens
-[00:03:24] SPEAKER_02: It's okay
-[00:03:26] SPEAKER_02: Then well, they like more they like the traditional materials like wood and such more wooden chrome and
-[00:03:34] SPEAKER_02: They like straightforward shapes
-[00:03:37] SPEAKER_02: And
-[00:03:38] SPEAKER_02: I think they like luxurious styles where whereas the young and dynamic they like a more soft materials
-[00:03:45] SPEAKER_02: think of the tilly-tubbies for instance
-[00:03:48] SPEAKER_02: soft and fluffy and colorful and
-[00:03:51] SPEAKER_02: Well shapes are curved and round you get the picture and that they like sports and gaming and that gives them
-[00:03:59] SPEAKER_02: vitality
-[00:04:01] SPEAKER_00: So well one little question about the material
-[00:04:05] SPEAKER_00: Yeah, yeah, a soft material for a remote
-[00:04:10] SPEAKER_02: I'll get to that. You'll see
-[00:04:14] SPEAKER_02: First off, let's start with the energy. I had a choice between a few different
-[00:04:19] SPEAKER_02: sources
-[00:04:20] SPEAKER_02: But the two basic sources that I found were the best possible with a battery versus kinetic or kinetic
-[00:04:27] SPEAKER_02: That's when you move something then it gets energy
-[00:04:31] SPEAKER_02: I figured well, that's kind of high-tech when when you have a remote control that well when you pick it up
-[00:04:36] SPEAKER_02: It has power that would be actually very nice. I figured but we could also use a battery. That's never
-[00:04:43] SPEAKER_00: When the power gets low you have to shake it. Yeah. Yeah, you just have to shake it around
-[00:04:48] SPEAKER_02: And then then it has some more energy
-[00:04:52] SPEAKER_02: Well, you could just go for a better or you could go for both
+[00:00:34] SPEAKER_00: It hung.
+[00:00:40] SPEAKER_01: Project manager. Yes.
+[00:00:44] SPEAKER_01: Yes, our project manager. Your project manager.
+[00:00:49] SPEAKER_02: Welcome to the conceptual design meeting for real reaction.
+[00:00:56] SPEAKER_02: Hello again, it's the same as last time.
+[00:01:02] SPEAKER_02: Also this time there will be three presentations and we
+[00:01:06] SPEAKER_02: must reach a decision on the remote control concepts.
+[00:01:14] SPEAKER_02: And at the end I
+[00:01:17] SPEAKER_02: when I finish it off I have some info from a master class. I
+[00:01:33] SPEAKER_02: The concepts on we where we must reach a decision on
+[00:01:41] SPEAKER_02: Are from our of two sorts component concepts and user interface concepts
+[00:01:48] SPEAKER_02: the first one is really about the
+[00:01:52] SPEAKER_02: total package with
+[00:01:53] SPEAKER_02: Well, we have decided to do with a touchscreen, but mr. Be a case around it. So it won't be
+[00:02:01] SPEAKER_02: as breakable
+[00:02:03] SPEAKER_02: How about the energy? Can you can you reload it or just berries which you must act change?
+[00:02:10] SPEAKER_02: the user interface concept
+[00:02:12] SPEAKER_02: with the type and
+[00:02:14] SPEAKER_02: the supplement so where to put what button and
+[00:02:20] SPEAKER_02: I would say yes, can you begin? Yeah, sure. Okay. At the end I will take notes
+[00:02:26] SPEAKER_02: Okay, and the minutes will be at the share folder
+[00:02:35] SPEAKER_03: Figures this one, huh, right? Well, I'll be talking about components
+[00:02:52] SPEAKER_03: What I did was I reviewed previously used items by two two different
+[00:03:00] SPEAKER_03: age groups
+[00:03:01] SPEAKER_03: below 45 and above and
+[00:03:04] SPEAKER_03: I just
+[00:03:05] SPEAKER_03: Watched what the differences are and checked. Well, what to do we want and how can we?
+[00:03:12] SPEAKER_03: Aim at the target group. Well, what I found was that a senior
+[00:03:20] SPEAKER_03: Senior citizens
+[00:03:24] SPEAKER_03: It's okay
+[00:03:26] SPEAKER_03: Then well, they like more they like the traditional materials like wood and such more wooden chrome and
+[00:03:34] SPEAKER_03: They like straightforward shapes
+[00:03:37] SPEAKER_03: And
+[00:03:38] SPEAKER_03: I think they like luxurious styles where whereas the young and dynamic they like a more soft materials
+[00:03:45] SPEAKER_03: think of the tilly-tubbies for instance
+[00:03:48] SPEAKER_03: soft and fluffy and colorful and
+[00:03:51] SPEAKER_03: Well shapes are curved and round you get the picture and that they like sports and gaming and that gives them
+[00:03:59] SPEAKER_03: vitality
+[00:04:01] SPEAKER_02: So well one little question about the material
+[00:04:05] SPEAKER_02: Yeah, yeah, a soft material for a remote
+[00:04:10] SPEAKER_03: I'll get to that. You'll see
+[00:04:14] SPEAKER_03: First off, let's start with the energy. I had a choice between a few different
+[00:04:19] SPEAKER_03: sources
+[00:04:20] SPEAKER_03: But the two basic sources that I found were the best possible with a battery versus kinetic or kinetic
+[00:04:27] SPEAKER_03: That's when you move something then it gets energy
+[00:04:31] SPEAKER_03: I figured well, that's kind of high-tech when when you have a remote control that well when you pick it up
+[00:04:36] SPEAKER_03: It has power that would be actually very nice. I figured but we could also use a battery. That's never
+[00:04:43] SPEAKER_01: When the power gets low you have to shake it. Yeah. Yeah, you just have to shake it around
+[00:04:48] SPEAKER_03: And then then it has some more energy
+[00:04:52] SPEAKER_03: Well, you could just go for a better or you could go for both
 [00:04:55] SPEAKER_00: Have you considered the option of using a solar panel? Yeah, I actually did but
-[00:05:01] SPEAKER_02: The thing is about solar panels. You have to have light
-[00:05:05] SPEAKER_02: Well some light preferably
-[00:05:08] SPEAKER_02: And you could you could use normal light
-[00:05:11] SPEAKER_02: But you wouldn't get the same amount of energy that you would from a battery or something for ultimate
-[00:05:18] SPEAKER_02: Use of solar panels you could actually use you could use solar panels, but
-[00:05:23] SPEAKER_02: Yeah, you'd have to implement them into the remote control leaving you a bit less space for
-[00:05:31] SPEAKER_02: Interface, yeah
-[00:05:32] SPEAKER_02: So it was actually I just I figured that well seeing that you'll always be within the
-[00:05:41] SPEAKER_02: Distance of TV and from TV that comes a whole bunch of light
-[00:05:45] SPEAKER_02: so it would actually power itself from the TV, but
-[00:05:49] SPEAKER_02: You just take up all the space and you wouldn't have to full amount of power actually used
-[00:05:56] SPEAKER_02: I prefer kinetic because it's well the costs aren't that much higher and
-[00:06:03] SPEAKER_02: It's just a bit more high-tech than a normal battery
-[00:06:06] SPEAKER_00: Yeah, but you don't move a remote
-[00:06:08] SPEAKER_02: No, but well, you pick it up and you press buttons and
-[00:06:11] SPEAKER_00: That's enough to keep the energy level
-[00:06:15] SPEAKER_02: Yeah, well actually it is and if it isn't you just shake it a bit and
-[00:06:20] SPEAKER_02: Would power up again, but what like said you could you could use a battery that you just keep on the recharging whenever it moves
-[00:06:27] SPEAKER_00: And for us you just juice on the battery and when the battery doesn't work. I usually shake it too
-[00:06:35] SPEAKER_00: Exactly
-[00:06:41] SPEAKER_02: Well furthermore you we
-[00:06:43] SPEAKER_02: Checked the cases we have different options concerning the case. Yeah, are you saying you simply had a basic
-[00:06:51] SPEAKER_02: Standard model was kind of squared and I figured that's a bit boring
-[00:06:56] SPEAKER_02: So you we could go for the single curve or a double curve single curve. It's just well
-[00:07:02] SPEAKER_02: You know, it's just a nice curve
-[00:07:05] SPEAKER_02: Or but you could go in a double curve and that's like several different dimensions that gives you a whole new
-[00:07:12] SPEAKER_02: Dynamic dynamic loop. Yeah, that gives you a younger and more high-tech look. I figured but that
-[00:07:18] SPEAKER_02: Will discuss it later, but are you going to draw it?
-[00:07:23] SPEAKER_02: What?
-[00:07:24] SPEAKER_02: You want me to draw? Yeah in 3d. Yeah
-[00:07:28] SPEAKER_00: I can't imagine
-[00:07:31] SPEAKER_02: Yeah, I could I could show you I could show you well, let's say you
-[00:07:39] SPEAKER_02: Yeah, let's say that's your standard
-[00:07:43] SPEAKER_02: Design
-[00:07:49] SPEAKER_02: That's a bit your standard design, but you could actually go like
-[00:07:53] SPEAKER_02: something like this and then in 3d effect you could go
-[00:08:05] SPEAKER_02: So you just
-[00:08:07] SPEAKER_02: Yeah, this is a bit difficult. I didn't take a major in art
-[00:08:13] SPEAKER_02: But but you could have a whole new the back
-[00:08:16] SPEAKER_02: The depth you could you could just play around a bit with you. You don't have to use standard
-[00:08:23] SPEAKER_02: Artistic, yeah, you could it leaves more space for creativity. Okay, it might be an idea, but just
-[00:08:30] SPEAKER_02: well furthermore, well
-[00:08:33] SPEAKER_02: Plastic versus rubber we could choose whatever what's better plastic or rubber. I
-[00:08:38] SPEAKER_02: Prefer rubber because it feels yeah, it's soft. Yeah, it's soft and
-[00:08:46] SPEAKER_02: Yeah, I mean
-[00:08:48] SPEAKER_02: plastic as plastic also has a cheap feeling to it like plastic
-[00:08:52] SPEAKER_02: You I usually associate plastic with something that's cheap, but that's maybe just me but
-[00:08:59] SPEAKER_02: we could
-[00:09:01] SPEAKER_02: Talk about a layer
-[00:09:03] SPEAKER_02: Furthermore buttons traditional or a touchscreen while we discussed it in a previous meeting, so I figured
-[00:09:11] SPEAKER_02: just leave it at the LCD and
-[00:09:14] SPEAKER_02: Chipset well if we are going to use traditional buttons, we could go with a simple chipset
-[00:09:20] SPEAKER_02: but if we decide to go on a
-[00:09:25] SPEAKER_02: LCD screen we would use and we have to use an advanced chipset and that would bring
-[00:09:31] SPEAKER_02: Necessary cost with it. So that's something we have to keep in mind if it isn't manageable budget wise
-[00:09:37] SPEAKER_02: we'd have to go over to
-[00:09:39] SPEAKER_00: This is too simple buttons. Well, I think we're going to sell tell ten millions of them
-[00:09:46] SPEAKER_00: so I bet a big company in Korea or Taiwan like Samson
-[00:09:53] SPEAKER_00: Ingevers a big discount on the chips. Yeah, probably usually chips
-[00:09:59] SPEAKER_00: Aren't more expensive than one dollar. Yeah, probably but so
-[00:10:04] SPEAKER_02: But oh, yeah, that's that shouldn't be a really that shouldn't shouldn't be that big a issue
-[00:10:09] SPEAKER_02: Oh, I just had a put a big summary here so we could discuss a little bit
-[00:10:14] SPEAKER_02: What are your ideas when when concerning battery versus kinetic I think you should use kinetic as a backup
-[00:10:22] SPEAKER_02: Yeah, you should make sure combination combination
-[00:10:25] SPEAKER_02: And you use the battery and charge it up with kinetic when you pick it up it charges up like a net
-[00:10:32] SPEAKER_02: Yeah
-[00:10:33] SPEAKER_02: Thank you. Yeah. Yeah, I just like to watch from cycle. Yeah. Yeah, exactly. Well, what do you think I?
-[00:10:43] SPEAKER_00: Prefer both. Yeah, I'm blind. I'm combining. Okay
-[00:10:48] SPEAKER_02: Well, that would bring in some more cuts, but I mean
-[00:10:53] SPEAKER_02: Who cares, right?
-[00:10:55] SPEAKER_02: That's the project managers problem
-[00:10:59] SPEAKER_02: Yeah
-[00:11:02] SPEAKER_02: And
-[00:11:04] SPEAKER_02: And then we have single curve versus double curve
+[00:05:01] SPEAKER_03: The thing is about solar panels. You have to have light
+[00:05:05] SPEAKER_03: Well some light preferably
+[00:05:08] SPEAKER_03: And you could you could use normal light
+[00:05:11] SPEAKER_03: But you wouldn't get the same amount of energy that you would from a battery or something for ultimate
+[00:05:18] SPEAKER_03: Use of solar panels you could actually use you could use solar panels, but
+[00:05:23] SPEAKER_03: Yeah, you'd have to implement them into the remote control leaving you a bit less space for
+[00:05:31] SPEAKER_03: Interface, yeah
+[00:05:32] SPEAKER_03: So it was actually I just I figured that well seeing that you'll always be within the
+[00:05:41] SPEAKER_03: Distance of TV and from TV that comes a whole bunch of light
+[00:05:45] SPEAKER_03: so it would actually power itself from the TV, but
+[00:05:49] SPEAKER_03: You just take up all the space and you wouldn't have to full amount of power actually used
+[00:05:56] SPEAKER_03: I prefer kinetic because it's well the costs aren't that much higher and
+[00:06:03] SPEAKER_03: It's just a bit more high-tech than a normal battery
+[00:06:06] SPEAKER_02: Yeah, but you don't move a remote
+[00:06:08] SPEAKER_03: No, but well, you pick it up and you press buttons and
+[00:06:11] SPEAKER_02: That's enough to keep the energy level
+[00:06:15] SPEAKER_03: Yeah, well actually it is and if it isn't you just shake it a bit and
+[00:06:20] SPEAKER_03: Would power up again, but what like said you could you could use a battery that you just keep on the recharging whenever it moves
+[00:06:27] SPEAKER_01: And for us you just juice on the battery and when the battery doesn't work. I usually shake it too
+[00:06:35] SPEAKER_01: Exactly
+[00:06:41] SPEAKER_03: Well furthermore you we
+[00:06:43] SPEAKER_03: Checked the cases we have different options concerning the case. Yeah, are you saying you simply had a basic
+[00:06:51] SPEAKER_03: Standard model was kind of squared and I figured that's a bit boring
+[00:06:56] SPEAKER_03: So you we could go for the single curve or a double curve single curve. It's just well
+[00:07:02] SPEAKER_03: You know, it's just a nice curve
+[00:07:05] SPEAKER_03: Or but you could go in a double curve and that's like several different dimensions that gives you a whole new
+[00:07:12] SPEAKER_03: Dynamic dynamic loop. Yeah, that gives you a younger and more high-tech look. I figured but that
+[00:07:18] SPEAKER_03: Will discuss it later, but are you going to draw it?
+[00:07:23] SPEAKER_03: What?
+[00:07:24] SPEAKER_03: You want me to draw? Yeah in 3d. Yeah
+[00:07:28] SPEAKER_01: I can't imagine
+[00:07:31] SPEAKER_03: Yeah, I could I could show you I could show you well, let's say you
+[00:07:39] SPEAKER_03: Yeah, let's say that's your standard
+[00:07:43] SPEAKER_03: Design
+[00:07:49] SPEAKER_03: That's a bit your standard design, but you could actually go like
+[00:07:53] SPEAKER_03: something like this and then in 3d effect you could go
+[00:08:05] SPEAKER_03: So you just
+[00:08:07] SPEAKER_03: Yeah, this is a bit difficult. I didn't take a major in art
+[00:08:13] SPEAKER_03: But but you could have a whole new the back
+[00:08:16] SPEAKER_03: The depth you could you could just play around a bit with you. You don't have to use standard
+[00:08:23] SPEAKER_03: Artistic, yeah, you could it leaves more space for creativity. Okay, it might be an idea, but just
+[00:08:30] SPEAKER_03: well furthermore, well
+[00:08:33] SPEAKER_03: Plastic versus rubber we could choose whatever what's better plastic or rubber. I
+[00:08:38] SPEAKER_03: Prefer rubber because it feels yeah, it's soft. Yeah, it's soft and
+[00:08:46] SPEAKER_03: Yeah, I mean
+[00:08:48] SPEAKER_03: plastic as plastic also has a cheap feeling to it like plastic
+[00:08:52] SPEAKER_03: You I usually associate plastic with something that's cheap, but that's maybe just me but
+[00:08:59] SPEAKER_03: we could
+[00:09:01] SPEAKER_03: Talk about a layer
+[00:09:03] SPEAKER_03: Furthermore buttons traditional or a touchscreen while we discussed it in a previous meeting, so I figured
+[00:09:11] SPEAKER_03: just leave it at the LCD and
+[00:09:14] SPEAKER_03: Chipset well if we are going to use traditional buttons, we could go with a simple chipset
+[00:09:20] SPEAKER_03: but if we decide to go on a
+[00:09:25] SPEAKER_03: LCD screen we would use and we have to use an advanced chipset and that would bring
+[00:09:31] SPEAKER_03: Necessary cost with it. So that's something we have to keep in mind if it isn't manageable budget wise
+[00:09:37] SPEAKER_03: we'd have to go over to
+[00:09:39] SPEAKER_01: This is too simple buttons. Well, I think we're going to sell tell ten millions of them
+[00:09:46] SPEAKER_01: so I bet a big company in Korea or Taiwan like Samson
+[00:09:53] SPEAKER_01: Ingevers a big discount on the chips. Yeah, probably usually chips
+[00:09:59] SPEAKER_01: Aren't more expensive than one dollar. Yeah, probably but so
+[00:10:04] SPEAKER_03: But oh, yeah, that's that shouldn't be a really that shouldn't shouldn't be that big a issue
+[00:10:09] SPEAKER_03: Oh, I just had a put a big summary here so we could discuss a little bit
+[00:10:14] SPEAKER_03: What are your ideas when when concerning battery versus kinetic I think you should use kinetic as a backup
+[00:10:22] SPEAKER_03: Yeah, you should make sure combination combination
+[00:10:25] SPEAKER_03: And you use the battery and charge it up with kinetic when you pick it up it charges up like a net
+[00:10:32] SPEAKER_03: Yeah
+[00:10:33] SPEAKER_03: Thank you. Yeah. Yeah, I just like to watch from cycle. Yeah. Yeah, exactly. Well, what do you think I?
+[00:10:43] SPEAKER_02: Prefer both. Yeah, I'm blind. I'm combining. Okay
+[00:10:48] SPEAKER_03: Well, that would bring in some more cuts, but I mean
+[00:10:53] SPEAKER_03: Who cares, right?
+[00:10:55] SPEAKER_03: That's the project managers problem
+[00:10:59] SPEAKER_03: Yeah
+[00:11:02] SPEAKER_03: And
+[00:11:04] SPEAKER_03: And then we have single curve versus double curve
 [00:11:07] SPEAKER_00: Maybe I have something in my presentation
-[00:11:11] SPEAKER_02: Okay, no, we'll just wait and plastic versus rubber
+[00:11:11] SPEAKER_03: Okay, no, we'll just wait and plastic versus rubber
 [00:11:18] SPEAKER_00: Possible to make combination what kind of rubber is it all bendable we move so you've got to sit there
-[00:11:24] SPEAKER_02: I figured it would be rather hard
-[00:11:28] SPEAKER_02: Rubber this is a casing rubber casing because well if you use in the touch screen
-[00:11:34] SPEAKER_02: It's just a casing around it. So you could go for plastic, but I figured
+[00:11:24] SPEAKER_03: I figured it would be rather hard
+[00:11:28] SPEAKER_03: Rubber this is a casing rubber casing because well if you use in the touch screen
+[00:11:34] SPEAKER_03: It's just a casing around it. So you could go for plastic, but I figured
 [00:11:40] SPEAKER_00: I would choose a rubber maybe I can ask it right now the question that I have is it possible
 [00:11:46] SPEAKER_00: Is it necessary to make a touch screen square? It isn't I think I
-[00:11:52] SPEAKER_00: Don't know
-[00:11:54] SPEAKER_00: Touchscreens are generally square. Yeah, but it's the case you put around it. That makes a shape
-[00:12:01] SPEAKER_00: Yeah, okay, but if you have a square
-[00:12:04] SPEAKER_00: LCD screen, you put a case around it that has like bulbs or that covers part of the LCD screen
-[00:12:12] SPEAKER_02: Yeah, that would cover it. That would solve some custom customizable
-[00:12:21] SPEAKER_02: Opinions rubber or plastic. I prefer a rubber. Yeah, me too. Okay. Yeah, you sure you
+[00:11:52] SPEAKER_03: Don't know
+[00:11:54] SPEAKER_01: Touchscreens are generally square. Yeah, but it's the case you put around it. That makes a shape
+[00:12:01] SPEAKER_01: Yeah, okay, but if you have a square
+[00:12:04] SPEAKER_01: LCD screen, you put a case around it that has like bulbs or that covers part of the LCD screen
+[00:12:12] SPEAKER_03: Yeah, that would cover it. That would solve some custom customizable
+[00:12:21] SPEAKER_03: Opinions rubber or plastic. I prefer a rubber. Yeah, me too. Okay. Yeah, you sure you
 [00:12:26] SPEAKER_00: Seem to hesitate a bit as long as it's firm and you don't yeah, it's not bendable or something
-[00:12:33] SPEAKER_00: I think that goes too far. Yeah, it shouldn't you don't flop over when you hold it
-[00:12:39] SPEAKER_02: Now that that's cause the chipset will hold it a funny place and
-[00:12:44] SPEAKER_02: And an LCD screen walls might even bounce back where you probably
-[00:12:48] SPEAKER_02: Yeah, might it might
-[00:12:52] SPEAKER_02: Traditional versus LCD. Well, I figured we all
-[00:12:57] SPEAKER_02: Then also the simple versus at once so I figure if we go for LCD we should have the advanced so that shouldn't be a problem
-[00:13:05] SPEAKER_02: Okay. Well, that's my
-[00:13:07] SPEAKER_00: Thank you. You're welcome. Can I
-[00:13:10] SPEAKER_00: Do my thing? Yeah, do your thing
-[00:13:18] SPEAKER_00: I
-[00:13:19] SPEAKER_00: Expert map
-[00:13:23] SPEAKER_00: Okay
-[00:13:27] SPEAKER_00: last week I went to
-[00:13:32] SPEAKER_00: Paris and Milan
-[00:13:33] SPEAKER_00: From marketing our research and development department and I went to Paris and Milan
-[00:13:45] SPEAKER_00: In Paris and Milan we
-[00:13:49] SPEAKER_00: asked different people
-[00:13:51] SPEAKER_00: Differing in age and in income the amount of money to spend
-[00:13:57] SPEAKER_00: What they like in design
-[00:14:00] SPEAKER_00: And material nowadays
-[00:14:06] SPEAKER_00: findings
-[00:14:07] SPEAKER_00: our main audience
-[00:14:09] SPEAKER_00: So that's people below 40
-[00:14:12] SPEAKER_00: Prefer the following at first the colors of fruit
-[00:14:17] SPEAKER_00: Very basic colors like Janice explained
-[00:14:20] SPEAKER_00: Fresh colors
-[00:14:23] SPEAKER_00: Green red strawberry red yellow banana yellow
-[00:14:31] SPEAKER_00: Considering material
-[00:14:35] SPEAKER_00: Yeah, they like spongy material like
-[00:14:40] SPEAKER_00: SpongeBob like soft material Janice mentioned it also. I think he did some
-[00:14:48] SPEAKER_00: Some findings himself
-[00:14:51] SPEAKER_02: You weren't in Paris
-[00:14:53] SPEAKER_00: like this
-[00:14:56] SPEAKER_00: like big
-[00:14:58] SPEAKER_00: Flashy flashy color. Yeah, fresh. It's nice. I think
-[00:15:04] SPEAKER_00: Okay, our secondary audience
-[00:15:08] SPEAKER_00: People above 48 40 years in age. They like the dark traditional colors
-[00:15:15] SPEAKER_00: Yeah
-[00:15:17] SPEAKER_00: Materials like wood yeah wood is not another material which you'll build a remote controller. Oh, you could no
-[00:15:27] SPEAKER_00: Okay, but just just a wooden case look
-[00:15:31] SPEAKER_00: Yeah, like you have those fake fake panels on the floor that that isn't wood anyway, okay
-[00:15:40] SPEAKER_00: But that's our secondary audience. So
-[00:15:43] SPEAKER_00: We decided to take
-[00:15:46] SPEAKER_00: Yeah, the people below 40. Yeah did this doesn't apply
-[00:15:52] SPEAKER_00: Okay, the third there are some overall thoughts about new remote controls. They have to look fancy
-[00:16:00] SPEAKER_00: They should be technological in innovative that means
-[00:16:06] SPEAKER_00: Have to be fancy things in
-[00:16:09] SPEAKER_00: And easy to use but that's common
-[00:16:14] SPEAKER_00: My personal preferences
-[00:16:16] SPEAKER_00: We have to aim at our ma at our main audience and
-[00:16:21] SPEAKER_00: Therefore use fresh colors. Would you prefer?
-[00:16:25] SPEAKER_00: Did you can choose the color of your remote control?
-[00:16:29] SPEAKER_00: Oh, I'll come to that in a second point here think about removable covers as he no mobile telephone
-[00:16:34] SPEAKER_00: Telephone market customize your own remote control like the Nokia
-[00:16:40] SPEAKER_00: Removal covers just put a red on it and go to shopping by green one
-[00:16:45] SPEAKER_00: Third material being used could well be stuff like rubber
-[00:16:52] SPEAKER_00: To advantages it fits within the current market trends and
-[00:16:58] SPEAKER_00: It adds safety to your mouth when you drop it
-[00:17:01] SPEAKER_00: so
-[00:17:03] SPEAKER_00: To come back to your question, I think
-[00:17:06] SPEAKER_00: And the people in Milan and Paris also think that the rubber should be pretty hard like
-[00:17:15] SPEAKER_00: Seen on regular mobile phones
-[00:17:18] SPEAKER_00: Actually, they have a lot in common phones and
-[00:17:22] SPEAKER_02: Actually saw a phone that could use as remote. So yeah, yeah, maybe you could use your remote as a phone. Hey
-[00:17:30] SPEAKER_00: Yeah, exactly
-[00:17:32] SPEAKER_00: And my second sheet of personal preferences
-[00:17:36] SPEAKER_00: We have to reconsider the speech function
-[00:17:39] SPEAKER_00: recognition
-[00:17:41] SPEAKER_00: it's very
-[00:17:43] SPEAKER_00: Inoffensive
-[00:17:46] SPEAKER_00: SPSS and it goes to yeah like something you can see that a market is
-[00:17:50] SPEAKER_00: Just screaming for new technologies like speak speech recognition and stuff
-[00:17:56] SPEAKER_00: But we have to keep the cost in in mind, but
-[00:18:00] SPEAKER_00: Yeah, it can be
-[00:18:02] SPEAKER_00: Very expensive
-[00:18:04] SPEAKER_00: Okay, second building games like snake or Tetris
-[00:18:08] SPEAKER_00: use the younger users
-[00:18:11] SPEAKER_00: Also the link with the mobile phones. Yeah, but you don't use that
-[00:18:16] SPEAKER_00: Games when you watch in television. Oh, but no, okay
-[00:18:19] SPEAKER_00: But you don't use games when you're when you're making a telephone call
+[00:12:33] SPEAKER_03: I think that goes too far. Yeah, it shouldn't you don't flop over when you hold it
+[00:12:39] SPEAKER_03: Now that that's cause the chipset will hold it a funny place and
+[00:12:44] SPEAKER_03: And an LCD screen walls might even bounce back where you probably
+[00:12:48] SPEAKER_03: Yeah, might it might
+[00:12:52] SPEAKER_03: Traditional versus LCD. Well, I figured we all
+[00:12:57] SPEAKER_03: Then also the simple versus at once so I figure if we go for LCD we should have the advanced so that shouldn't be a problem
+[00:13:05] SPEAKER_03: Okay. Well, that's my
+[00:13:07] SPEAKER_01: Thank you. You're welcome. Can I
+[00:13:10] SPEAKER_01: Do my thing? Yeah, do your thing
+[00:13:18] SPEAKER_01: I
+[00:13:19] SPEAKER_01: Expert map
+[00:13:23] SPEAKER_01: Okay
+[00:13:27] SPEAKER_01: last week I went to
+[00:13:32] SPEAKER_01: Paris and Milan
+[00:13:33] SPEAKER_01: From marketing our research and development department and I went to Paris and Milan
+[00:13:45] SPEAKER_01: In Paris and Milan we
+[00:13:49] SPEAKER_01: asked different people
+[00:13:51] SPEAKER_01: Differing in age and in income the amount of money to spend
+[00:13:57] SPEAKER_01: What they like in design
+[00:14:00] SPEAKER_01: And material nowadays
+[00:14:06] SPEAKER_01: findings
+[00:14:07] SPEAKER_01: our main audience
+[00:14:09] SPEAKER_01: So that's people below 40
+[00:14:12] SPEAKER_01: Prefer the following at first the colors of fruit
+[00:14:17] SPEAKER_01: Very basic colors like Janice explained
+[00:14:20] SPEAKER_01: Fresh colors
+[00:14:23] SPEAKER_01: Green red strawberry red yellow banana yellow
+[00:14:31] SPEAKER_01: Considering material
+[00:14:35] SPEAKER_01: Yeah, they like spongy material like
+[00:14:40] SPEAKER_01: SpongeBob like soft material Janice mentioned it also. I think he did some
+[00:14:48] SPEAKER_01: Some findings himself
+[00:14:51] SPEAKER_03: You weren't in Paris
+[00:14:53] SPEAKER_01: like this
+[00:14:56] SPEAKER_01: like big
+[00:14:58] SPEAKER_01: Flashy flashy color. Yeah, fresh. It's nice. I think
+[00:15:04] SPEAKER_01: Okay, our secondary audience
+[00:15:08] SPEAKER_01: People above 48 40 years in age. They like the dark traditional colors
+[00:15:15] SPEAKER_01: Yeah
+[00:15:17] SPEAKER_02: Materials like wood yeah wood is not another material which you'll build a remote controller. Oh, you could no
+[00:15:27] SPEAKER_01: Okay, but just just a wooden case look
+[00:15:31] SPEAKER_01: Yeah, like you have those fake fake panels on the floor that that isn't wood anyway, okay
+[00:15:40] SPEAKER_01: But that's our secondary audience. So
+[00:15:43] SPEAKER_01: We decided to take
+[00:15:46] SPEAKER_01: Yeah, the people below 40. Yeah did this doesn't apply
+[00:15:52] SPEAKER_01: Okay, the third there are some overall thoughts about new remote controls. They have to look fancy
+[00:16:00] SPEAKER_01: They should be technological in innovative that means
+[00:16:06] SPEAKER_01: Have to be fancy things in
+[00:16:09] SPEAKER_01: And easy to use but that's common
+[00:16:14] SPEAKER_01: My personal preferences
+[00:16:16] SPEAKER_01: We have to aim at our ma at our main audience and
+[00:16:21] SPEAKER_01: Therefore use fresh colors. Would you prefer?
+[00:16:25] SPEAKER_02: Did you can choose the color of your remote control?
+[00:16:29] SPEAKER_01: Oh, I'll come to that in a second point here think about removable covers as he no mobile telephone
+[00:16:34] SPEAKER_01: Telephone market customize your own remote control like the Nokia
+[00:16:40] SPEAKER_01: Removal covers just put a red on it and go to shopping by green one
+[00:16:45] SPEAKER_01: Third material being used could well be stuff like rubber
+[00:16:52] SPEAKER_01: To advantages it fits within the current market trends and
+[00:16:58] SPEAKER_01: It adds safety to your mouth when you drop it
+[00:17:01] SPEAKER_01: so
+[00:17:03] SPEAKER_01: To come back to your question, I think
+[00:17:06] SPEAKER_01: And the people in Milan and Paris also think that the rubber should be pretty hard like
+[00:17:15] SPEAKER_01: Seen on regular mobile phones
+[00:17:18] SPEAKER_01: Actually, they have a lot in common phones and
+[00:17:22] SPEAKER_03: Actually saw a phone that could use as remote. So yeah, yeah, maybe you could use your remote as a phone. Hey
+[00:17:30] SPEAKER_01: Yeah, exactly
+[00:17:32] SPEAKER_01: And my second sheet of personal preferences
+[00:17:36] SPEAKER_01: We have to reconsider the speech function
+[00:17:39] SPEAKER_01: recognition
+[00:17:41] SPEAKER_01: it's very
+[00:17:43] SPEAKER_01: Inoffensive
+[00:17:46] SPEAKER_01: SPSS and it goes to yeah like something you can see that a market is
+[00:17:50] SPEAKER_01: Just screaming for new technologies like speak speech recognition and stuff
+[00:17:56] SPEAKER_01: But we have to keep the cost in in mind, but
+[00:18:00] SPEAKER_01: Yeah, it can be
+[00:18:02] SPEAKER_01: Very expensive
+[00:18:04] SPEAKER_01: Okay, second building games like snake or Tetris
+[00:18:08] SPEAKER_01: use the younger users
+[00:18:11] SPEAKER_01: Also the link with the mobile phones. Yeah, but you don't use that
+[00:18:16] SPEAKER_02: Games when you watch in television. Oh, but no, okay
+[00:18:19] SPEAKER_01: But you don't use games when you're when you're making a telephone call
 [00:18:22] SPEAKER_00: Just the same when your parents are watching some boring program. You can take the remote
-[00:18:29] SPEAKER_00: Yeah, yeah, okay when you're at college
-[00:18:35] SPEAKER_00: You also take
-[00:18:37] SPEAKER_00: You take your eye back and go play games
-[00:18:40] SPEAKER_00: No, I do that
-[00:18:42] SPEAKER_00: okay, and
-[00:18:45] SPEAKER_00: At third I stick with it
-[00:18:48] SPEAKER_00: the login functionality
-[00:18:50] SPEAKER_00: With the slogan take parents on control to a new dimension
+[00:18:29] SPEAKER_01: Yeah, yeah, okay when you're at college
+[00:18:35] SPEAKER_01: You also take
+[00:18:37] SPEAKER_01: You take your eye back and go play games
+[00:18:40] SPEAKER_01: No, I do that
+[00:18:42] SPEAKER_01: okay, and
+[00:18:45] SPEAKER_01: At third I stick with it
+[00:18:48] SPEAKER_01: the login functionality
+[00:18:50] SPEAKER_01: With the slogan take parents on control to a new dimension
 [00:19:35] SPEAKER_00: Interface content
 [00:19:38] SPEAKER_00: Well, that's just simple PowerPoint mock-up. I want to make it more dynamic for you. So I'll draw there
 [00:19:44] SPEAKER_00: but the main concept is
@@ -247,7 +247,7 @@
 [00:20:25] SPEAKER_00: other buttons can maybe displayed here if that's necessary and
 [00:20:30] SPEAKER_00: Well, how do we want to look at?
 [00:20:32] SPEAKER_00: Yeah, that's our remote look. Well, it's you've got to hold it in one hand
-[00:20:37] SPEAKER_03: so
+[00:20:37] SPEAKER_00: so
 [00:20:38] SPEAKER_00: the middle like all remotes have to be a little bit small so you can put it in
 [00:20:47] SPEAKER_00: Inside your hands and some remotes you can use with your thumb
 [00:20:51] SPEAKER_00: But I think that's too difficult for this one. So you can make it a little broader
@@ -272,209 +272,209 @@
 [00:22:26] SPEAKER_00: Just most most modern TV secret you press one zero and he goes to ten and not to one and zero after that
 [00:22:34] SPEAKER_00: so it's a button less and
 [00:22:38] SPEAKER_00: Things like teletext put them in the menu things like
-[00:22:45] SPEAKER_00: Yeah, what do you think about a back and forth crop buttons? Yeah, yeah, like in
-[00:22:52] SPEAKER_01: I was
+[00:22:45] SPEAKER_01: Yeah, what do you think about a back and forth crop buttons? Yeah, yeah, like in
+[00:22:52] SPEAKER_00: I was
 [00:22:54] SPEAKER_00: Trying to tell it is a volume plus and minus and this is program plus
-[00:23:01] SPEAKER_00: And minus. Yeah, okay, but that is for going from four to five. Yes
-[00:23:06] SPEAKER_00: But if you go from two to two watching to your sports on
+[00:23:01] SPEAKER_01: And minus. Yeah, okay, but that is for going from four to five. Yes
+[00:23:06] SPEAKER_01: But if you go from two to two watching to your sports on
 [00:23:11] SPEAKER_00: 17 yeah, and your wife is watching switch easy. Well, yes, I think that's a good idea, but
 [00:23:19] SPEAKER_00: Well, my friends would to be put it on the menu. Yeah, and if you're using that button a lot of times
 [00:23:26] SPEAKER_00: Well, of course that menu will still be displayed on the screen
 [00:23:29] SPEAKER_00: You just don't have to play games in between, but if you're really switching between two channels, you won't have time
 [00:23:36] SPEAKER_00: to use the other options
 [00:23:40] SPEAKER_00: Yeah, I already told that that's my conclusion. Okay, okay
-[00:23:51] SPEAKER_00: I think we can discuss a little about the three
-[00:23:56] SPEAKER_00: Kind of revolutionary things Tim came with the parental control games and the voice recognition
-[00:24:05] SPEAKER_00: There's not too much decision on that one, so I think the parental control is a good function to
-[00:24:13] SPEAKER_00: To put in the remote. I don't know how you think about it
+[00:23:51] SPEAKER_02: I think we can discuss a little about the three
+[00:23:56] SPEAKER_02: Kind of revolutionary things Tim came with the parental control games and the voice recognition
+[00:24:05] SPEAKER_02: There's not too much decision on that one, so I think the parental control is a good function to
+[00:24:13] SPEAKER_02: To put in the remote. I don't know how you think about it
 [00:24:17] SPEAKER_00: Well, I agree just put it in the menu structures somewhere. Yeah
-[00:24:22] SPEAKER_00: Yeah, but properties
-[00:24:25] SPEAKER_00: What I see
-[00:24:27] SPEAKER_00: How I see it is you put it on
-[00:24:29] SPEAKER_00: The remote yeah, and then you have like a windows log on screen with parents children
-[00:24:41] SPEAKER_00: Something like that when you want to use a parents option
+[00:24:22] SPEAKER_01: Yeah, but properties
+[00:24:25] SPEAKER_01: What I see
+[00:24:27] SPEAKER_01: How I see it is you put it on
+[00:24:29] SPEAKER_01: The remote yeah, and then you have like a windows log on screen with parents children
+[00:24:41] SPEAKER_01: Something like that when you want to use a parents option
 [00:24:45] SPEAKER_00: You have to be fast
 [00:24:47] SPEAKER_00: You don't want to go down and watch the news at 8 o'clock and turn it on and wait
 [00:24:51] SPEAKER_00: 20 seconds for for the long-awaited scream and remember your code and
-[00:24:57] SPEAKER_00: No, but I think most people
-[00:24:59] SPEAKER_00: Find it much more important that their children don't watch
-[00:25:03] SPEAKER_00: Sex or violence on the television and wait 10 or 15 seconds longer, so they can finally watch it
+[00:24:57] SPEAKER_02: No, but I think most people
+[00:24:59] SPEAKER_02: Find it much more important that their children don't watch
+[00:25:03] SPEAKER_02: Sex or violence on the television and wait 10 or 15 seconds longer, so they can finally watch it
 [00:25:11] SPEAKER_00: May use like Windows XP
 [00:25:14] SPEAKER_00: Simple logon. Yeah, just push one or two push parents and if that
 [00:25:19] SPEAKER_00: then you have to
 [00:25:21] SPEAKER_00: log in code
-[00:25:23] SPEAKER_00: Three digits and if you log in like two on three
-[00:25:27] SPEAKER_00: And it's in
-[00:25:28] SPEAKER_02: I don't know if it's worth the the time and effort we're going to spend on it because well
-[00:25:42] SPEAKER_02: It's a simple function, but it's gonna take a lot of resources and a lot of time
-[00:25:46] SPEAKER_02: Into programming because you'll have to start working with the profiles and such
-[00:25:51] SPEAKER_02: And I'm not sure if it's actually worth investing that much time and effort into it
-[00:25:57] SPEAKER_00: I don't think that's a there's a big market for it because
-[00:26:00] SPEAKER_00: Yeah, you read many times in magazines and kind of stuff and you read on the news that
-[00:26:07] SPEAKER_00: That they believe that children are influenced by television and
-[00:26:13] SPEAKER_00: Well, we're we're aiming to
-[00:26:16] SPEAKER_00: Below 40 years, but there are a lot of people below 40 who have children in young age
-[00:26:23] SPEAKER_00: Who want them to not watch violent or well, maybe some idea on that
+[00:25:23] SPEAKER_01: Three digits and if you log in like two on three
+[00:25:27] SPEAKER_01: And it's in
+[00:25:28] SPEAKER_03: I don't know if it's worth the the time and effort we're going to spend on it because well
+[00:25:42] SPEAKER_03: It's a simple function, but it's gonna take a lot of resources and a lot of time
+[00:25:46] SPEAKER_03: Into programming because you'll have to start working with the profiles and such
+[00:25:51] SPEAKER_03: And I'm not sure if it's actually worth investing that much time and effort into it
+[00:25:57] SPEAKER_02: I don't think that's a there's a big market for it because
+[00:26:00] SPEAKER_02: Yeah, you read many times in magazines and kind of stuff and you read on the news that
+[00:26:07] SPEAKER_02: That they believe that children are influenced by television and
+[00:26:13] SPEAKER_02: Well, we're we're aiming to
+[00:26:16] SPEAKER_02: Below 40 years, but there are a lot of people below 40 who have children in young age
+[00:26:23] SPEAKER_02: Who want them to not watch violent or well, maybe some idea on that
 [00:26:30] SPEAKER_00: Just make the remote as it is
 [00:26:33] SPEAKER_00: Yeah, but make an option to insert profiles because if my granddad would buy this remote
 [00:26:39] SPEAKER_00: He wouldn't want to bother with all all the obligated things to do just make it an option in the menu in
 [00:26:46] SPEAKER_00: install profile
-[00:26:48] SPEAKER_00: Yeah, yeah
-[00:26:51] SPEAKER_00: That's that's a better idea
-[00:26:53] SPEAKER_00: Yeah, it just has to be when it's delivered out of the store. Yeah, it has to be just simple and plain
-[00:27:00] SPEAKER_00: But yeah, okay, if you want to install it personally
-[00:27:05] SPEAKER_00: If I got kids and I could choose between
-[00:27:12] SPEAKER_00: Two remote controls one yeah with one without with parents control and one without and I would buy the one with
-[00:27:21] SPEAKER_00: I
+[00:26:48] SPEAKER_02: Yeah, yeah
+[00:26:51] SPEAKER_02: That's that's a better idea
+[00:26:53] SPEAKER_01: Yeah, it just has to be when it's delivered out of the store. Yeah, it has to be just simple and plain
+[00:27:00] SPEAKER_01: But yeah, okay, if you want to install it personally
+[00:27:05] SPEAKER_01: If I got kids and I could choose between
+[00:27:12] SPEAKER_01: Two remote controls one yeah with one without with parents control and one without and I would buy the one with
+[00:27:21] SPEAKER_01: I
 [00:27:22] SPEAKER_00: Still some question I have about how to incorporate it once you're thinking about some channels. They cannot see but well
 [00:27:30] SPEAKER_00: When I think you have all the standard channels and only
 [00:27:35] SPEAKER_00: Maybe after 10 o'clock in the evening violent films and movies
 [00:27:39] SPEAKER_00: Will come and maybe maybe some timing
 [00:27:45] SPEAKER_00: Yeah, instead of channels because if you're watching I don't know
 [00:27:49] SPEAKER_00: We are in a day cartoons will come up, but maybe Friday night there. I don't know
-[00:27:56] SPEAKER_00: Maybe it can work with show few you can control your video recorder with show few
-[00:28:02] SPEAKER_00: When you take in a number it will start and end recording, but maybe there's some option that
-[00:28:09] SPEAKER_00: That the kind of show few numbers are violent and that they are blocked out
+[00:27:56] SPEAKER_02: Maybe it can work with show few you can control your video recorder with show few
+[00:28:02] SPEAKER_02: When you take in a number it will start and end recording, but maybe there's some option that
+[00:28:09] SPEAKER_02: That the kind of show few numbers are violent and that they are blocked out
 [00:28:15] SPEAKER_00: This one she's fantasized that someone who has to send all the show few numbers. Yeah programs that date to the remotes
-[00:28:22] SPEAKER_00: Yeah, but that isn't possible
-[00:28:27] SPEAKER_02: Well, if you want if we
-[00:28:32] SPEAKER_02: Incorporate the parental control and that's how we do and well, whatever chill a child just goes up to the TV and pressures up
-[00:28:40] SPEAKER_02: for instance, yeah, well
-[00:28:42] SPEAKER_02: No, nobody stopping a child from what checking the channel
+[00:28:22] SPEAKER_01: Yeah, but that isn't possible
+[00:28:27] SPEAKER_03: Well, if you want if we
+[00:28:32] SPEAKER_03: Incorporate the parental control and that's how we do and well, whatever chill a child just goes up to the TV and pressures up
+[00:28:40] SPEAKER_03: for instance, yeah, well
+[00:28:42] SPEAKER_03: No, nobody stopping a child from what checking the channel
 [00:28:49] SPEAKER_00: Well, yeah, you could save parental controls on it'll go from 14 to 16 with that page up
 [00:28:56] SPEAKER_00: Well, I'm not sure because
-[00:28:59] SPEAKER_02: For that to happen, you don't have to receive a signal from the remote control
-[00:29:04] SPEAKER_02: So it would be a have to be constant constant signaling
-[00:29:09] SPEAKER_02: What what may be better is to incorporate and a separate device that that you can program with the remote control and that
-[00:29:17] SPEAKER_02: Provides parental control for instance, and that's just an optional device. So that's this is
-[00:29:24] SPEAKER_02: Besides the remote control you'll have a separate
-[00:29:28] SPEAKER_00: Optional device that it becomes too much. I think yeah, if we do it
-[00:29:34] SPEAKER_00: Let's do it in a kind of way. He said like a profile parent profile
-[00:29:39] SPEAKER_00: And and you know
-[00:29:41] SPEAKER_00: We install another device
-[00:29:44] SPEAKER_00: children can still go up to the TV pop open the thing and
-[00:29:51] SPEAKER_02: Yeah, that's true, but the same instant same happens when you have a remote. Yeah. Yeah, of course, but
-[00:30:00] SPEAKER_02: only differences
-[00:30:02] SPEAKER_02: The people buying the remote control will now get the added feature of parental control and those people wouldn't necessarily want it
-[00:30:09] SPEAKER_00: Yeah, yeah, okay, but it's just an added future future
-[00:30:14] SPEAKER_00: Okay, and what do you guys think of the games in the voice recognition? I personally think that that becomes too much
+[00:28:59] SPEAKER_03: For that to happen, you don't have to receive a signal from the remote control
+[00:29:04] SPEAKER_03: So it would be a have to be constant constant signaling
+[00:29:09] SPEAKER_03: What what may be better is to incorporate and a separate device that that you can program with the remote control and that
+[00:29:17] SPEAKER_03: Provides parental control for instance, and that's just an optional device. So that's this is
+[00:29:24] SPEAKER_03: Besides the remote control you'll have a separate
+[00:29:28] SPEAKER_02: Optional device that it becomes too much. I think yeah, if we do it
+[00:29:34] SPEAKER_02: Let's do it in a kind of way. He said like a profile parent profile
+[00:29:39] SPEAKER_01: And and you know
+[00:29:41] SPEAKER_01: We install another device
+[00:29:44] SPEAKER_01: children can still go up to the TV pop open the thing and
+[00:29:51] SPEAKER_03: Yeah, that's true, but the same instant same happens when you have a remote. Yeah. Yeah, of course, but
+[00:30:00] SPEAKER_03: only differences
+[00:30:02] SPEAKER_03: The people buying the remote control will now get the added feature of parental control and those people wouldn't necessarily want it
+[00:30:09] SPEAKER_01: Yeah, yeah, okay, but it's just an added future future
+[00:30:14] SPEAKER_02: Okay, and what do you guys think of the games in the voice recognition? I personally think that that becomes too much
 [00:30:21] SPEAKER_00: Well, yeah, it's more like a gadget of functionality mail to phone management that it's very popular to use voice recognition
 [00:30:28] SPEAKER_00: Yeah, but I don't think when you're watching TV and hearing loud noises from TV
 [00:30:33] SPEAKER_00: someone screaming ah one
-[00:30:38] SPEAKER_00: Like voice recognition is too much. I think but okay and games I games it does
+[00:30:38] SPEAKER_01: Like voice recognition is too much. I think but okay and games I games it does
 [00:30:44] SPEAKER_00: I can see games. Yeah, put it on chip anyway
-[00:30:48] SPEAKER_00: That doesn't that doesn't cut isn't a primary feature of the remote. Yeah, that doesn't cost a lot of extra resources
-[00:30:56] SPEAKER_00: So that will that must be in it. You think yeah, that would be nice. Okay
-[00:31:02] SPEAKER_00: So the games are in it the force recognition are not and the parental control are
-[00:31:08] SPEAKER_00: Optional. Yeah, it's in it, but how we do it. I think so
+[00:30:48] SPEAKER_01: That doesn't that doesn't cut isn't a primary feature of the remote. Yeah, that doesn't cost a lot of extra resources
+[00:30:56] SPEAKER_02: So that will that must be in it. You think yeah, that would be nice. Okay
+[00:31:02] SPEAKER_02: So the games are in it the force recognition are not and the parental control are
+[00:31:08] SPEAKER_01: Optional. Yeah, it's in it, but how we do it. I think so
 [00:31:12] SPEAKER_00: Well, I think also it's a good idea, but very difficult
 [00:31:16] SPEAKER_00: To incorporate so we should make it too complex. It's some manual function
 [00:31:21] SPEAKER_00: You choose parental control and maybe profiles will emerge when you put it on but how it's gonna work
-[00:31:31] SPEAKER_00: But will there
-[00:31:34] SPEAKER_00: Like the first idea from you can buy it without and
-[00:31:39] SPEAKER_00: With personal control or are we going to put it in and I just I think best would be to put it in and
-[00:31:46] SPEAKER_00: To make it in menu option to put it in always
+[00:31:31] SPEAKER_02: But will there
+[00:31:34] SPEAKER_02: Like the first idea from you can buy it without and
+[00:31:39] SPEAKER_02: With personal control or are we going to put it in and I just I think best would be to put it in and
+[00:31:46] SPEAKER_01: To make it in menu option to put it in always
 [00:31:49] SPEAKER_00: Yeah, and you can just when you buy it you can select them personal preference parent control on and the password or something
-[00:31:59] SPEAKER_02: Well, I don't know. I figured if you had two different remotes you could choose one with
-[00:32:05] SPEAKER_02: well
-[00:32:07] SPEAKER_02: Receiver in it so you could actually easily
-[00:32:11] SPEAKER_02: build in parental control, but it would would be more expensive
-[00:32:16] SPEAKER_02: So in that that way and you could make cheap model and expensive model
-[00:32:20] SPEAKER_02: Could we make the simple model and do luxe model for instance? Yeah, but
-[00:32:26] SPEAKER_00: TVs aren't capable of sending just yeah. Yeah, I thought they were just
-[00:32:34] SPEAKER_00: Some yeah, but most of them yeah, that is true
+[00:31:59] SPEAKER_03: Well, I don't know. I figured if you had two different remotes you could choose one with
+[00:32:05] SPEAKER_03: well
+[00:32:07] SPEAKER_03: Receiver in it so you could actually easily
+[00:32:11] SPEAKER_03: build in parental control, but it would would be more expensive
+[00:32:16] SPEAKER_03: So in that that way and you could make cheap model and expensive model
+[00:32:20] SPEAKER_03: Could we make the simple model and do luxe model for instance? Yeah, but
+[00:32:26] SPEAKER_01: TVs aren't capable of sending just yeah. Yeah, I thought they were just
+[00:32:34] SPEAKER_03: Some yeah, but most of them yeah, that is true
 [00:32:38] SPEAKER_00: Maybe you just have to restrict it to what program so the parents says you cannot watch channel seven nine and ten
 [00:32:45] SPEAKER_00: Yeah, and you cannot watch all channels after ten o'clock, and there's just some middle o'clock in
-[00:32:52] SPEAKER_02: Rules easily you could easily do that with the remote control, but you still have the problem about the television itself
+[00:32:52] SPEAKER_03: Rules easily you could easily do that with the remote control, but you still have the problem about the television itself
 [00:32:58] SPEAKER_00: No, no, it's very simple there. I have seen some of red remotes who have a clock in it
 [00:33:03] SPEAKER_00: Yeah, yeah, so the remote does doesn't transmit when it's yeah, okay on the TV. Yeah, at least my TV
-[00:33:11] SPEAKER_00: There are is a compartment which you can press and there are buttons
-[00:33:16] SPEAKER_00: Behind it. Yeah, which you can use if you don't if you don't have a food is very blunt
+[00:33:11] SPEAKER_01: There are is a compartment which you can press and there are buttons
+[00:33:16] SPEAKER_01: Behind it. Yeah, which you can use if you don't if you don't have a food is very blunt
 [00:33:21] SPEAKER_00: That's not our problem. Just have the parents buy glue and yeah, it's not not a part of the remote. Yeah, of course
-[00:33:28] SPEAKER_02: Yeah, that is true. Yeah
-[00:33:32] SPEAKER_02: Yeah, you could you could you could go like that that would actually make things a lot more easy
-[00:33:36] SPEAKER_02: You could just blame it on television
-[00:33:39] SPEAKER_02: Make it that problem
-[00:33:42] SPEAKER_02: Yeah, I think I figure we could do that. Yeah, sure
-[00:33:47] SPEAKER_02: I'm not sure what marketing thinks about it, but I
-[00:33:52] SPEAKER_00: Have to consult my legal
-[00:33:58] SPEAKER_00: Okay, so I think we have decided on the things that
-[00:34:03] SPEAKER_00: From Janus the energy the combination between battery and kinetic the case will be double curves and rubber in
-[00:34:12] SPEAKER_00: Fleshy fruity color
-[00:34:15] SPEAKER_00: With cover is removable the buttons will be touch screen
-[00:34:21] SPEAKER_00: But there may not be too many buttons and in the menu structure
-[00:34:27] SPEAKER_00: There must not to be
-[00:34:30] SPEAKER_00: Five minutes to go to too many levels and it must be easy to use
-[00:34:37] SPEAKER_00: Parental control will be incorporated, but it must be not too complex and the games are in it. So I
-[00:34:47] SPEAKER_00: Think we have
-[00:34:48] SPEAKER_00: Okay
-[00:34:51] SPEAKER_00: Little more. Oh, I have one thing left. Yeah, maybe for your room. Yeah
-[00:34:58] SPEAKER_00: The views
-[00:35:00] SPEAKER_00: Maybe it's
-[00:35:02] SPEAKER_00: Handy to build in an expert view and a simple view like like a mode
+[00:33:28] SPEAKER_03: Yeah, that is true. Yeah
+[00:33:32] SPEAKER_03: Yeah, you could you could you could go like that that would actually make things a lot more easy
+[00:33:36] SPEAKER_03: You could just blame it on television
+[00:33:39] SPEAKER_03: Make it that problem
+[00:33:42] SPEAKER_03: Yeah, I think I figure we could do that. Yeah, sure
+[00:33:47] SPEAKER_03: I'm not sure what marketing thinks about it, but I
+[00:33:52] SPEAKER_01: Have to consult my legal
+[00:33:58] SPEAKER_02: Okay, so I think we have decided on the things that
+[00:34:03] SPEAKER_02: From Janus the energy the combination between battery and kinetic the case will be double curves and rubber in
+[00:34:12] SPEAKER_02: Fleshy fruity color
+[00:34:15] SPEAKER_02: With cover is removable the buttons will be touch screen
+[00:34:21] SPEAKER_02: But there may not be too many buttons and in the menu structure
+[00:34:27] SPEAKER_02: There must not to be
+[00:34:30] SPEAKER_02: Five minutes to go to too many levels and it must be easy to use
+[00:34:37] SPEAKER_02: Parental control will be incorporated, but it must be not too complex and the games are in it. So I
+[00:34:47] SPEAKER_02: Think we have
+[00:34:48] SPEAKER_02: Okay
+[00:34:51] SPEAKER_01: Little more. Oh, I have one thing left. Yeah, maybe for your room. Yeah
+[00:34:58] SPEAKER_01: The views
+[00:35:00] SPEAKER_01: Maybe it's
+[00:35:02] SPEAKER_01: Handy to build in an expert view and a simple view like like a mode
 [00:35:08] SPEAKER_00: Yeah, like an expert view you have a lot of thinking about it's just a menu structure when you don't use it
 [00:35:15] SPEAKER_00: It's simple. Yeah. Yeah system properties
 [00:35:18] SPEAKER_00: Entire list pops up with ever all kind of stuff you can pull. Yeah, okay?
 [00:35:23] SPEAKER_00: Incorporate
-[00:35:25] SPEAKER_02: Building a function that you can program it yourself for the more advanced users. Yeah, which buttons you know
-[00:35:31] SPEAKER_02: Which buttons do you want to in it because you can you can like build on a back forward button and
-[00:35:37] SPEAKER_02: Some somebody would just want to watch two channels. Yeah, just leave the other numbers away
-[00:35:42] SPEAKER_00: Yeah, you could you could have people want we'll take it to the other meeting. Okay
-[00:35:47] SPEAKER_00: I have a little chat to do and then we finish I went to a master class and
-[00:35:54] SPEAKER_00: Two things are our can come in handy for us first thing is we talked about knowledge
-[00:36:02] SPEAKER_00: management knowledge engineering and
-[00:36:04] SPEAKER_00: the fact that
-[00:36:06] SPEAKER_00: That that the idea of knowledge sharing and learning knowledge from other companies and so
-[00:36:12] SPEAKER_00: like that
-[00:36:13] SPEAKER_00: Is is very hot at the moment, so it's it's mostly for the management expert to to look what other
-[00:36:20] SPEAKER_00: Marketing what did I said management?
-[00:36:23] SPEAKER_00: Just talking about
-[00:36:30] SPEAKER_00: Okay, go on what other companies had to also with the the the marketing campaign when they put on a newer remote just some
-[00:36:43] SPEAKER_00: And another one
-[00:36:45] SPEAKER_00: There are yeah benchmarking that's the word I saw
-[00:36:51] SPEAKER_00: Okay another
-[00:36:53] SPEAKER_00: thing is there were there was a survey and
-[00:36:57] SPEAKER_00: It came out that
-[00:36:59] SPEAKER_00: People like to buy things from a single large provider instead of those who are
-[00:37:04] SPEAKER_00: partnering with us, so we must
-[00:37:07] SPEAKER_00: We must bring it as if a real reaction is a it's a big company
-[00:37:12] SPEAKER_00: A trustful company and
-[00:37:14] SPEAKER_00: I know a marketing name for a product. Okay
-[00:37:17] SPEAKER_00: R to the third power r3 real reaction remote
-[00:37:24] SPEAKER_00: I had I had another idea to put
-[00:37:27] SPEAKER_00: the whole the whole idea of a real reaction and
-[00:37:30] SPEAKER_00: a single brand and
-[00:37:33] SPEAKER_00: That kind of thing when you put on the remote you see kind of just like when you telephone you see a little
-[00:37:40] SPEAKER_03: Animationing real reaction remote
-[00:37:43] SPEAKER_00: And then with with the with the motto we put fashion in electronics and then you go
-[00:37:49] SPEAKER_00: Yeah, okay, but it has to be like a split second because you have to put in a code also
+[00:35:25] SPEAKER_03: Building a function that you can program it yourself for the more advanced users. Yeah, which buttons you know
+[00:35:31] SPEAKER_03: Which buttons do you want to in it because you can you can like build on a back forward button and
+[00:35:37] SPEAKER_03: Some somebody would just want to watch two channels. Yeah, just leave the other numbers away
+[00:35:42] SPEAKER_02: Yeah, you could you could have people want we'll take it to the other meeting. Okay
+[00:35:47] SPEAKER_02: I have a little chat to do and then we finish I went to a master class and
+[00:35:54] SPEAKER_02: Two things are our can come in handy for us first thing is we talked about knowledge
+[00:36:02] SPEAKER_02: management knowledge engineering and
+[00:36:04] SPEAKER_02: the fact that
+[00:36:06] SPEAKER_02: That that the idea of knowledge sharing and learning knowledge from other companies and so
+[00:36:12] SPEAKER_02: like that
+[00:36:13] SPEAKER_02: Is is very hot at the moment, so it's it's mostly for the management expert to to look what other
+[00:36:20] SPEAKER_02: Marketing what did I said management?
+[00:36:23] SPEAKER_02: Just talking about
+[00:36:30] SPEAKER_02: Okay, go on what other companies had to also with the the the marketing campaign when they put on a newer remote just some
+[00:36:43] SPEAKER_02: And another one
+[00:36:45] SPEAKER_02: There are yeah benchmarking that's the word I saw
+[00:36:51] SPEAKER_02: Okay another
+[00:36:53] SPEAKER_02: thing is there were there was a survey and
+[00:36:57] SPEAKER_02: It came out that
+[00:36:59] SPEAKER_02: People like to buy things from a single large provider instead of those who are
+[00:37:04] SPEAKER_02: partnering with us, so we must
+[00:37:07] SPEAKER_02: We must bring it as if a real reaction is a it's a big company
+[00:37:12] SPEAKER_02: A trustful company and
+[00:37:14] SPEAKER_01: I know a marketing name for a product. Okay
+[00:37:17] SPEAKER_01: R to the third power r3 real reaction remote
+[00:37:24] SPEAKER_02: I had I had another idea to put
+[00:37:27] SPEAKER_02: the whole the whole idea of a real reaction and
+[00:37:30] SPEAKER_02: a single brand and
+[00:37:33] SPEAKER_02: That kind of thing when you put on the remote you see kind of just like when you telephone you see a little
+[00:37:40] SPEAKER_02: Animationing real reaction remote
+[00:37:43] SPEAKER_02: And then with with the with the motto we put fashion in electronics and then you go
+[00:37:49] SPEAKER_01: Yeah, okay, but it has to be like a split second because you have to put in a code also
 [00:37:54] SPEAKER_00: You can show somebody a logo for point five seconds. They'll still remember it. Yeah
-[00:37:59] SPEAKER_00: Linger on every time you see it the idea from this thing is that we must present it as as we are a single large provider
-[00:38:07] SPEAKER_02: If you have the lcd screen you can you can have a small logo at the bottom and you could just stay that spins around
-[00:38:16] SPEAKER_00: Also also, but we we are it's just like a globe in Internet Explorer. Yeah
-[00:38:24] SPEAKER_00: Okay, but think about that kind of thing. That's what they said in the master class
-[00:38:29] SPEAKER_00: Oh
-[00:38:29] SPEAKER_00: Next meeting starts in 30 minutes. So maybe you can go to Paris in Milan
-[00:38:39] SPEAKER_00: What's again, who gave you the master class the master class don't know bateman friends
-[00:38:43] SPEAKER_00: Okay, thanks
-[00:38:47] SPEAKER_00: uh, very special uh next uh session
-[00:38:51] SPEAKER_00: ID the the the industrial
-[00:38:53] SPEAKER_00: development
-[00:38:55] SPEAKER_00: Center
-[00:38:56] SPEAKER_00: user interface will work together on a prototype and we'll drawing it on the smart board. So that's a kind of new thing and
-[00:39:06] SPEAKER_00: The marketing expert will
-[00:39:09] SPEAKER_00: Will it will be keeping busy with the product evaluation?
-[00:39:13] SPEAKER_00: But the most specific instructions will be sent to you by email. So we're going to work together right now
-[00:39:19] SPEAKER_00: Yeah, well, I did this is what I uh, what I heard I in the master class
-[00:39:25] SPEAKER_03: Not in the master class. Yeah
-[00:39:27] SPEAKER_00: So you uh, just wait for the specific instructions
-[00:39:30] SPEAKER_00: But I think it was a very very good session
-[00:39:35] SPEAKER_00: gentlemen
-[00:39:39] SPEAKER_00: I will thank you all. Oh, thank you. Thank you. Thank you very much. Thank you, too. Give me a good evaluation
-[00:39:49] SPEAKER_00: Okay, guys, you will success. Cheers. Cheers. See you in a half hour
-[00:39:55] SPEAKER_00: Hey
-[00:39:57] SPEAKER_00: But keep an eye on your uh, yeah, I'm not sure if we're because I saw something about individual actions
-[00:40:03] SPEAKER_00: Yeah, but there's still the my uh,
-[00:40:07] SPEAKER_00: Instructions that you will work together. Yeah here or
-[00:40:12] SPEAKER_00: That's not my problem. Bye. Bye
-[00:40:14] SPEAKER_00: So stupid manager manager always works alone
+[00:37:59] SPEAKER_02: Linger on every time you see it the idea from this thing is that we must present it as as we are a single large provider
+[00:38:07] SPEAKER_03: If you have the lcd screen you can you can have a small logo at the bottom and you could just stay that spins around
+[00:38:16] SPEAKER_01: Also also, but we we are it's just like a globe in Internet Explorer. Yeah
+[00:38:24] SPEAKER_02: Okay, but think about that kind of thing. That's what they said in the master class
+[00:38:29] SPEAKER_02: Oh
+[00:38:29] SPEAKER_02: Next meeting starts in 30 minutes. So maybe you can go to Paris in Milan
+[00:38:39] SPEAKER_01: What's again, who gave you the master class the master class don't know bateman friends
+[00:38:43] SPEAKER_01: Okay, thanks
+[00:38:47] SPEAKER_02: uh, very special uh next uh session
+[00:38:51] SPEAKER_02: ID the the the industrial
+[00:38:53] SPEAKER_02: development
+[00:38:55] SPEAKER_02: Center
+[00:38:56] SPEAKER_02: user interface will work together on a prototype and we'll drawing it on the smart board. So that's a kind of new thing and
+[00:39:06] SPEAKER_02: The marketing expert will
+[00:39:09] SPEAKER_02: Will it will be keeping busy with the product evaluation?
+[00:39:13] SPEAKER_02: But the most specific instructions will be sent to you by email. So we're going to work together right now
+[00:39:19] SPEAKER_02: Yeah, well, I did this is what I uh, what I heard I in the master class
+[00:39:25] SPEAKER_02: Not in the master class. Yeah
+[00:39:27] SPEAKER_02: So you uh, just wait for the specific instructions
+[00:39:30] SPEAKER_02: But I think it was a very very good session
+[00:39:35] SPEAKER_02: gentlemen
+[00:39:39] SPEAKER_02: I will thank you all. Oh, thank you. Thank you. Thank you very much. Thank you, too. Give me a good evaluation
+[00:39:49] SPEAKER_02: Okay, guys, you will success. Cheers. Cheers. See you in a half hour
+[00:39:55] SPEAKER_02: Hey
+[00:39:57] SPEAKER_03: But keep an eye on your uh, yeah, I'm not sure if we're because I saw something about individual actions
+[00:40:03] SPEAKER_02: Yeah, but there's still the my uh,
+[00:40:07] SPEAKER_02: Instructions that you will work together. Yeah here or
+[00:40:12] SPEAKER_02: That's not my problem. Bye. Bye
+[00:40:14] SPEAKER_02: So stupid manager manager always works alone

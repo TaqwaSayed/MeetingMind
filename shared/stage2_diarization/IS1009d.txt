@@ -1,154 +1,154 @@
 [00:00:02] SPEAKER_00: Well, let the artist go first.
 [00:00:05] SPEAKER_01: How did I do this before?
-[00:00:39] SPEAKER_00: Well, hi everyone again.
-[00:00:41] SPEAKER_00: Hello.
-[00:00:43] SPEAKER_00: Like before, I have to reuse the minutes from the last meeting.
-[00:00:52] SPEAKER_00: And so, here we go.
-[00:00:56] SPEAKER_00: It was discussed in the last meeting,
-[00:00:58] SPEAKER_00: which was opened by the presentation from the interface designer
-[00:01:08] SPEAKER_00: that looks would be very important on this new remote.
-[00:01:15] SPEAKER_00: And it is to send messages, of course, to the TV.
-[00:01:18] SPEAKER_00: It should have nine channel buttons and next button,
-[00:01:22] SPEAKER_00: volume buttons, subtitle buttons,
-[00:01:24] SPEAKER_00: switch to control features, color, contrast, sharpness, etc.
-[00:01:30] SPEAKER_00: It could have a memory switch, a mute button,
-[00:01:32] SPEAKER_00: in case the telephone rings or something.
-[00:01:34] SPEAKER_00: Speech recognition is one of her very favorite personal features
-[00:01:39] SPEAKER_00: she would like to be integrated in this new remote.
-[00:01:47] SPEAKER_00: It should be child-friendly design with few buttons,
-[00:01:55] SPEAKER_00: colorful, maybe with star-shaped or other shaped buttons.
-[00:02:02] SPEAKER_00: She presented also an oversized remote,
-[00:02:05] SPEAKER_00: which she guarantees nobody will ever be able to lose.
+[00:00:39] SPEAKER_02: Well, hi everyone again.
+[00:00:41] SPEAKER_02: Hello.
+[00:00:43] SPEAKER_02: Like before, I have to reuse the minutes from the last meeting.
+[00:00:52] SPEAKER_02: And so, here we go.
+[00:00:56] SPEAKER_02: It was discussed in the last meeting,
+[00:00:58] SPEAKER_02: which was opened by the presentation from the interface designer
+[00:01:08] SPEAKER_02: that looks would be very important on this new remote.
+[00:01:15] SPEAKER_02: And it is to send messages, of course, to the TV.
+[00:01:18] SPEAKER_02: It should have nine channel buttons and next button,
+[00:01:22] SPEAKER_02: volume buttons, subtitle buttons,
+[00:01:24] SPEAKER_02: switch to control features, color, contrast, sharpness, etc.
+[00:01:30] SPEAKER_02: It could have a memory switch, a mute button,
+[00:01:32] SPEAKER_02: in case the telephone rings or something.
+[00:01:34] SPEAKER_02: Speech recognition is one of her very favorite personal features
+[00:01:39] SPEAKER_02: she would like to be integrated in this new remote.
+[00:01:47] SPEAKER_02: It should be child-friendly design with few buttons,
+[00:01:55] SPEAKER_02: colorful, maybe with star-shaped or other shaped buttons.
+[00:02:02] SPEAKER_02: She presented also an oversized remote,
+[00:02:05] SPEAKER_02: which she guarantees nobody will ever be able to lose.
 [00:02:09] SPEAKER_00: And she was challenged on that point.
 [00:02:12] SPEAKER_00: That's right.
-[00:02:14] SPEAKER_00: But her very personal favorite really,
-[00:02:18] SPEAKER_00: she would very much like to see a speech recognizer
-[00:02:21] SPEAKER_00: integrated in this remote.
-[00:02:23] SPEAKER_00: The industrial designer presented her thoughts on the issue.
-[00:02:32] SPEAKER_00: She would like a special case made out of plastic
-[00:02:36] SPEAKER_00: that is very strong, not using any harmful materials,
-[00:02:41] SPEAKER_00: should be recyclable and should be colorful.
-[00:02:45] SPEAKER_00: It should have an integrated circuit board
-[00:02:47] SPEAKER_00: that's highly sophisticated and temperature resistant.
-[00:02:52] SPEAKER_00: She would like to see a timer and or alarm facility integrated.
-[00:03:00] SPEAKER_00: Technically this thing would also have a resistor
-[00:03:03] SPEAKER_00: and a capacitor, diode, transistor, resonator,
-[00:03:08] SPEAKER_00: and if possible a rechargeable battery.
-[00:03:12] SPEAKER_00: And of course the circuit board and how it would work.
-[00:03:17] SPEAKER_00: You press the button, the chip is more code related,
-[00:03:22] SPEAKER_00: relays to the generator amplification.
-[00:03:30] SPEAKER_00: And the circuit board is very inexpensive to build.
-[00:03:36] SPEAKER_00: And so she thinks this is a great feature to consider.
-[00:03:42] SPEAKER_00: She would like this whole thing should be push buttons
-[00:03:45] SPEAKER_00: with a simple chip.
-[00:03:48] SPEAKER_00: The scrolling method is more expensive
-[00:03:50] SPEAKER_00: and not that practical anymore.
-[00:03:53] SPEAKER_00: It should be battery operated
-[00:03:56] SPEAKER_00: and of course should have the special cases.
-[00:04:00] SPEAKER_00: The marketing expert who has to finally come up
-[00:04:05] SPEAKER_00: to market this product has been watching the competition,
-[00:04:11] SPEAKER_00: has done some research on the internet
-[00:04:13] SPEAKER_00: and also has used her personal observations
-[00:04:17] SPEAKER_00: to come up with the fact that such a remote
-[00:04:21] SPEAKER_00: should be small, easy to use, and it should be eye catching.
-[00:04:30] SPEAKER_00: From her point of view of course
-[00:04:31] SPEAKER_00: one of the most important facts is that
-[00:04:34] SPEAKER_00: we should get to market before our competition does.
-[00:04:40] SPEAKER_00: To do that maybe one or two features
-[00:04:43] SPEAKER_00: should be developed on which we could dwell on
-[00:04:46] SPEAKER_00: or in other words on which our campaign could be built on.
-[00:04:51] SPEAKER_00: Too many new features or too many points
-[00:04:54] SPEAKER_00: would only confuse matter.
-[00:04:56] SPEAKER_00: So we prefer to have one or two features
-[00:04:58] SPEAKER_00: that can be really driven home.
-[00:05:04] SPEAKER_00: It should have a fruit and vegetable design
-[00:05:07] SPEAKER_00: and should have a soft feel.
-[00:05:09] SPEAKER_00: She feels that's really what people want today.
-[00:05:12] SPEAKER_00: And the decision that we took last time
-[00:05:15] SPEAKER_00: was that the special feature we would like to see
-[00:05:19] SPEAKER_00: is a speech recognizer.
-[00:05:21] SPEAKER_00: The energy should be battery, should be on a chip,
-[00:05:27] SPEAKER_00: should be trendy design, compact and strong
-[00:05:30] SPEAKER_00: and should have buttons.
-[00:05:33] SPEAKER_00: And that concludes the presentation
-[00:05:34] SPEAKER_00: from the last minutes, from the last meeting.
-[00:05:40] SPEAKER_00: Now we are ready for the presentation of the prototype.
-[00:05:45] SPEAKER_02: Just a look-alike, the button path I'll explain.
-[00:05:56] SPEAKER_02: So this is what we have made.
-[00:05:59] SPEAKER_02: This is a model of the remote controller
-[00:06:01] SPEAKER_02: which we are going to build.
-[00:06:03] SPEAKER_02: This is in a snail shape.
-[00:06:07] SPEAKER_02: So it is attractive and it's blue in colour,
-[00:06:12] SPEAKER_02: bright and it has yellow buttons
-[00:06:15] SPEAKER_02: and all the different colour buttons.
-[00:06:17] SPEAKER_02: So it is a look-wise, it is beautiful
-[00:06:20] SPEAKER_02: and also compact in shape.
-[00:06:24] SPEAKER_02: And also it will be easily fit into the hands
-[00:06:28] SPEAKER_02: and you can access all the buttons easily.
-[00:06:31] SPEAKER_02: Good.
+[00:02:14] SPEAKER_02: But her very personal favorite really,
+[00:02:18] SPEAKER_02: she would very much like to see a speech recognizer
+[00:02:21] SPEAKER_02: integrated in this remote.
+[00:02:23] SPEAKER_02: The industrial designer presented her thoughts on the issue.
+[00:02:32] SPEAKER_02: She would like a special case made out of plastic
+[00:02:36] SPEAKER_02: that is very strong, not using any harmful materials,
+[00:02:41] SPEAKER_02: should be recyclable and should be colorful.
+[00:02:45] SPEAKER_02: It should have an integrated circuit board
+[00:02:47] SPEAKER_02: that's highly sophisticated and temperature resistant.
+[00:02:52] SPEAKER_02: She would like to see a timer and or alarm facility integrated.
+[00:03:00] SPEAKER_02: Technically this thing would also have a resistor
+[00:03:03] SPEAKER_02: and a capacitor, diode, transistor, resonator,
+[00:03:08] SPEAKER_02: and if possible a rechargeable battery.
+[00:03:12] SPEAKER_02: And of course the circuit board and how it would work.
+[00:03:17] SPEAKER_02: You press the button, the chip is more code related,
+[00:03:22] SPEAKER_02: relays to the generator amplification.
+[00:03:30] SPEAKER_02: And the circuit board is very inexpensive to build.
+[00:03:36] SPEAKER_02: And so she thinks this is a great feature to consider.
+[00:03:42] SPEAKER_02: She would like this whole thing should be push buttons
+[00:03:45] SPEAKER_02: with a simple chip.
+[00:03:48] SPEAKER_02: The scrolling method is more expensive
+[00:03:50] SPEAKER_02: and not that practical anymore.
+[00:03:53] SPEAKER_02: It should be battery operated
+[00:03:56] SPEAKER_02: and of course should have the special cases.
+[00:04:00] SPEAKER_02: The marketing expert who has to finally come up
+[00:04:05] SPEAKER_02: to market this product has been watching the competition,
+[00:04:11] SPEAKER_02: has done some research on the internet
+[00:04:13] SPEAKER_02: and also has used her personal observations
+[00:04:17] SPEAKER_02: to come up with the fact that such a remote
+[00:04:21] SPEAKER_02: should be small, easy to use, and it should be eye catching.
+[00:04:30] SPEAKER_02: From her point of view of course
+[00:04:31] SPEAKER_02: one of the most important facts is that
+[00:04:34] SPEAKER_02: we should get to market before our competition does.
+[00:04:40] SPEAKER_02: To do that maybe one or two features
+[00:04:43] SPEAKER_02: should be developed on which we could dwell on
+[00:04:46] SPEAKER_02: or in other words on which our campaign could be built on.
+[00:04:51] SPEAKER_02: Too many new features or too many points
+[00:04:54] SPEAKER_02: would only confuse matter.
+[00:04:56] SPEAKER_02: So we prefer to have one or two features
+[00:04:58] SPEAKER_02: that can be really driven home.
+[00:05:04] SPEAKER_02: It should have a fruit and vegetable design
+[00:05:07] SPEAKER_02: and should have a soft feel.
+[00:05:09] SPEAKER_02: She feels that's really what people want today.
+[00:05:12] SPEAKER_02: And the decision that we took last time
+[00:05:15] SPEAKER_02: was that the special feature we would like to see
+[00:05:19] SPEAKER_02: is a speech recognizer.
+[00:05:21] SPEAKER_02: The energy should be battery, should be on a chip,
+[00:05:27] SPEAKER_02: should be trendy design, compact and strong
+[00:05:30] SPEAKER_02: and should have buttons.
+[00:05:33] SPEAKER_02: And that concludes the presentation
+[00:05:34] SPEAKER_02: from the last minutes, from the last meeting.
+[00:05:40] SPEAKER_02: Now we are ready for the presentation of the prototype.
+[00:05:45] SPEAKER_03: Just a look-alike, the button path I'll explain.
+[00:05:56] SPEAKER_01: So this is what we have made.
+[00:05:59] SPEAKER_01: This is a model of the remote controller
+[00:06:01] SPEAKER_01: which we are going to build.
+[00:06:03] SPEAKER_01: This is in a snail shape.
+[00:06:07] SPEAKER_01: So it is attractive and it's blue in colour,
+[00:06:12] SPEAKER_01: bright and it has yellow buttons
+[00:06:15] SPEAKER_01: and all the different colour buttons.
+[00:06:17] SPEAKER_01: So it is a look-wise, it is beautiful
+[00:06:20] SPEAKER_01: and also compact in shape.
+[00:06:24] SPEAKER_01: And also it will be easily fit into the hands
+[00:06:28] SPEAKER_01: and you can access all the buttons easily.
+[00:06:31] SPEAKER_01: Good.
 [00:06:35] SPEAKER_00: You used to have all the buttons.
-[00:06:41] SPEAKER_02: The material which we are going to use for the case
-[00:06:44] SPEAKER_02: is plastic and which is strong.
-[00:06:51] SPEAKER_02: And also for the material is plastic
-[00:06:56] SPEAKER_02: and for the buttons it is a soft rubber.
-[00:07:02] SPEAKER_02: Oh that's good.
+[00:06:41] SPEAKER_01: The material which we are going to use for the case
+[00:06:44] SPEAKER_01: is plastic and which is strong.
+[00:06:51] SPEAKER_01: And also for the material is plastic
+[00:06:56] SPEAKER_01: and for the buttons it is a soft rubber.
+[00:07:02] SPEAKER_01: Oh that's good.
 [00:07:03] SPEAKER_00: That's nice and friendly.
-[00:07:04] SPEAKER_02: Because you'll be touching the buttons more
-[00:07:07] SPEAKER_02: so it is soft when you touch it.
-[00:07:10] SPEAKER_02: And then for the lead, for the light emitting diode
-[00:07:14] SPEAKER_02: it is a fluorescent green
-[00:07:16] SPEAKER_02: and it is a bulb like an ordinary infrared.
-[00:07:24] SPEAKER_02: And the buttons part will be explained by Fansina.
-[00:07:28] SPEAKER_02: Now we decided upon including certain features
-[00:07:33] SPEAKER_02: on our remote.
-[00:07:35] SPEAKER_02: Now these features includes the signal emitting
-[00:07:40] SPEAKER_02: signal, it's the lead or LED, the infrared.
-[00:07:44] SPEAKER_02: Now we have included the switch on and off button.
-[00:07:52] SPEAKER_02: Now we have included another feature
-[00:07:55] SPEAKER_02: that is the mute button on the side of the model.
-[00:08:03] SPEAKER_02: Then we have included one to nine buttons
-[00:08:07] SPEAKER_02: for controlling the programs, the different channels.
-[00:08:17] SPEAKER_02: We have also included two buttons
-[00:08:19] SPEAKER_02: for increasing or decreasing the volume
-[00:08:22] SPEAKER_02: and we have also included two buttons
-[00:08:29] SPEAKER_02: for scrolling up and scrolling down the program channels.
-[00:08:36] SPEAKER_02: Now our model also contains a button
-[00:08:39] SPEAKER_02: which is called as the menu button.
-[00:08:41] SPEAKER_02: What kind of button?
-[00:08:42] SPEAKER_02: Menu button.
-[00:08:43] SPEAKER_00: Menu, menu, menu.
-[00:08:45] SPEAKER_02: At the center we have included a button
-[00:08:49] SPEAKER_02: which is fluorescent green color
-[00:08:51] SPEAKER_02: and this is the menu button
-[00:08:53] SPEAKER_02: which will control the color, sharpness, brightness.
+[00:07:04] SPEAKER_01: Because you'll be touching the buttons more
+[00:07:07] SPEAKER_01: so it is soft when you touch it.
+[00:07:10] SPEAKER_01: And then for the lead, for the light emitting diode
+[00:07:14] SPEAKER_01: it is a fluorescent green
+[00:07:16] SPEAKER_01: and it is a bulb like an ordinary infrared.
+[00:07:24] SPEAKER_01: And the buttons part will be explained by Fansina.
+[00:07:28] SPEAKER_03: Now we decided upon including certain features
+[00:07:33] SPEAKER_03: on our remote.
+[00:07:35] SPEAKER_03: Now these features includes the signal emitting
+[00:07:40] SPEAKER_03: signal, it's the lead or LED, the infrared.
+[00:07:44] SPEAKER_03: Now we have included the switch on and off button.
+[00:07:52] SPEAKER_03: Now we have included another feature
+[00:07:55] SPEAKER_03: that is the mute button on the side of the model.
+[00:08:03] SPEAKER_03: Then we have included one to nine buttons
+[00:08:07] SPEAKER_03: for controlling the programs, the different channels.
+[00:08:17] SPEAKER_03: We have also included two buttons
+[00:08:19] SPEAKER_03: for increasing or decreasing the volume
+[00:08:22] SPEAKER_03: and we have also included two buttons
+[00:08:29] SPEAKER_03: for scrolling up and scrolling down the program channels.
+[00:08:36] SPEAKER_03: Now our model also contains a button
+[00:08:39] SPEAKER_03: which is called as the menu button.
+[00:08:41] SPEAKER_03: What kind of button?
+[00:08:42] SPEAKER_03: Menu button.
+[00:08:43] SPEAKER_02: Menu, menu, menu.
+[00:08:45] SPEAKER_03: At the center we have included a button
+[00:08:49] SPEAKER_03: which is fluorescent green color
+[00:08:51] SPEAKER_03: and this is the menu button
+[00:08:53] SPEAKER_03: which will control the color, sharpness, brightness.
 [00:08:57] SPEAKER_00: Of the screen.
-[00:08:58] SPEAKER_02: Of this picture.
-[00:09:02] SPEAKER_02: We have also included a button
-[00:09:04] SPEAKER_02: which is called as the swapping button.
-[00:09:08] SPEAKER_02: Now this is a special feature which we have included.
-[00:09:13] SPEAKER_02: Now this button is an elongated shaped button
-[00:09:18] SPEAKER_02: and this is slightly flexible.
-[00:09:21] SPEAKER_02: So if it is turned towards the right,
-[00:09:23] SPEAKER_02: it will take to the previous channel,
-[00:09:25] SPEAKER_02: if it is turned towards the right
-[00:09:27] SPEAKER_02: it will take to the next channel.
-[00:09:30] SPEAKER_02: It will take the user to the previous and the next channel.
-[00:09:32] SPEAKER_02: So this is a swapping button.
+[00:08:58] SPEAKER_03: Of this picture.
+[00:09:02] SPEAKER_03: We have also included a button
+[00:09:04] SPEAKER_03: which is called as the swapping button.
+[00:09:08] SPEAKER_03: Now this is a special feature which we have included.
+[00:09:13] SPEAKER_03: Now this button is an elongated shaped button
+[00:09:18] SPEAKER_03: and this is slightly flexible.
+[00:09:21] SPEAKER_03: So if it is turned towards the right,
+[00:09:23] SPEAKER_03: it will take to the previous channel,
+[00:09:25] SPEAKER_03: if it is turned towards the right
+[00:09:27] SPEAKER_03: it will take to the next channel.
+[00:09:30] SPEAKER_03: It will take the user to the previous and the next channel.
+[00:09:32] SPEAKER_03: So this is a swapping button.
 [00:09:40] SPEAKER_00: The next channel in the numeric pattern or?
-[00:09:44] SPEAKER_02: No, swapping is if for example
-[00:09:45] SPEAKER_02: you are watching the second channel
-[00:09:47] SPEAKER_02: and then you go to the tenth channel
-[00:09:50] SPEAKER_02: and if you want to go back to the second channel
-[00:09:52] SPEAKER_00: you can swap this button.
-[00:09:53] SPEAKER_00: Okay.
-[00:09:54] SPEAKER_00: Yes.
-[00:09:59] SPEAKER_02: And at the end this remote has inbuilt voice recognizer
-[00:10:03] SPEAKER_02: which will recognize the user's voice
-[00:10:06] SPEAKER_02: and then it will act accordingly.
-[00:10:14] SPEAKER_02: So this is a proposed model.
-[00:10:17] SPEAKER_02: Now the marketing expert has to give her suggestion
-[00:10:22] SPEAKER_02: whether it will be celibate
-[00:10:25] SPEAKER_02: or it will be cost effective.
+[00:09:44] SPEAKER_03: No, swapping is if for example
+[00:09:45] SPEAKER_03: you are watching the second channel
+[00:09:47] SPEAKER_03: and then you go to the tenth channel
+[00:09:50] SPEAKER_03: and if you want to go back to the second channel
+[00:09:52] SPEAKER_03: you can swap this button.
+[00:09:53] SPEAKER_03: Okay.
+[00:09:54] SPEAKER_03: Yes.
+[00:09:59] SPEAKER_03: And at the end this remote has inbuilt voice recognizer
+[00:10:03] SPEAKER_03: which will recognize the user's voice
+[00:10:06] SPEAKER_03: and then it will act accordingly.
+[00:10:14] SPEAKER_03: So this is a proposed model.
+[00:10:17] SPEAKER_03: Now the marketing expert has to give her suggestion
+[00:10:22] SPEAKER_03: whether it will be celibate
+[00:10:25] SPEAKER_03: or it will be cost effective.
 [00:10:28] SPEAKER_00: Okay, well, what I really like a lot about it
 [00:10:33] SPEAKER_00: is that you can reach the whole thing with one thumb.
 [00:10:35] SPEAKER_00: Yes.
@@ -156,74 +156,74 @@
 [00:10:38] SPEAKER_00: You don't need two hands
 [00:10:39] SPEAKER_00: and it's easily reachable
 [00:10:40] SPEAKER_00: even for somebody with a small hand.
-[00:10:42] SPEAKER_00: Yes, the buttons are all raised, right?
+[00:10:42] SPEAKER_02: Yes, the buttons are all raised, right?
 [00:10:45] SPEAKER_00: The buttons are all raised
 [00:10:46] SPEAKER_00: and if you hold it in the center of your hand
 [00:10:47] SPEAKER_00: you can even reach it over here.
 [00:10:50] SPEAKER_00: So you don't have to turn it around,
 [00:10:52] SPEAKER_00: turn it upside down.
-[00:10:53] SPEAKER_00: Or have two hands to open it.
-[00:10:54] SPEAKER_00: Move it up and down.
-[00:10:55] SPEAKER_00: I really like that.
+[00:10:53] SPEAKER_02: Or have two hands to open it.
+[00:10:54] SPEAKER_02: Move it up and down.
+[00:10:55] SPEAKER_02: I really like that.
 [00:10:56] SPEAKER_00: You really did a good job on that.
 [00:10:58] SPEAKER_00: My little designers.
 [00:11:04] SPEAKER_00: And I like the idea that the on-off button
 [00:11:07] SPEAKER_00: is in a really prominent place.
 [00:11:09] SPEAKER_00: That's a really good thing.
-[00:11:10] SPEAKER_00: Yes, and it sort of sticks up.
-[00:11:13] SPEAKER_00: You don't have to first go like,
-[00:11:15] SPEAKER_00: oh, yeah, I hear it on.
+[00:11:10] SPEAKER_02: Yes, and it sort of sticks up.
+[00:11:13] SPEAKER_02: You don't have to first go like,
+[00:11:15] SPEAKER_02: oh, yeah, I hear it on.
 [00:11:17] SPEAKER_00: The color is very attractive.
 [00:11:22] SPEAKER_00: These buttons around here are the mute.
-[00:11:27] SPEAKER_02: The front buttons here are the mute buttons.
-[00:11:31] SPEAKER_02: On both sides?
-[00:11:32] SPEAKER_02: Yes, yes.
+[00:11:27] SPEAKER_03: The front buttons here are the mute buttons.
+[00:11:31] SPEAKER_03: On both sides?
+[00:11:32] SPEAKER_03: Yes, yes.
 [00:11:33] SPEAKER_00: So you can push either one?
 [00:11:34] SPEAKER_00: Yes.
 [00:11:35] SPEAKER_00: Okay.
-[00:11:35] SPEAKER_00: So if you left-handed or right-handed.
+[00:11:35] SPEAKER_02: So if you left-handed or right-handed.
 [00:11:37] SPEAKER_00: And this brings the menu up on the screen?
 [00:11:39] SPEAKER_00: Pardon me?
 [00:11:39] SPEAKER_00: This brings the menu up on the screen?
 [00:11:41] SPEAKER_00: Yes, yes.
 [00:11:41] SPEAKER_00: And the orange ones are?
-[00:11:44] SPEAKER_02: These two are to increase or decrease the volumes.
-[00:11:48] SPEAKER_02: Okay.
-[00:11:48] SPEAKER_02: And these two are to scroll the program channels.
-[00:11:52] SPEAKER_02: Okay.
-[00:11:53] SPEAKER_02: Very good.
-[00:11:58] SPEAKER_02: Okay.
+[00:11:44] SPEAKER_03: These two are to increase or decrease the volumes.
+[00:11:48] SPEAKER_03: Okay.
+[00:11:48] SPEAKER_03: And these two are to scroll the program channels.
+[00:11:52] SPEAKER_03: Okay.
+[00:11:53] SPEAKER_03: Very good.
+[00:11:58] SPEAKER_03: Okay.
 [00:12:01] SPEAKER_00: And now I'm supposed to...
-[00:12:02] SPEAKER_00: I have one question.
-[00:12:05] SPEAKER_00: Will there be anything written on the buttons
-[00:12:08] SPEAKER_00: like that people know or they have to learn
-[00:12:11] SPEAKER_00: that from a piece of paper?
-[00:12:12] SPEAKER_00: Which button does what?
-[00:12:13] SPEAKER_00: Yes.
-[00:12:14] SPEAKER_00: It will have...
-[00:12:15] SPEAKER_02: These buttons will have the numbers
-[00:12:16] SPEAKER_02: and all the rest of the buttons
-[00:12:18] SPEAKER_02: will have symbols.
-[00:12:19] SPEAKER_00: Will have symbols so that...
-[00:12:21] SPEAKER_00: That the user really knows
-[00:12:22] SPEAKER_00: and doesn't have to first learn.
-[00:12:23] SPEAKER_00: Good point.
-[00:12:24] SPEAKER_00: Because it looks like something I can sell.
+[00:12:02] SPEAKER_02: I have one question.
+[00:12:05] SPEAKER_02: Will there be anything written on the buttons
+[00:12:08] SPEAKER_02: like that people know or they have to learn
+[00:12:11] SPEAKER_02: that from a piece of paper?
+[00:12:12] SPEAKER_02: Which button does what?
+[00:12:13] SPEAKER_02: Yes.
+[00:12:14] SPEAKER_02: It will have...
+[00:12:15] SPEAKER_03: These buttons will have the numbers
+[00:12:16] SPEAKER_03: and all the rest of the buttons
+[00:12:18] SPEAKER_03: will have symbols.
+[00:12:19] SPEAKER_02: Will have symbols so that...
+[00:12:21] SPEAKER_02: That the user really knows
+[00:12:22] SPEAKER_02: and doesn't have to first learn.
+[00:12:23] SPEAKER_02: Good point.
+[00:12:24] SPEAKER_02: Because it looks like something I can sell.
 [00:12:24] SPEAKER_00: Because we need the symbols
 [00:12:25] SPEAKER_00: because we're going into an international market.
 [00:12:27] SPEAKER_00: We can't have anything that's language dependent.
-[00:12:29] SPEAKER_00: But anyway, it has to have some kind of...
-[00:12:33] SPEAKER_00: Symbols on it.
-[00:12:34] SPEAKER_00: Symbols, text or something.
-[00:12:35] SPEAKER_02: So that we can have on the case itself.
-[00:12:37] SPEAKER_02: That's right.
-[00:12:38] SPEAKER_02: It will be printed on the case.
-[00:12:39] SPEAKER_02: Okay.
-[00:12:39] SPEAKER_00: I just want to make sure of that.
-[00:12:41] SPEAKER_02: And one more feature is we have a holder for this remote
-[00:12:44] SPEAKER_02: which is an oyster shape, a shell shape.
-[00:12:48] SPEAKER_02: For the snail.
-[00:12:49] SPEAKER_02: Right.
+[00:12:29] SPEAKER_02: But anyway, it has to have some kind of...
+[00:12:33] SPEAKER_02: Symbols on it.
+[00:12:34] SPEAKER_02: Symbols, text or something.
+[00:12:35] SPEAKER_01: So that we can have on the case itself.
+[00:12:37] SPEAKER_01: That's right.
+[00:12:38] SPEAKER_01: It will be printed on the case.
+[00:12:39] SPEAKER_01: Okay.
+[00:12:39] SPEAKER_02: I just want to make sure of that.
+[00:12:41] SPEAKER_03: And one more feature is we have a holder for this remote
+[00:12:44] SPEAKER_03: which is an oyster shape, a shell shape.
+[00:12:48] SPEAKER_03: For the snail.
+[00:12:49] SPEAKER_03: Right.
 [00:12:49] SPEAKER_00: We have the snail shell.
 [00:12:51] SPEAKER_00: Snails shell.
 [00:12:51] SPEAKER_00: He goes right back into his shell.
@@ -236,16 +236,16 @@
 [00:13:03] SPEAKER_00: about how this is a rapid snail
 [00:13:06] SPEAKER_00: or something like that.
 [00:13:08] SPEAKER_00: You know, that would really work.
-[00:13:10] SPEAKER_00: Now, what are our special features
-[00:13:12] SPEAKER_00: for the marketing?
-[00:13:13] SPEAKER_00: That's really the voice recognition.
-[00:13:15] SPEAKER_00: That's really unusual.
+[00:13:10] SPEAKER_02: Now, what are our special features
+[00:13:12] SPEAKER_02: for the marketing?
+[00:13:13] SPEAKER_02: That's really the voice recognition.
+[00:13:15] SPEAKER_02: That's really unusual.
 [00:13:16] SPEAKER_00: I think voice recognition is our big selling point
 [00:13:19] SPEAKER_00: because nobody else seems to have that
 [00:13:21] SPEAKER_00: in this press range.
-[00:13:22] SPEAKER_00: And then the other thing would basically be
-[00:13:26] SPEAKER_00: shape or practicality of use.
-[00:13:29] SPEAKER_00: Yeah.
+[00:13:22] SPEAKER_02: And then the other thing would basically be
+[00:13:26] SPEAKER_02: shape or practicality of use.
+[00:13:29] SPEAKER_02: Yeah.
 [00:13:30] SPEAKER_00: Well, I think that everybody's going to say
 [00:13:33] SPEAKER_00: that remote control is practical.
 [00:13:35] SPEAKER_00: I think we have to dwell on the appearance.
@@ -259,45 +259,45 @@
 [00:13:57] SPEAKER_00: The look and the voice recognition.
 [00:14:00] SPEAKER_00: They're going to be our two selling points.
 [00:14:02] SPEAKER_00: Okay.
-[00:14:03] SPEAKER_00: Now, having said that...
+[00:14:03] SPEAKER_02: Now, having said that...
 [00:14:05] SPEAKER_00: I'm supposed to make a little presentation, aren't I?
 [00:14:08] SPEAKER_00: No.
-[00:14:09] SPEAKER_00: Now, this was our evaluation criteria,
-[00:14:10] SPEAKER_00: which we just have done.
-[00:14:12] SPEAKER_00: Now we're going to talk about financing.
-[00:14:16] SPEAKER_00: Ah.
+[00:14:09] SPEAKER_02: Now, this was our evaluation criteria,
+[00:14:10] SPEAKER_02: which we just have done.
+[00:14:12] SPEAKER_02: Now we're going to talk about financing.
+[00:14:16] SPEAKER_02: Ah.
 [00:14:17] SPEAKER_00: But in my instructions,
 [00:14:18] SPEAKER_00: I think it's how I was supposed to go to the board
 [00:14:20] SPEAKER_00: and do something.
-[00:14:22] SPEAKER_00: Well, there's a production evaluation.
-[00:14:24] SPEAKER_00: Is that you?
-[00:14:25] SPEAKER_00: Yeah, that's me.
-[00:14:25] SPEAKER_00: But that's after the financing.
-[00:14:27] SPEAKER_00: Oh, okay.
-[00:14:28] SPEAKER_00: Sorry.
-[00:14:34] SPEAKER_00: Okay.
-[00:14:36] SPEAKER_00: We had looks and voice recognition.
-[00:14:39] SPEAKER_00: Okay.
-[00:14:40] SPEAKER_00: Now, on the financing,
-[00:14:41] SPEAKER_00: we bring up the...
-[00:14:44] SPEAKER_00: There it is.
-[00:14:46] SPEAKER_00: Okay.
-[00:14:49] SPEAKER_00: Energy source,
-[00:14:51] SPEAKER_00: we say that's battery, right?
+[00:14:22] SPEAKER_02: Well, there's a production evaluation.
+[00:14:24] SPEAKER_02: Is that you?
+[00:14:25] SPEAKER_02: Yeah, that's me.
+[00:14:25] SPEAKER_02: But that's after the financing.
+[00:14:27] SPEAKER_02: Oh, okay.
+[00:14:28] SPEAKER_02: Sorry.
+[00:14:34] SPEAKER_02: Okay.
+[00:14:36] SPEAKER_02: We had looks and voice recognition.
+[00:14:39] SPEAKER_02: Okay.
+[00:14:40] SPEAKER_02: Now, on the financing,
+[00:14:41] SPEAKER_02: we bring up the...
+[00:14:44] SPEAKER_02: There it is.
+[00:14:46] SPEAKER_02: Okay.
+[00:14:49] SPEAKER_02: Energy source,
+[00:14:51] SPEAKER_02: we say that's battery, right?
 [00:14:55] SPEAKER_00: That's right.
 [00:14:56] SPEAKER_00: Okay.
-[00:14:57] SPEAKER_00: Now, so we...
-[00:15:01] SPEAKER_00: I guess we use one?
-[00:15:03] SPEAKER_00: Yeah.
-[00:15:04] SPEAKER_00: Yes.
-[00:15:05] SPEAKER_00: What?
-[00:15:09] SPEAKER_00: The seller chart.
-[00:15:11] SPEAKER_00: You're trying to change this protected.
-[00:15:13] SPEAKER_00: Well, that's nice.
-[00:15:15] SPEAKER_00: She told me I could just change it here
-[00:15:17] SPEAKER_00: and then it would...
-[00:15:19] SPEAKER_00: It doesn't work.
-[00:15:21] SPEAKER_00: Hmm.
+[00:14:57] SPEAKER_02: Now, so we...
+[00:15:01] SPEAKER_02: I guess we use one?
+[00:15:03] SPEAKER_02: Yeah.
+[00:15:04] SPEAKER_02: Yes.
+[00:15:05] SPEAKER_02: What?
+[00:15:09] SPEAKER_02: The seller chart.
+[00:15:11] SPEAKER_02: You're trying to change this protected.
+[00:15:13] SPEAKER_02: Well, that's nice.
+[00:15:15] SPEAKER_02: She told me I could just change it here
+[00:15:17] SPEAKER_02: and then it would...
+[00:15:19] SPEAKER_02: It doesn't work.
+[00:15:21] SPEAKER_02: Hmm.
 [00:15:24] SPEAKER_00: Can you just fill it in the yellow boxes?
 [00:15:27] SPEAKER_00: Oh, okay.
 [00:15:28] SPEAKER_00: Yeah.
@@ -308,86 +308,86 @@
 [00:15:31] SPEAKER_00: Okay.
 [00:15:33] SPEAKER_00: I'll go away.
 [00:15:35] SPEAKER_00: Kinetics source.
-[00:15:36] SPEAKER_00: So that's in the energy source.
-[00:15:37] SPEAKER_00: That's all we need.
-[00:15:39] SPEAKER_00: Electronic simple chip on print.
-[00:15:42] SPEAKER_00: Is that what we're using?
-[00:15:43] SPEAKER_00: Yeah.
-[00:15:43] SPEAKER_00: One of those.
-[00:15:45] SPEAKER_00: Come on.
-[00:15:46] SPEAKER_00: Okay.
-[00:15:47] SPEAKER_00: One.
-[00:15:47] SPEAKER_00: One.
-[00:15:49] SPEAKER_00: Regular chip on print?
-[00:15:52] SPEAKER_00: No?
-[00:15:52] SPEAKER_00: That's all we need.
-[00:15:53] SPEAKER_00: The one case.
-[00:15:55] SPEAKER_00: Uncurved flat, single curved, double curved.
-[00:16:00] SPEAKER_00: Well...
-[00:16:02] SPEAKER_02: This is single curved.
+[00:15:36] SPEAKER_02: So that's in the energy source.
+[00:15:37] SPEAKER_02: That's all we need.
+[00:15:39] SPEAKER_02: Electronic simple chip on print.
+[00:15:42] SPEAKER_02: Is that what we're using?
+[00:15:43] SPEAKER_02: Yeah.
+[00:15:43] SPEAKER_02: One of those.
+[00:15:45] SPEAKER_02: Come on.
+[00:15:46] SPEAKER_02: Okay.
+[00:15:47] SPEAKER_02: One.
+[00:15:47] SPEAKER_02: One.
+[00:15:49] SPEAKER_02: Regular chip on print?
+[00:15:52] SPEAKER_02: No?
+[00:15:52] SPEAKER_02: That's all we need.
+[00:15:53] SPEAKER_02: The one case.
+[00:15:55] SPEAKER_02: Uncurved flat, single curved, double curved.
+[00:16:00] SPEAKER_02: Well...
+[00:16:02] SPEAKER_01: This is single curved.
 [00:16:04] SPEAKER_00: I guess it's double curved.
 [00:16:06] SPEAKER_00: Double curved.
-[00:16:08] SPEAKER_00: One of those.
-[00:16:11] SPEAKER_00: Case material supplements.
-[00:16:14] SPEAKER_00: Plastic, we said, right?
-[00:16:18] SPEAKER_00: Wood rubber?
+[00:16:08] SPEAKER_02: One of those.
+[00:16:11] SPEAKER_02: Case material supplements.
+[00:16:14] SPEAKER_02: Plastic, we said, right?
+[00:16:18] SPEAKER_02: Wood rubber?
 [00:16:19] SPEAKER_00: Rubber, because we're going to have the soft buttons.
-[00:16:23] SPEAKER_00: But, yes, but...
-[00:16:24] SPEAKER_02: I think that is...
-[00:16:27] SPEAKER_00: That's just for the case material.
-[00:16:29] SPEAKER_00: Okay.
-[00:16:30] SPEAKER_00: Special color zone.
-[00:16:31] SPEAKER_00: We're having that, right?
-[00:16:32] SPEAKER_00: Yes.
-[00:16:35] SPEAKER_00: And then we have the interface push buttons.
-[00:16:39] SPEAKER_00: Yes.
-[00:16:43] SPEAKER_00: Scroll wheel, no.
-[00:16:45] SPEAKER_00: Integrated scroll wheel LC display.
-[00:16:47] SPEAKER_00: No.
-[00:16:48] SPEAKER_00: No.
+[00:16:23] SPEAKER_02: But, yes, but...
+[00:16:24] SPEAKER_01: I think that is...
+[00:16:27] SPEAKER_02: That's just for the case material.
+[00:16:29] SPEAKER_02: Okay.
+[00:16:30] SPEAKER_02: Special color zone.
+[00:16:31] SPEAKER_02: We're having that, right?
+[00:16:32] SPEAKER_02: Yes.
+[00:16:35] SPEAKER_02: And then we have the interface push buttons.
+[00:16:39] SPEAKER_02: Yes.
+[00:16:43] SPEAKER_02: Scroll wheel, no.
+[00:16:45] SPEAKER_02: Integrated scroll wheel LC display.
+[00:16:47] SPEAKER_02: No.
+[00:16:48] SPEAKER_02: No.
 [00:16:48] SPEAKER_00: We didn't put the clock in it after all, right?
 [00:16:51] SPEAKER_00: No.
-[00:16:53] SPEAKER_00: Button supplement, special color.
-[00:16:55] SPEAKER_00: Yes.
-[00:16:57] SPEAKER_00: Special form.
-[00:16:59] SPEAKER_00: Yes.
-[00:16:59] SPEAKER_02: We do have special form.
-[00:17:02] SPEAKER_00: And special material rubber wood, yes.
-[00:17:07] SPEAKER_00: Okay.
-[00:17:11] SPEAKER_00: Total, 7.6, whatever that means.
-[00:17:14] SPEAKER_02: I think that's the price.
-[00:17:16] SPEAKER_00: That's the price.
-[00:17:20] SPEAKER_00: 8.2.
-[00:17:26] SPEAKER_02: 9 points.
-[00:17:28] SPEAKER_02: Okay, yes.
-[00:17:29] SPEAKER_00: 8.2, right?
-[00:17:32] SPEAKER_00: So we...
-[00:17:33] SPEAKER_00: Looks like we are...
-[00:17:35] SPEAKER_00: Well, within budget.
-[00:17:36] SPEAKER_00: Okay.
-[00:17:37] SPEAKER_00: Okay.
-[00:17:40] SPEAKER_00: I guess I should save this, I suppose, huh?
-[00:17:43] SPEAKER_00: Yeah.
-[00:18:04] SPEAKER_00: The desktop?
-[00:18:06] SPEAKER_00: I just tried that.
-[00:18:08] SPEAKER_00: My documents computer.
-[00:18:10] SPEAKER_00: Here it is, yes.
-[00:18:16] SPEAKER_00: Okay, fine.
-[00:18:18] SPEAKER_00: Save.
-[00:18:21] SPEAKER_00: Okay, good.
-[00:18:22] SPEAKER_00: So that's the good news.
-[00:18:24] SPEAKER_00: You're going to be popular.
-[00:18:25] SPEAKER_00: Mm-hmm.
-[00:18:31] SPEAKER_00: So that, I think, financing was pretty simple.
-[00:18:34] SPEAKER_00: Mm-hmm.
-[00:18:35] SPEAKER_00: Now we would like to have a presentation
-[00:18:38] SPEAKER_00: by the marketing expert on production evaluation.
+[00:16:53] SPEAKER_02: Button supplement, special color.
+[00:16:55] SPEAKER_02: Yes.
+[00:16:57] SPEAKER_02: Special form.
+[00:16:59] SPEAKER_02: Yes.
+[00:16:59] SPEAKER_03: We do have special form.
+[00:17:02] SPEAKER_02: And special material rubber wood, yes.
+[00:17:07] SPEAKER_02: Okay.
+[00:17:11] SPEAKER_02: Total, 7.6, whatever that means.
+[00:17:14] SPEAKER_01: I think that's the price.
+[00:17:16] SPEAKER_02: That's the price.
+[00:17:20] SPEAKER_02: 8.2.
+[00:17:26] SPEAKER_03: 9 points.
+[00:17:28] SPEAKER_03: Okay, yes.
+[00:17:29] SPEAKER_02: 8.2, right?
+[00:17:32] SPEAKER_02: So we...
+[00:17:33] SPEAKER_02: Looks like we are...
+[00:17:35] SPEAKER_02: Well, within budget.
+[00:17:36] SPEAKER_02: Okay.
+[00:17:37] SPEAKER_02: Okay.
+[00:17:40] SPEAKER_02: I guess I should save this, I suppose, huh?
+[00:17:43] SPEAKER_02: Yeah.
+[00:18:04] SPEAKER_02: The desktop?
+[00:18:06] SPEAKER_02: I just tried that.
+[00:18:08] SPEAKER_02: My documents computer.
+[00:18:10] SPEAKER_02: Here it is, yes.
+[00:18:16] SPEAKER_02: Okay, fine.
+[00:18:18] SPEAKER_02: Save.
+[00:18:21] SPEAKER_02: Okay, good.
+[00:18:22] SPEAKER_02: So that's the good news.
+[00:18:24] SPEAKER_02: You're going to be popular.
+[00:18:25] SPEAKER_02: Mm-hmm.
+[00:18:31] SPEAKER_02: So that, I think, financing was pretty simple.
+[00:18:34] SPEAKER_02: Mm-hmm.
+[00:18:35] SPEAKER_02: Now we would like to have a presentation
+[00:18:38] SPEAKER_02: by the marketing expert on production evaluation.
 [00:18:42] SPEAKER_00: Okay, I'll take my file down so you can bring it up.
 [00:18:57] SPEAKER_00: Okay, I should be able to get it now.
 [00:18:59] SPEAKER_00: Okay, why don't you move just to the next slide right away?
-[00:19:05] SPEAKER_00: You want to go to the next slide?
-[00:19:06] SPEAKER_00: Yeah.
-[00:19:07] SPEAKER_00: Okay.
+[00:19:05] SPEAKER_02: You want to go to the next slide?
+[00:19:06] SPEAKER_02: Yeah.
+[00:19:07] SPEAKER_02: Okay.
 [00:19:08] SPEAKER_00: Okay, well, obviously my method for the marketing of this thing
 [00:19:14] SPEAKER_00: is first to ask the big question, will it sell?
 [00:19:17] SPEAKER_00: And I think we should show this prototype to people
@@ -463,23 +463,23 @@
 [00:21:48] SPEAKER_00: on functionality.
 [00:21:49] SPEAKER_00: So I think that basically we've got a great product,
 [00:21:52] SPEAKER_00: and we can get off and running with it.
-[00:21:54] SPEAKER_00: I just realized one thing.
-[00:21:57] SPEAKER_00: In the financing, there was no room
-[00:21:59] SPEAKER_00: for our voice recognizer.
-[00:22:02] SPEAKER_00: Yes.
-[00:22:04] SPEAKER_00: And I don't know how we can evaluate that
-[00:22:08] SPEAKER_00: or how we can include that.
+[00:21:54] SPEAKER_02: I just realized one thing.
+[00:21:57] SPEAKER_02: In the financing, there was no room
+[00:21:59] SPEAKER_02: for our voice recognizer.
+[00:22:02] SPEAKER_02: Yes.
+[00:22:04] SPEAKER_02: And I don't know how we can evaluate that
+[00:22:08] SPEAKER_02: or how we can include that.
 [00:22:11] SPEAKER_00: Well, we had what, 8 euros 20 as our cost?
-[00:22:15] SPEAKER_00: 8.20, yes.
+[00:22:15] SPEAKER_02: 8.20, yes.
 [00:22:16] SPEAKER_00: And so we've still got 4 euros to go to spend.
-[00:22:21] SPEAKER_00: I mean, maximum, we have another 4.3 euros,
-[00:22:24] SPEAKER_00: I mean, 4.30.
-[00:22:27] SPEAKER_00: But I mean, we have no way of presenting that
-[00:22:30] SPEAKER_00: to management as a finished product
-[00:22:36] SPEAKER_00: and saying, okay,
-[00:22:37] SPEAKER_00: it's a voice recognizer that costs so much.
-[00:22:42] SPEAKER_00: So we just have to be aware of that.
-[00:22:46] SPEAKER_00: I mean, and know whether the 4.30 will really cover that.
+[00:22:21] SPEAKER_02: I mean, maximum, we have another 4.3 euros,
+[00:22:24] SPEAKER_02: I mean, 4.30.
+[00:22:27] SPEAKER_02: But I mean, we have no way of presenting that
+[00:22:30] SPEAKER_02: to management as a finished product
+[00:22:36] SPEAKER_02: and saying, okay,
+[00:22:37] SPEAKER_02: it's a voice recognizer that costs so much.
+[00:22:42] SPEAKER_02: So we just have to be aware of that.
+[00:22:46] SPEAKER_02: I mean, and know whether the 4.30 will really cover that.
 [00:22:51] SPEAKER_00: Well, as we know in today's technological world,
 [00:22:54] SPEAKER_00: you can do just about anything at any price.
 [00:22:57] SPEAKER_00: The problem is quality.
@@ -489,13 +489,13 @@
 [00:23:07] SPEAKER_00: but it may sell anyway.
 [00:23:09] SPEAKER_00: Yes.
 [00:23:10] SPEAKER_00: As we've seen with so many of these kind of products.
-[00:23:14] SPEAKER_00: I'm sorry to interrupt that,
-[00:23:15] SPEAKER_00: but I just remembered that there was no,
-[00:23:20] SPEAKER_00: that that was not included,
-[00:23:23] SPEAKER_00: that there was no room for any special features.
-[00:23:27] SPEAKER_00: Okay.
-[00:23:29] SPEAKER_00: So to be aware of that,
-[00:23:30] SPEAKER_00: you want to go to the next slide, marketing expert?
+[00:23:14] SPEAKER_02: I'm sorry to interrupt that,
+[00:23:15] SPEAKER_02: but I just remembered that there was no,
+[00:23:20] SPEAKER_02: that that was not included,
+[00:23:23] SPEAKER_02: that there was no room for any special features.
+[00:23:27] SPEAKER_02: Okay.
+[00:23:29] SPEAKER_02: So to be aware of that,
+[00:23:30] SPEAKER_02: you want to go to the next slide, marketing expert?
 [00:23:33] SPEAKER_00: Well, isn't this my last slide?
 [00:23:35] SPEAKER_00: I don't know.
 [00:23:36] SPEAKER_00: Good.
@@ -508,12 +508,12 @@
 [00:23:57] SPEAKER_00: I'm sorry.
 [00:23:59] SPEAKER_00: I forgot to get.
 [00:24:02] SPEAKER_00: Wow.
-[00:24:03] SPEAKER_00: Why you need that up?
+[00:24:03] SPEAKER_02: Why you need that up?
 [00:24:05] SPEAKER_00: Well, because I can't remember what I put on there.
 [00:24:12] SPEAKER_00: Okay.
 [00:24:12] SPEAKER_00: Now I'm supposed to see how long my leash is here.
-[00:24:16] SPEAKER_00: I think you can make it there.
-[00:24:17] SPEAKER_00: Okay.
+[00:24:16] SPEAKER_02: I think you can make it there.
+[00:24:17] SPEAKER_02: Okay.
 [00:24:20] SPEAKER_00: So now we're all supposed to say what we think.
 [00:24:24] SPEAKER_00: Okay.
 [00:24:25] SPEAKER_00: So on shape, I gave it one.
@@ -524,24 +524,24 @@
 [00:24:41] SPEAKER_00: One.
 [00:24:43] SPEAKER_00: And Betsy?
 [00:24:45] SPEAKER_00: Yes.
-[00:24:45] SPEAKER_00: I think shape is one.
-[00:24:46] SPEAKER_00: Okay.
-[00:24:48] SPEAKER_00: Yeah, shape is one.
-[00:24:49] SPEAKER_00: Okay.
+[00:24:45] SPEAKER_02: I think shape is one.
+[00:24:46] SPEAKER_02: Okay.
+[00:24:48] SPEAKER_02: Yeah, shape is one.
+[00:24:49] SPEAKER_02: Okay.
 [00:24:50] SPEAKER_00: And how about on size?
 [00:24:56] SPEAKER_00: On size...
 [00:24:57] SPEAKER_00: You gave it a four.
 [00:24:58] SPEAKER_00: I gave it a four.
 [00:24:59] SPEAKER_00: Yeah, I feel it's just average.
-[00:25:02] SPEAKER_00: I don't know.
-[00:25:04] SPEAKER_00: I think I would give it at least a two.
-[00:25:07] SPEAKER_00: Okay.
-[00:25:09] SPEAKER_00: One.
-[00:25:10] SPEAKER_00: Mm-hmm.
-[00:25:11] SPEAKER_02: Yeah, even I think it is one.
-[00:25:13] SPEAKER_02: Okay.
-[00:25:13] SPEAKER_02: It's quite small.
-[00:25:14] SPEAKER_02: Okay.
+[00:25:02] SPEAKER_02: I don't know.
+[00:25:04] SPEAKER_02: I think I would give it at least a two.
+[00:25:07] SPEAKER_02: Okay.
+[00:25:09] SPEAKER_02: One.
+[00:25:10] SPEAKER_02: Mm-hmm.
+[00:25:11] SPEAKER_01: Yeah, even I think it is one.
+[00:25:13] SPEAKER_01: Okay.
+[00:25:13] SPEAKER_01: It's quite small.
+[00:25:14] SPEAKER_01: Okay.
 [00:25:16] SPEAKER_00: Here, the designer.
 [00:25:17] SPEAKER_00: Of course you want to give me one.
 [00:25:20] SPEAKER_00: And then how about, how are we doing on color?
@@ -556,30 +556,30 @@
 [00:25:35] SPEAKER_00: Okay.
 [00:25:36] SPEAKER_00: And how about the feel?
 [00:25:41] SPEAKER_00: Taking into consideration texture and comfort in the hand.
-[00:25:48] SPEAKER_00: I think I will give it a two.
-[00:25:50] SPEAKER_00: Okay.
+[00:25:48] SPEAKER_02: I think I will give it a two.
+[00:25:50] SPEAKER_02: Okay.
 [00:25:51] SPEAKER_00: I gave it a three.
 [00:25:52] SPEAKER_00: Two.
 [00:25:53] SPEAKER_00: Yeah.
 [00:25:53] SPEAKER_00: I'll give it three.
 [00:25:54] SPEAKER_00: Three.
-[00:25:55] SPEAKER_02: Maybe two.
-[00:25:56] SPEAKER_02: Two.
-[00:25:57] SPEAKER_02: Okay.
+[00:25:55] SPEAKER_01: Maybe two.
+[00:25:56] SPEAKER_01: Two.
+[00:25:57] SPEAKER_01: Okay.
 [00:25:59] SPEAKER_00: And the next is functionality.
 [00:26:02] SPEAKER_00: Where I admit I was a little hard on our team here.
 [00:26:06] SPEAKER_00: But...
-[00:26:09] SPEAKER_00: Well, it's also you can't really try it out.
-[00:26:11] SPEAKER_00: Yeah.
-[00:26:12] SPEAKER_00: The other things you have more, it's a lot more tangible.
-[00:26:15] SPEAKER_00: Mm-hmm.
-[00:26:15] SPEAKER_00: From that point of view.
-[00:26:17] SPEAKER_00: But I'll give it a three.
-[00:26:22] SPEAKER_00: Okay.
-[00:26:26] SPEAKER_00: Two.
-[00:26:27] SPEAKER_00: Okay.
-[00:26:28] SPEAKER_00: Three.
-[00:26:29] SPEAKER_00: Three?
+[00:26:09] SPEAKER_02: Well, it's also you can't really try it out.
+[00:26:11] SPEAKER_02: Yeah.
+[00:26:12] SPEAKER_02: The other things you have more, it's a lot more tangible.
+[00:26:15] SPEAKER_02: Mm-hmm.
+[00:26:15] SPEAKER_02: From that point of view.
+[00:26:17] SPEAKER_02: But I'll give it a three.
+[00:26:22] SPEAKER_02: Okay.
+[00:26:26] SPEAKER_02: Two.
+[00:26:27] SPEAKER_02: Okay.
+[00:26:28] SPEAKER_02: Three.
+[00:26:29] SPEAKER_02: Three?
 [00:26:29] SPEAKER_01: Mm-hmm.
 [00:26:31] SPEAKER_01: Okay.
 [00:26:35] SPEAKER_00: Well, it looks like we've got ourselves a pretty good product.
@@ -587,20 +587,20 @@
 [00:26:49] SPEAKER_00: having another meeting.
 [00:26:55] SPEAKER_00: But otherwise, I think we're ready to go with this product.
 [00:27:00] SPEAKER_00: Anybody else have any other comments or any other things that you feel we should evaluate?
-[00:27:17] SPEAKER_00: Here is what we're looking at.
-[00:27:20] SPEAKER_00: Satisfaction on, for example, room for creativity.
-[00:27:29] SPEAKER_00: Is there more room for creativity or are we absolutely happy?
-[00:27:35] SPEAKER_02: Maybe we can always improve.
-[00:27:36] SPEAKER_02: Yes.
-[00:27:37] SPEAKER_02: Include some more buttons.
-[00:27:38] SPEAKER_02: Yes.
-[00:27:39] SPEAKER_02: Features.
-[00:27:39] SPEAKER_02: Yeah.
-[00:27:40] SPEAKER_02: Features.
-[00:27:41] SPEAKER_02: We can make the buttons, few buttons smaller.
-[00:27:44] SPEAKER_02: I think they are quite big.
-[00:27:46] SPEAKER_02: So I think, I mean, we can just have small buttons and more buttons in that case,
-[00:27:51] SPEAKER_02: if we want to have more features in that.
+[00:27:17] SPEAKER_02: Here is what we're looking at.
+[00:27:20] SPEAKER_02: Satisfaction on, for example, room for creativity.
+[00:27:29] SPEAKER_02: Is there more room for creativity or are we absolutely happy?
+[00:27:35] SPEAKER_03: Maybe we can always improve.
+[00:27:36] SPEAKER_03: Yes.
+[00:27:37] SPEAKER_01: Include some more buttons.
+[00:27:38] SPEAKER_01: Yes.
+[00:27:39] SPEAKER_01: Features.
+[00:27:39] SPEAKER_01: Yeah.
+[00:27:40] SPEAKER_01: Features.
+[00:27:41] SPEAKER_01: We can make the buttons, few buttons smaller.
+[00:27:44] SPEAKER_01: I think they are quite big.
+[00:27:46] SPEAKER_01: So I think, I mean, we can just have small buttons and more buttons in that case,
+[00:27:51] SPEAKER_01: if we want to have more features in that.
 [00:27:56] SPEAKER_00: Well, then again, if we're going to do the speech recognition thing,
 [00:28:01] SPEAKER_00: there are going to be some buttons that are going to have to be added for that,
 [00:28:04] SPEAKER_00: for the recording of the speech.
@@ -610,72 +610,72 @@
 [00:28:25] SPEAKER_00: Maybe we can put that all on one button.
 [00:28:30] SPEAKER_00: And a couple of other, maybe consolidate some of the usage and see what we can do with that.
 [00:28:38] SPEAKER_00: Yeah.
-[00:28:38] SPEAKER_00: I'm always bearing in mind that right now we are, of course, well within the budget
-[00:28:42] SPEAKER_00: and that we still, you know, we probably can't, with this particular item,
-[00:28:49] SPEAKER_00: we probably can't just add a whole lot of more things.
-[00:28:53] SPEAKER_00: No.
-[00:28:53] SPEAKER_00: Yeah.
-[00:28:55] SPEAKER_00: We need to, you know, we need to leave space money-wise for the voice recognizer.
-[00:29:04] SPEAKER_00: Mm-hmm.
-[00:29:09] SPEAKER_00: So the question really is how do we feel with the project process?
-[00:29:16] SPEAKER_00: Are we happy with the creativity that has passed here or we're not happy with the new product we created
-[00:29:25] SPEAKER_00: or that was created?
-[00:29:28] SPEAKER_00: I think personally, I think I'm pretty happy.
+[00:28:38] SPEAKER_02: I'm always bearing in mind that right now we are, of course, well within the budget
+[00:28:42] SPEAKER_02: and that we still, you know, we probably can't, with this particular item,
+[00:28:49] SPEAKER_02: we probably can't just add a whole lot of more things.
+[00:28:53] SPEAKER_02: No.
+[00:28:53] SPEAKER_02: Yeah.
+[00:28:55] SPEAKER_02: We need to, you know, we need to leave space money-wise for the voice recognizer.
+[00:29:04] SPEAKER_02: Mm-hmm.
+[00:29:09] SPEAKER_02: So the question really is how do we feel with the project process?
+[00:29:16] SPEAKER_02: Are we happy with the creativity that has passed here or we're not happy with the new product we created
+[00:29:25] SPEAKER_02: or that was created?
+[00:29:28] SPEAKER_02: I think personally, I think I'm pretty happy.
 [00:29:31] SPEAKER_00: I'm pretty happy with it.
 [00:29:33] SPEAKER_00: That's something I think I can market.
 [00:29:35] SPEAKER_00: Yeah.
-[00:29:35] SPEAKER_00: And then the next question is, are we happy with the leadership of this project?
+[00:29:35] SPEAKER_02: And then the next question is, are we happy with the leadership of this project?
 [00:29:42] SPEAKER_00: I think you've done a good job as a leader.
-[00:29:45] SPEAKER_00: And I think teamwork, I think, was very, very good.
+[00:29:45] SPEAKER_02: And I think teamwork, I think, was very, very good.
 [00:29:49] SPEAKER_00: Yeah, I think we worked well together as a team.
 [00:29:52] SPEAKER_00: Mm-hmm.
-[00:29:55] SPEAKER_00: And I think we are happy with the means we used.
-[00:29:59] SPEAKER_00: We used whiteboard.
-[00:30:00] SPEAKER_00: We didn't use digital, well digital pens, I guess, are these things.
+[00:29:55] SPEAKER_02: And I think we are happy with the means we used.
+[00:29:59] SPEAKER_02: We used whiteboard.
+[00:30:00] SPEAKER_02: We didn't use digital, well digital pens, I guess, are these things.
 [00:30:02] SPEAKER_00: Maybe we could have used the whiteboard a little bit more.
 [00:30:07] SPEAKER_00: We didn't use that enough.
 [00:30:08] SPEAKER_00: Yes, we could.
-[00:30:09] SPEAKER_00: It's maybe not in the best position in the room.
-[00:30:13] SPEAKER_00: You know, like sometimes it's positioned so that it's much better visible for everybody.
-[00:30:18] SPEAKER_00: Mm-hmm.
-[00:30:18] SPEAKER_00: And I think from that point of view, we sort of ignored it a little bit.
+[00:30:09] SPEAKER_02: It's maybe not in the best position in the room.
+[00:30:13] SPEAKER_02: You know, like sometimes it's positioned so that it's much better visible for everybody.
+[00:30:18] SPEAKER_02: Mm-hmm.
+[00:30:18] SPEAKER_02: And I think from that point of view, we sort of ignored it a little bit.
 [00:30:22] SPEAKER_00: And we used the slide because it was better positioned.
-[00:30:24] SPEAKER_00: Yes, I think so.
-[00:30:25] SPEAKER_00: I think that's true.
-[00:30:26] SPEAKER_00: And fortunately, we all had slides presentation which made it a little easier.
-[00:30:30] SPEAKER_00: Mm-hmm.
-[00:30:31] SPEAKER_00: Mm-hmm.
-[00:30:31] SPEAKER_00: And did we find new ideas?
-[00:30:34] SPEAKER_00: I think we did.
+[00:30:24] SPEAKER_02: Yes, I think so.
+[00:30:25] SPEAKER_02: I think that's true.
+[00:30:26] SPEAKER_02: And fortunately, we all had slides presentation which made it a little easier.
+[00:30:30] SPEAKER_02: Mm-hmm.
+[00:30:31] SPEAKER_02: Mm-hmm.
+[00:30:31] SPEAKER_02: And did we find new ideas?
+[00:30:34] SPEAKER_02: I think we did.
 [00:30:35] SPEAKER_00: I think we were very good.
-[00:30:37] SPEAKER_00: I think we did in more than one respect.
-[00:30:40] SPEAKER_00: And so I think we did very well here.
-[00:30:46] SPEAKER_00: Okay.
-[00:30:47] SPEAKER_00: Are the costs within budget?
-[00:30:48] SPEAKER_00: Yes, yes.
-[00:30:49] SPEAKER_00: Is the project evaluated?
-[00:30:51] SPEAKER_00: Yes, yes.
-[00:30:52] SPEAKER_00: Yes.
-[00:30:53] SPEAKER_00: Celebration.
-[00:30:55] SPEAKER_00: Celebration.
-[00:30:56] SPEAKER_03: Yes, yes, yes.
+[00:30:37] SPEAKER_02: I think we did in more than one respect.
+[00:30:40] SPEAKER_02: And so I think we did very well here.
+[00:30:46] SPEAKER_02: Okay.
+[00:30:47] SPEAKER_02: Are the costs within budget?
+[00:30:48] SPEAKER_02: Yes, yes.
+[00:30:49] SPEAKER_02: Is the project evaluated?
+[00:30:51] SPEAKER_02: Yes, yes.
+[00:30:52] SPEAKER_02: Yes.
+[00:30:53] SPEAKER_02: Celebration.
+[00:30:55] SPEAKER_02: Celebration.
+[00:30:56] SPEAKER_01: Yes, yes, yes.
 [00:30:58] SPEAKER_00: Today we have apple juice and after we sell a million of them, we have champagne.
-[00:31:04] SPEAKER_00: So I thank you all very much.
-[00:31:08] SPEAKER_00: I think this was very good.
-[00:31:10] SPEAKER_00: Mm-hmm.
-[00:31:10] SPEAKER_00: And I think we did come up with a new product that's feasible,
-[00:31:16] SPEAKER_00: feasible from the production point of view and feasible from the marketing point of view.
-[00:31:21] SPEAKER_00: Mm-hmm.
-[00:31:22] SPEAKER_00: Okay.
-[00:31:23] SPEAKER_00: Thank you.
-[00:31:24] SPEAKER_00: Thank you very much.
+[00:31:04] SPEAKER_02: So I thank you all very much.
+[00:31:08] SPEAKER_02: I think this was very good.
+[00:31:10] SPEAKER_02: Mm-hmm.
+[00:31:10] SPEAKER_02: And I think we did come up with a new product that's feasible,
+[00:31:16] SPEAKER_02: feasible from the production point of view and feasible from the marketing point of view.
+[00:31:21] SPEAKER_02: Mm-hmm.
+[00:31:22] SPEAKER_02: Okay.
+[00:31:23] SPEAKER_02: Thank you.
+[00:31:24] SPEAKER_02: Thank you very much.
 [00:31:26] SPEAKER_00: Watch, I have my cord behind you here.
 [00:31:28] SPEAKER_00: Thank you.
 [00:31:29] SPEAKER_00: There you go.
-[00:31:34] SPEAKER_00: I always get it on, but getting it off is...
-[00:31:41] SPEAKER_00: You have...
-[00:31:42] SPEAKER_02: No, they say it's in minutes.
-[00:31:44] SPEAKER_00: Oh, yeah, they have time.
+[00:31:34] SPEAKER_02: I always get it on, but getting it off is...
+[00:31:41] SPEAKER_02: You have...
+[00:31:42] SPEAKER_03: No, they say it's in minutes.
+[00:31:44] SPEAKER_02: Oh, yeah, they have time.
 [00:31:45] SPEAKER_00: But we were told we could end the final meeting at any time.
 [00:31:48] SPEAKER_00: Yeah.
 [00:31:49] SPEAKER_00: Whenever we felt we were changed.

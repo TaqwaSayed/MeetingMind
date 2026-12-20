@@ -1,9 +1,10 @@
 """Assign a speaker label to every transcript segment."""
 from dataclasses import dataclass
+from pathlib import Path
 
 import numpy as np
 
-from diarization.clustering import cluster_embeddings
+from diarization.clustering import cluster_auto, cluster_embeddings, merge_small_clusters, normalize
 
 MIN_SEGMENT_SECONDS = 0.8   # shorter segments give unreliable embeddings
 MAX_SEGMENT_SECONDS = 15.0  # long segments: embed the centre part only
@@ -14,6 +15,32 @@ class DiarizationResult:
     speaker_ids: list          # one "SPEAKER_XX" per segment, same order as input
     num_reliable: int          # segments that were embedded and clustered
     num_filled: int            # short segments that copied a neighbour's label
+    embeddings_from_cache: bool = False
+    method_used: str = ""
+    clusters_merged: int = 0
+
+
+def _load_cache(cache_path, n_segments):
+    if cache_path is None or not Path(cache_path).exists():
+        return None
+    try:
+        with np.load(cache_path) as data:
+            if int(data["n_segments"]) != n_segments:
+                return None
+            embeddings, indices = data["embeddings"], data["indices"]
+        if len(embeddings) != len(indices):
+            return None
+        return [row for row in embeddings], [int(i) for i in indices]
+    except Exception:
+        return None
+
+
+def _save_cache(cache_path, embeddings, indices, n_segments):
+    if cache_path is None or not embeddings:
+        return
+    Path(cache_path).parent.mkdir(parents=True, exist_ok=True)
+    np.savez(cache_path, embeddings=np.vstack(embeddings),
+             indices=np.asarray(indices, dtype=int), n_segments=n_segments)
 
 
 def _embed_segments(segments, reader, embedder):
@@ -67,16 +94,31 @@ def diarize_segments(
     num_speakers: int | None = None,
     min_speakers: int = 2,
     max_speakers: int = 6,
+    method: str = "auto",
+    cache_path=None,
+    min_speaker_seconds: float = 15.0,
 ) -> DiarizationResult:
+    """`cache_path` (a .npz file) stores the embeddings so that trying another clustering
+    method does not need the slow embedding step again."""
     if not segments:
         return DiarizationResult([], 0, 0)
-    embeddings, indices = _embed_segments(segments, reader, embedder)
+    cached = _load_cache(cache_path, len(segments))
+    if cached is not None:
+        embeddings, indices = cached
+    else:
+        embeddings, indices = _embed_segments(segments, reader, embedder)
+        _save_cache(cache_path, embeddings, indices, len(segments))
 
     labels = [None] * len(segments)
+    method_used, merged = method, 0
     if embeddings:
-        clustered = cluster_embeddings(
-            np.vstack(embeddings), num_speakers, min_speakers, max_speakers
-        )
+        x = np.vstack(embeddings)
+        durations = np.array([float(segments[i]["end"]) - float(segments[i]["start"]) for i in indices])
+        if method == "auto":
+            clustered, method_used = cluster_auto(x, durations, num_speakers, min_speakers, max_speakers)
+        else:
+            clustered = cluster_embeddings(x, num_speakers, min_speakers, max_speakers, method)
+        clustered, merged = merge_small_clusters(normalize(x), clustered, durations, min_speaker_seconds)
         for idx, lab in zip(indices, clustered):
             labels[idx] = int(lab)
 
@@ -86,4 +128,7 @@ def diarize_segments(
         speaker_ids=[f"SPEAKER_{lab:02d}" for lab in final],
         num_reliable=num_reliable,
         num_filled=len(segments) - num_reliable,
+        embeddings_from_cache=cached is not None,
+        method_used=method_used,
+        clusters_merged=merged,
     )

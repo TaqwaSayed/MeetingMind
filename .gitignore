@@ -15,6 +15,7 @@ __pycache__/
 
 # Downloaded models
 models_cache/
+embeddings_cache/
 
 # AMI data - never commit
 amicorpus/

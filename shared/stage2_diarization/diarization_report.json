@@ -1,12 +1,18 @@
 {
   "total": 20,
-  "success": 19,
-  "skipped": 1,
+  "success": 20,
+  "skipped": 0,
   "failed": 0,
   "results": [
     {
       "meeting_id": "ES2004a",
-      "status": "skipped"
+      "status": "success",
+      "json_file": "D:\\projects\\NLP2\\MeetingMind\\shared\\stage2_diarization\\ES2004a.json",
+      "num_speakers_found": 4,
+      "segments_total": 364,
+      "segments_short_filled": 59,
+      "processing_time_seconds": 209.67,
+      "warnings": []
     },
     {
       "meeting_id": "ES2004b",
@@ -15,7 +21,8 @@
       "num_speakers_found": 4,
       "segments_total": 924,
       "segments_short_filled": 74,
-      "processing_time_seconds": 505.69
+      "processing_time_seconds": 483.5,
+      "warnings": []
     },
     {
       "meeting_id": "ES2004c",
@@ -24,7 +31,8 @@
       "num_speakers_found": 4,
       "segments_total": 877,
       "segments_short_filled": 61,
-      "processing_time_seconds": 497.29
+      "processing_time_seconds": 495.08,
+      "warnings": []
     },
     {
       "meeting_id": "ES2004d",
@@ -33,7 +41,8 @@
       "num_speakers_found": 4,
       "segments_total": 805,
       "segments_short_filled": 131,
-      "processing_time_seconds": 403.88
+      "processing_time_seconds": 404.5,
+      "warnings": []
     },
     {
       "meeting_id": "ES2014a",
@@ -42,7 +51,8 @@
       "num_speakers_found": 4,
       "segments_total": 116,
       "segments_short_filled": 1,
-      "processing_time_seconds": 196.95
+      "processing_time_seconds": 192.95,
+      "warnings": []
     },
     {
       "meeting_id": "ES2014b",
@@ -51,7 +61,8 @@
       "num_speakers_found": 4,
       "segments_total": 284,
       "segments_short_filled": 3,
-      "processing_time_seconds": 422.33
+      "processing_time_seconds": 412.21,
+      "warnings": []
     },
     {
       "meeting_id": "ES2014c",
@@ -60,7 +71,8 @@
       "num_speakers_found": 4,
       "segments_total": 849,
       "segments_short_filled": 86,
-      "processing_time_seconds": 432.63
+      "processing_time_seconds": 425.87,
+      "warnings": []
     },
     {
       "meeting_id": "ES2014d",
@@ -69,7 +81,8 @@
       "num_speakers_found": 4,
       "segments_total": 999,
       "segments_short_filled": 170,
-      "processing_time_seconds": 511.41
+      "processing_time_seconds": 504.75,
+      "warnings": []
     },
     {
       "meeting_id": "IS1009a",
@@ -78,7 +91,8 @@
       "num_speakers_found": 4,
       "segments_total": 117,
       "segments_short_filled": 9,
-      "processing_time_seconds": 148.71
+      "processing_time_seconds": 145.81,
+      "warnings": []
     },
     {
       "meeting_id": "IS1009b",
@@ -87,7 +101,8 @@
       "num_speakers_found": 4,
       "segments_total": 724,
       "segments_short_filled": 68,
-      "processing_time_seconds": 418.53
+      "processing_time_seconds": 409.18,
+      "warnings": []
     },
     {
       "meeting_id": "IS1009c",
@@ -96,7 +111,8 @@
       "num_speakers_found": 4,
       "segments_total": 467,
       "segments_short_filled": 46,
-      "processing_time_seconds": 342.28
+      "processing_time_seconds": 339.36,
+      "warnings": []
     },
     {
       "meeting_id": "IS1009d",
@@ -105,7 +121,8 @@
       "num_speakers_found": 4,
       "segments_total": 685,
       "segments_short_filled": 176,
-      "processing_time_seconds": 343.4
+      "processing_time_seconds": 355.67,
+      "warnings": []
     },
     {
       "meeting_id": "TS3003a",
@@ -114,7 +131,8 @@
       "num_speakers_found": 4,
       "segments_total": 255,
       "segments_short_filled": 37,
-      "processing_time_seconds": 182.07
+      "processing_time_seconds": 188.15,
+      "warnings": []
     },
     {
       "meeting_id": "TS3003b",
@@ -123,7 +141,8 @@
       "num_speakers_found": 4,
       "segments_total": 615,
       "segments_short_filled": 51,
-      "processing_time_seconds": 408.01
+      "processing_time_seconds": 397.32,
+      "warnings": []
     },
     {
       "meeting_id": "TS3003c",
@@ -132,7 +151,8 @@
       "num_speakers_found": 4,
       "segments_total": 240,
       "segments_short_filled": 2,
-      "processing_time_seconds": 429.35
+      "processing_time_seconds": 426.92,
+      "warnings": []
     },
     {
       "meeting_id": "TS3003d",
@@ -141,7 +161,8 @@
       "num_speakers_found": 4,
       "segments_total": 472,
       "segments_short_filled": 30,
-      "processing_time_seconds": 436.1
+      "processing_time_seconds": 430.13,
+      "warnings": []
     },
     {
       "meeting_id": "TS3007a",
@@ -150,7 +171,8 @@
       "num_speakers_found": 4,
       "segments_total": 401,
       "segments_short_filled": 77,
-      "processing_time_seconds": 245.52
+      "processing_time_seconds": 240.14,
+      "warnings": []
     },
     {
       "meeting_id": "TS3007b",
@@ -159,7 +181,8 @@
       "num_speakers_found": 4,
       "segments_total": 477,
       "segments_short_filled": 25,
-      "processing_time_seconds": 468.63
+      "processing_time_seconds": 463.7,
+      "warnings": []
     },
     {
       "meeting_id": "TS3007c",
@@ -168,7 +191,8 @@
       "num_speakers_found": 4,
       "segments_total": 480,
       "segments_short_filled": 25,
-      "processing_time_seconds": 459.22
+      "processing_time_seconds": 452.93,
+      "warnings": []
     },
     {
       "meeting_id": "TS3007d",
@@ -177,7 +201,8 @@
       "num_speakers_found": 4,
       "segments_total": 1135,
       "segments_short_filled": 375,
-      "processing_time_seconds": 499.4
+      "processing_time_seconds": 488.02,
+      "warnings": []
     }
   ]
 }
