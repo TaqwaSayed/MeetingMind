@@ -1,0 +1,33 @@
+{
+  "meeting_id": "IS1009c",
+  "stage": "stage4_summaries",
+  "source": "shared/stage2_diarization/IS1009c.json",
+  "methods": {
+    "textrank": {
+      "summary": "Then it should have a next button, next button channel by which you can keep on scrolling the channels one by one. So this is one of the interface or one of the remote which has this voice recognizer and this has multi-purpose use. Now this is an interface for a remote which a child can use. We can use a highly sophisticated one because it's like the heart of the remote controller. I think it's like a battery capacitor. And we have a circuit board in a remote controller. That is the use of transistor, which we use in the remote controller. The green one is a circuit board. Maybe I have just one more slide I think.",
+      "rouge": {
+        "rouge1": 0.2735,
+        "rouge2": 0.0495,
+        "rougeL": 0.139
+      }
+    },
+    "bart": {
+      "summary": "The idea is that it should be something that is not difficult to use. It's also an item that people lose The most important feature I would like to have in my remote would be the speech recognition feature. For example if you The case is to keep all the components like integrated circuit, battery, et cetera. The second important thing Building a circuit board is pretty easy and also it's inexpensive. It costs less than what you print on a paper People like something that really fits in their hand. They don't want to have to squint at small print. And I'm not sure what they mean by supplements. Supplements like different types of features, buttons. Her speech",
+      "rouge": {
+        "rouge1": 0.2729,
+        "rouge2": 0.0315,
+        "rougeL": 0.1074
+      }
+    }
+  },
+  "chosen_method": "textrank",
+  "summary": "Then it should have a next button, next button channel by which you can keep on scrolling the channels one by one. So this is one of the interface or one of the remote which has this voice recognizer and this has multi-purpose use. Now this is an interface for a remote which a child can use. We can use a highly sophisticated one because it's like the heart of the remote controller. I think it's like a battery capacitor. And we have a circuit board in a remote controller. That is the use of transistor, which we use in the remote controller. The green one is a circuit board. Maybe I have just one more slide I think.",
+  "key_points": [
+    "Then it should have a next button, next button channel by which you can keep on scrolling the channels one by one.",
+    "So this is one of the interface or one of the remote which has this voice recognizer and this has multi-purpose use.",
+    "Now this is an interface for a remote which a child can use.",
+    "We can use a highly sophisticated one because it's like the heart of the remote controller.",
+    "I think it's like a battery capacitor.",
+    "And we have a circuit board in a remote controller."
+  ]
+}

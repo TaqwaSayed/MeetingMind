@@ -1,0 +1,29 @@
+{
+  "meeting_id": "ES2004b",
+  "stage": "stage4_summaries",
+  "source": "shared/stage2_diarization/ES2004b.json",
+  "methods": {
+    "textrank": {
+      "summary": "No, no, if you look at most remote controls they're quite chunky and that's because of the size of the batteries. I don't know what do you think it just said for TV only video fast forwarding so on and I think it's of general knowledge that people do find programming their videos at night so I don't know if that's something we need to something goes wrong and then you try and search through it so that should be something to think about what other functions we need I'm not sure if we need a design decision now but we should think about because well we need to think about how it's going to look different",
+      "rouge": {
+        "rouge1": 0.1847,
+        "rouge2": 0.0181,
+        "rougeL": 0.1036
+      }
+    },
+    "bart": {
+      "summary": "R1: We decided upon a universal control. One hand set for all TV viewers. We discussed if they're open to buying reducing the size of the control and an electronic panel with further features. These have a wireless range up to about 5 meters which is suitable for anyone who's watching their TV in less than a cinema. When you pressed anything the chip would convert it into some form of IR data which could be decoded by the TV So purpose as William already said I would put it to simplify the interaction with TV to make it as simple as possible. Most people prefer user friendly rather than complex remote controls. 75% of users find most remote controls ugly 80% would spend more",
+      "rouge": {
+        "rouge1": 0.2063,
+        "rouge2": 0.018,
+        "rougeL": 0.0987
+      }
+    }
+  },
+  "chosen_method": "textrank",
+  "summary": "No, no, if you look at most remote controls they're quite chunky and that's because of the size of the batteries. I don't know what do you think it just said for TV only video fast forwarding so on and I think it's of general knowledge that people do find programming their videos at night so I don't know if that's something we need to something goes wrong and then you try and search through it so that should be something to think about what other functions we need I'm not sure if we need a design decision now but we should think about because well we need to think about how it's going to look different",
+  "key_points": [
+    "No, no, if you look at most remote controls they're quite chunky and that's because of the size of the batteries.",
+    "I don't know what do you think it just said for TV only video fast forwarding so on and I think it's of general knowledge that people do find programming their videos at night so I don't know if that's something we need to something goes wrong and then you try and search through it so that should be something to think about what other functions we need I'm not sure if we need a design decision now but we should think about because well we need to think about how it's going to look different"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "meeting_id": "ES2004d",
+  "stage": "stage4_summaries",
+  "source": "shared/stage2_diarization/ES2004d.json",
+  "methods": {
+    "textrank": {
+      "summary": "I don't think we actually put it on... So this is the one. Yes, we're going to come to, we'll discuss each one and we'll come to our consensus rating between one and seven. No, I think that was the first one. I think it would have made it into the final product if it was actually if we'd seen the marketing before the initial specification was put out I think maybe it would have come out a little different. I think we've done what we're required to do and I think like the other project team or any project for us to look at those kind of things I don't think that's something we have to look at no",
+      "rouge": {
+        "rouge1": 0.2123,
+        "rouge2": 0.0213,
+        "rougeL": 0.1104
+      }
+    },
+    "bart": {
+      "summary": "\"We wanted a standby function, the case materials could be soft, rubbery, changeable, buttons with a Top screen would be an inset black and white LCD touch screen. Bottom screen would just contain the standard buttons. My own rating for that would be a two. One is true and seven is false. We've got six and Finance: \"We've got the highest rating of meeting the specifications. That is definitely true for two of No, because one... Yeah, one's double-curved. And then the other one's... Plastic. \"We can do it some other way. It doesn't have to be voice recognition. We could do the voice It is more of a through cohesive teamwork. We came to a very pretty creative design. And yeah, I think Project supervisor says the project has been evaluated well and truly and we've got the meeting summary in question. He says",
+      "rouge": {
+        "rouge1": 0.2348,
+        "rouge2": 0.0285,
+        "rougeL": 0.1093
+      }
+    }
+  },
+  "chosen_method": "textrank",
+  "summary": "I don't think we actually put it on... So this is the one. Yes, we're going to come to, we'll discuss each one and we'll come to our consensus rating between one and seven. No, I think that was the first one. I think it would have made it into the final product if it was actually if we'd seen the marketing before the initial specification was put out I think maybe it would have come out a little different. I think we've done what we're required to do and I think like the other project team or any project for us to look at those kind of things I don't think that's something we have to look at no",
+  "key_points": [
+    "I don't think we actually put it on...",
+    "So this is the one.",
+    "Yes, we're going to come to, we'll discuss each one and we'll come to our consensus rating between one and seven.",
+    "No, I think that was the first one.",
+    "I think it would have made it into the final product if it was actually if we'd seen the marketing before the initial specification was put out I think maybe it would have come out a little different.",
+    "I think we've done what we're required to do and I think like the other project team or any project for us to look at those kind of things I don't think that's something we have to look at no"
+  ]
+}

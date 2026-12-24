@@ -1,0 +1,32 @@
+{
+  "meeting_id": "TS3007c",
+  "stage": "stage4_summaries",
+  "source": "shared/stage2_diarization/TS3007c.json",
+  "methods": {
+    "textrank": {
+      "summary": "Well, what do you think I? Inside your hands and some remotes you can use with your thumb But I think that's too difficult for this one. And the volume control and program control maybe and Down here Well, yeah, this could be one big LCD Menu structure, so you can use it in this way Well, yes, I think that's a good idea, but Well, my friends would to be put it on the menu. There's not too much decision on that one, so I think the parental control is a good function to To put in the remote. Well, I think also it's a good idea, but very difficult To incorporate so we should make it too complex.",
+      "rouge": {
+        "rouge1": 0.1909,
+        "rouge2": 0.0228,
+        "rougeL": 0.1045
+      }
+    },
+    "bart": {
+      "summary": "Project manager: I have a little problem with my laptop. Project manager: Can you begin? You have to have light Well some light preferably And you could you could use normal light. But you wouldn't get People below 40 prefer the colors of fruit. People above 48 40 years in age. They like the dark traditional colors New remote controls have to look fancy and should be technological in innovative that means Have to be fancy things in And easy Parental control is a good function to To put in the remote. I don't know if it's worth the They cannot see but well When I think you have all the standard channels and only Maybe after 10 o'clock in I figured if you had two different remotes you could choose one with well Receiver in it so you could actually easily People like to buy things from a single large provider instead of those who are partnering with us, so we must We",
+      "rouge": {
+        "rouge1": 0.2397,
+        "rouge2": 0.0498,
+        "rougeL": 0.1364
+      }
+    }
+  },
+  "chosen_method": "bart",
+  "summary": "Project manager: I have a little problem with my laptop. Project manager: Can you begin? You have to have light Well some light preferably And you could you could use normal light. But you wouldn't get People below 40 prefer the colors of fruit. People above 48 40 years in age. They like the dark traditional colors New remote controls have to look fancy and should be technological in innovative that means Have to be fancy things in And easy Parental control is a good function to To put in the remote. I don't know if it's worth the They cannot see but well When I think you have all the standard channels and only Maybe after 10 o'clock in I figured if you had two different remotes you could choose one with well Receiver in it so you could actually easily People like to buy things from a single large provider instead of those who are partnering with us, so we must We",
+  "key_points": [
+    "Well, what do you think I?",
+    "Inside your hands and some remotes you can use with your thumb But I think that's too difficult for this one.",
+    "And the volume control and program control maybe and Down here Well, yeah, this could be one big LCD Menu structure, so you can use it in this way Well, yes, I think that's a good idea, but Well, my friends would to be put it on the menu.",
+    "There's not too much decision on that one, so I think the parental control is a good function to To put in the remote.",
+    "Well, I think also it's a good idea, but very difficult To incorporate so we should make it too complex."
+  ]
+}

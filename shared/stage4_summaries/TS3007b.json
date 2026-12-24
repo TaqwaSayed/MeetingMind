@@ -1,0 +1,28 @@
+{
+  "meeting_id": "TS3007b",
+  "stage": "stage4_summaries",
+  "source": "shared/stage2_diarization/TS3007b.json",
+  "methods": {
+    "textrank": {
+      "summary": "Well, it may be possible, but I figured it wouldn't be possible in within our budget But that's not for me to decide but that's maybe something for marketing to look into Because well my personal opinion is it's not course, but also the user friendliness, so that's some of the main points and Another one is The use of many functions will well make it more difficult So use as little functions as possible or at least Don't display then select the options you want to have and press okay So that's my recommendation if you use many options in one bottle button display the menu on the TV and don't Use combination of two buttons at the same",
+      "rouge": {
+        "rouge1": 0.2494,
+        "rouge2": 0.0051,
+        "rougeL": 0.1069
+      }
+    },
+    "bart": {
+      "summary": "Tim: I had an email from the From the management board, I don't know if you all also People from 16 to 45 watch a lot of TV more than people who are elder. A lot of buttons weren't I don't know what the cost Well, that's something like that will be but it may be maybe something to You don't want 50 buttons To be shown at the same time is when you visit an internet site, you don Maybe put it somewhere away on the remote behind Yeah, if you want to Put the fee on standby or change the They aren't set in a preset order So if you lock on a remote, let's say channel 15 Well channel Yeah, and that that is a bit of a tricky job Actually use one of those but they are they are kind Yeah SPEAKER_01: Okay, well, it's almost at the end we have now a lunch",
+      "rouge": {
+        "rouge1": 0.2593,
+        "rouge2": 0.014,
+        "rougeL": 0.1296
+      }
+    }
+  },
+  "chosen_method": "bart",
+  "summary": "Tim: I had an email from the From the management board, I don't know if you all also People from 16 to 45 watch a lot of TV more than people who are elder. A lot of buttons weren't I don't know what the cost Well, that's something like that will be but it may be maybe something to You don't want 50 buttons To be shown at the same time is when you visit an internet site, you don Maybe put it somewhere away on the remote behind Yeah, if you want to Put the fee on standby or change the They aren't set in a preset order So if you lock on a remote, let's say channel 15 Well channel Yeah, and that that is a bit of a tricky job Actually use one of those but they are they are kind Yeah SPEAKER_01: Okay, well, it's almost at the end we have now a lunch",
+  "key_points": [
+    "Well, it may be possible, but I figured it wouldn't be possible in within our budget But that's not for me to decide but that's maybe something for marketing to look into Because well my personal opinion is it's not course, but also the user friendliness, so that's some of the main points and Another one is The use of many functions will well make it more difficult So use as little functions as possible or at least Don't display then select the options you want to have and press okay So that's my recommendation if you use many options in one bottle button display the menu on the TV and don't Use combination of two buttons at the same"
+  ]
+}
