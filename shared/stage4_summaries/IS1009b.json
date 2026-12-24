@@ -1,0 +1,32 @@
+{
+  "meeting_id": "IS1009b",
+  "stage": "stage4_summaries",
+  "source": "shared/stage2_diarization/IS1009b.json",
+  "methods": {
+    "textrank": {
+      "summary": "As a budget we're looking at if you build one mold I don't think that's going to make a big difference whether it's going to be square or. Yes, and the buttons also I think if you want to have more features in your remote controller then there should be more buttons. And I don't know what you feel about whether we can just say we have one target group and for this one target group we're going to design this one thing. Of course, that we can do, but specifically if elderly people want big buttons, then you can't really make a big remote controller. Well, I think the idea here is to design one remote.",
+      "rouge": {
+        "rouge1": 0.2434,
+        "rouge2": 0.0432,
+        "rougeL": 0.1193
+      }
+    },
+    "bart": {
+      "summary": "Marketing manager: \"You can say anything you want, no matter how silly it sounds\" \"We want it A remote controller is specifically designed to a single device. If you want to design it for multiple devices, then you Betsy, three, is a user interface designer. She shows us how a remote could work. She explains what Design of the remote should be in such a way that there should not be any sharp projections. It should have a Do we look at one target group and with the 25 euros, can we afford to have, I'm asking the And the only change is going to be the functional cosmetics, if you want to put it that way, having maybe",
+      "rouge": {
+        "rouge1": 0.2747,
+        "rouge2": 0.0339,
+        "rougeL": 0.1398
+      }
+    }
+  },
+  "chosen_method": "bart",
+  "summary": "Marketing manager: \"You can say anything you want, no matter how silly it sounds\" \"We want it A remote controller is specifically designed to a single device. If you want to design it for multiple devices, then you Betsy, three, is a user interface designer. She shows us how a remote could work. She explains what Design of the remote should be in such a way that there should not be any sharp projections. It should have a Do we look at one target group and with the 25 euros, can we afford to have, I'm asking the And the only change is going to be the functional cosmetics, if you want to put it that way, having maybe",
+  "key_points": [
+    "As a budget we're looking at if you build one mold I don't think that's going to make a big difference whether it's going to be square or.",
+    "Yes, and the buttons also I think if you want to have more features in your remote controller then there should be more buttons.",
+    "And I don't know what you feel about whether we can just say we have one target group and for this one target group we're going to design this one thing.",
+    "Of course, that we can do, but specifically if elderly people want big buttons, then you can't really make a big remote controller.",
+    "Well, I think the idea here is to design one remote."
+  ]
+}

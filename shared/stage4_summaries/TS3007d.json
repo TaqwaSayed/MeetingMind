@@ -1,0 +1,33 @@
+{
+  "meeting_id": "TS3007d",
+  "stage": "stage4_summaries",
+  "source": "shared/stage2_diarization/TS3007d.json",
+  "methods": {
+    "textrank": {
+      "summary": "But when all our people go in the shop and see an orange remote control it would be less appealing than a white one. So maybe it's an idea to put that as an extra. Okay, it's my time now. I think that's what it's about. It's just with one button. Yeah, but it's one thing. It's a little bit of a problem. Well, the only thing that don't... Well, now you can shake your remote control. And I think now it's more of a compromise thing. Well, maybe that's only, yeah, well, it's for us. Because I think it will. Well, it's not read only. That's what I'm going to write. Because I think it will.",
+      "rouge": {
+        "rouge1": 0.1554,
+        "rouge2": 0.0101,
+        "rougeL": 0.0902
+      }
+    },
+    "bart": {
+      "summary": "\"We just want to build a more adult version of this. We figured starting with basic colors like white or metallic Designer: The remote control is designed for people with age below 40. Marketing expert: It will be primarily appealing The remote control is made of soft material. It has speech recognition. The remote control has built-in games. Perrantos. Perrantos: We have to calculate the production cost. If it's under 12.5 We can make it single curved or uncurved. Can we just skip it? Because you have to shake it \"The idea is great, but the work probably. probably. not so good\" \"The smart board is useful Expert: People will still feel the need to write it quickly on a page and not download it and save it Tim: \"I'm going to finish my report. Hereby the meeting is finished. You declare\"",
+      "rouge": {
+        "rouge1": 0.2512,
+        "rouge2": 0.0583,
+        "rougeL": 0.1401
+      }
+    }
+  },
+  "chosen_method": "bart",
+  "summary": "\"We just want to build a more adult version of this. We figured starting with basic colors like white or metallic Designer: The remote control is designed for people with age below 40. Marketing expert: It will be primarily appealing The remote control is made of soft material. It has speech recognition. The remote control has built-in games. Perrantos. Perrantos: We have to calculate the production cost. If it's under 12.5 We can make it single curved or uncurved. Can we just skip it? Because you have to shake it \"The idea is great, but the work probably. probably. not so good\" \"The smart board is useful Expert: People will still feel the need to write it quickly on a page and not download it and save it Tim: \"I'm going to finish my report. Hereby the meeting is finished. You declare\"",
+  "key_points": [
+    "But when all our people go in the shop and see an orange remote control it would be less appealing than a white one.",
+    "So maybe it's an idea to put that as an extra.",
+    "Okay, it's my time now.",
+    "I think that's what it's about.",
+    "It's just with one button.",
+    "Yeah, but it's one thing."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "meeting_id": "TS3003c",
+  "stage": "stage4_summaries",
+  "source": "shared/stage2_diarization/TS3003c.json",
+  "methods": {
+    "textrank": {
+      "summary": "that's what I want to do in our design. I don't think that older people like good point but it's a research about a bit a large LCD display or just a small one we want to use yeah I think that's a very good option because then you can advertise as well with the give your grandfather a new case for his remote control or whatever because that's a it's something extras it's something other remotes don't I suggest the single curve because maybe the curve is pretty good to put the screen in So that elderly people can use the remote control and at the same time look easily at the screen because it's a bit",
+      "rouge": {
+        "rouge1": 0.2356,
+        "rouge2": 0.0211,
+        "rougeL": 0.1414
+      }
+    },
+    "bart": {
+      "summary": "The meeting will focus on the conceptual specification of components and conceptual design. The research indicated that the fancy design was by far the most important factor. Older people prefer dark colors, they like recognizable shapes and familiar material. So only buttons for sound for on-off shifting up and down shifting down. We need some new attractive functions which attract people for using it. So it's like speech recognition and a special button for selecting subtitles. Overall user friendly so using large \"We can use a basic battery or as an optional thing a kinetic energy like in a watch which you just shake and it produces energy\" \"I think our docking station could be one of the marketing issues with which we could get great popularity for",
+      "rouge": {
+        "rouge1": 0.3377,
+        "rouge2": 0.0836,
+        "rougeL": 0.1818
+      }
+    }
+  },
+  "chosen_method": "bart",
+  "summary": "The meeting will focus on the conceptual specification of components and conceptual design. The research indicated that the fancy design was by far the most important factor. Older people prefer dark colors, they like recognizable shapes and familiar material. So only buttons for sound for on-off shifting up and down shifting down. We need some new attractive functions which attract people for using it. So it's like speech recognition and a special button for selecting subtitles. Overall user friendly so using large \"We can use a basic battery or as an optional thing a kinetic energy like in a watch which you just shake and it produces energy\" \"I think our docking station could be one of the marketing issues with which we could get great popularity for",
+  "key_points": [
+    "that's what I want to do in our design.",
+    "I don't think that older people like good point but it's a research about a bit a large LCD display or just a small one we want to use yeah I think that's a very good option because then you can advertise as well with the give your grandfather a new case for his remote control or whatever because that's a it's something extras it's something other remotes don't I suggest the single curve because maybe the curve is pretty good to put the screen in So that elderly people can use the remote control and at the same time look easily at the screen because it's a bit"
+  ]
+}

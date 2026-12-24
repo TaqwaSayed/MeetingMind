@@ -1,0 +1,28 @@
+{
+  "meeting_id": "ES2014a",
+  "stage": "stage4_summaries",
+  "source": "shared/stage2_diarization/ES2014a.json",
+  "methods": {
+    "textrank": {
+      "summary": "like the jungle blue cow I'm gonna go for the dog I'm gonna draw one badly as well it's like it's going to be a duck because there's my dog I like dogs because they're very loyal and they're always is useless as well anyway and one of the best things about fish is that they don't really take too much looking after because with most of the animals if you're going to win holiday or whatever you've got to well better instructions yeah i mean we've done some research about sort of you know what the cutting edge sort of handheld devices are and a lot of them sort of use you know they're like they're like mini laptops",
+      "rouge": {
+        "rouge1": 0.1847,
+        "rouge2": 0.0321,
+        "rougeL": 0.1019
+      }
+    },
+    "bart": {
+      "summary": "The project team is to basically to come up with a new remote control device. Each of these phases will basically be handing over to yourselves the designers of this this device and having meetings. And you'll be doing various designs throughout the day to meet this end. Everyone's to supposedly draw their favorite animal over on the whiteboard over there I guess this is make sure the white board works.",
+      "rouge": {
+        "rouge1": 0.2598,
+        "rouge2": 0.0397,
+        "rougeL": 0.1575
+      }
+    }
+  },
+  "chosen_method": "bart",
+  "summary": "The project team is to basically to come up with a new remote control device. Each of these phases will basically be handing over to yourselves the designers of this this device and having meetings. And you'll be doing various designs throughout the day to meet this end. Everyone's to supposedly draw their favorite animal over on the whiteboard over there I guess this is make sure the white board works.",
+  "key_points": [
+    "like the jungle blue cow I'm gonna go for the dog I'm gonna draw one badly as well it's like it's going to be a duck because there's my dog I like dogs because they're very loyal and they're always is useless as well anyway and one of the best things about fish is that they don't really take too much looking after because with most of the animals if you're going to win holiday or whatever you've got to well better instructions yeah i mean we've done some research about sort of you know what the cutting edge sort of handheld devices are and a lot of them sort of use you know they're like they're like mini laptops"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "meeting_id": "TS3003d",
+  "stage": "stage4_summaries",
+  "source": "shared/stage2_diarization/TS3003d.json",
+  "methods": {
+    "textrank": {
+      "summary": "So yeah, but I think because we have the advanced chip You can just count this as one button, but no, but I think I think this really is for buttons anyhow. Yes Yeah Maybe it is but then it seems to me that it's impossible to get the 12 and a half euros Also the LC display and that's I think it's because I think it's too expensive for the display Yeah, that's a good one So I'm afraid we have to move on And it's it's less Frightening I think if they see this design and think oh, they're only five buttons I think it's Think it's better Still I think it's I think too fancy",
+      "rouge": {
+        "rouge1": 0.1608,
+        "rouge2": 0.0105,
+        "rougeL": 0.0839
+      }
+    },
+    "bart": {
+      "summary": "Tata is working on a new remote control system. The remote has a number of buttons, including a mute button \"We're going to have Pretty hard time producing this for 12 and a half euros If we see I don't Polish player says it's impossible to get the 12 and a half euros for the remote control. The company is You just push the data text button go to page eight eight eight. And the text disappears, but the subtitles stay \"I have to do a lot of convincing them think the most but they know the scroll buttons from old I think it's Think it's better. Still I think too fancy SPEAKER_00: Too too Yeah, that's better So it's Okay Any more ideas or questions about the project or about the product? I",
+      "rouge": {
+        "rouge1": 0.2363,
+        "rouge2": 0.0275,
+        "rougeL": 0.1233
+      }
+    }
+  },
+  "chosen_method": "bart",
+  "summary": "Tata is working on a new remote control system. The remote has a number of buttons, including a mute button \"We're going to have Pretty hard time producing this for 12 and a half euros If we see I don't Polish player says it's impossible to get the 12 and a half euros for the remote control. The company is You just push the data text button go to page eight eight eight. And the text disappears, but the subtitles stay \"I have to do a lot of convincing them think the most but they know the scroll buttons from old I think it's Think it's better. Still I think too fancy SPEAKER_00: Too too Yeah, that's better So it's Okay Any more ideas or questions about the project or about the product? I",
+  "key_points": [
+    "So yeah, but I think because we have the advanced chip You can just count this as one button, but no, but I think I think this really is for buttons anyhow.",
+    "Yes Yeah Maybe it is but then it seems to me that it's impossible to get the 12 and a half euros Also the LC display and that's I think it's because I think it's too expensive for the display Yeah, that's a good one So I'm afraid we have to move on And it's it's less Frightening I think if they see this design and think oh, they're only five buttons I think it's Think it's better Still I think it's I think too fancy"
+  ]
+}

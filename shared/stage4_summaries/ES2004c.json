@@ -1,0 +1,29 @@
+{
+  "meeting_id": "ES2004c",
+  "stage": "stage4_summaries",
+  "source": "shared/stage2_diarization/ES2004c.json",
+  "methods": {
+    "textrank": {
+      "summary": "Yeah, I presume you wouldn't have to wind it for very long but I don't think it's really necessary when you think of the next two options like the solar charging because most people have the light on in the No, I don't think the... It's not something that's come up in any of our focus groups and market research it's not a thing that people are looking for but it's something to put on the side to think about well it's remote control you were sitting watching TV are you going to want to sort of open it I know what you mean I think we're going for the LCD on that one on the on the top one",
+      "rouge": {
+        "rouge1": 0.2412,
+        "rouge2": 0.0253,
+        "rougeL": 0.1307
+      }
+    },
+    "bart": {
+      "summary": "There's actually no rechargeable option available for TV remotes. The kinetic battery, which is like you get it I mean could people put standard batteries in but they could leave it in the sunlight for solar charging? Well, the Can we, what kind of size does it come in varying sizes or is it just one size and we would have we were planning to do some sort of touch screen now what I was saying before about instead of having you could have and they kind of respond to the turn of your body is it possible that when we open our flip top shell it kinetic that means that there's no function for the port that it sits in the pressing button then having so we",
+      "rouge": {
+        "rouge1": 0.2613,
+        "rouge2": 0.0101,
+        "rougeL": 0.1106
+      }
+    }
+  },
+  "chosen_method": "textrank",
+  "summary": "Yeah, I presume you wouldn't have to wind it for very long but I don't think it's really necessary when you think of the next two options like the solar charging because most people have the light on in the No, I don't think the... It's not something that's come up in any of our focus groups and market research it's not a thing that people are looking for but it's something to put on the side to think about well it's remote control you were sitting watching TV are you going to want to sort of open it I know what you mean I think we're going for the LCD on that one on the on the top one",
+  "key_points": [
+    "Yeah, I presume you wouldn't have to wind it for very long but I don't think it's really necessary when you think of the next two options like the solar charging because most people have the light on in the No, I don't think the...",
+    "It's not something that's come up in any of our focus groups and market research it's not a thing that people are looking for but it's something to put on the side to think about well it's remote control you were sitting watching TV are you going to want to sort of open it I know what you mean I think we're going for the LCD on that one on the on the top one"
+  ]
+}

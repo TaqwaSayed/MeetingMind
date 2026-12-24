@@ -1,0 +1,30 @@
+{
+  "meeting_id": "ES2014c",
+  "stage": "stage4_summaries",
+  "source": "shared/stage2_diarization/ES2014c.json",
+  "methods": {
+    "textrank": {
+      "summary": "I think that's maybe as far as that one could go. Alright, so we're just going to have the rubber buttons, is that right? it's like you're going to have rubber cases as well as buttons yeah, we'll slide there we're going to go for a simple circuit board just to keep the cost down I think we can by not having anything too complicated so it's not really spongy feel buttons it's just rubber buttons and the standby button is going to be different yeah and then we're going to are you going to work on keeping the buttons like quite simple just like the just working out what we're going to do for the next time",
+      "rouge": {
+        "rouge1": 0.2048,
+        "rouge2": 0.0394,
+        "rougeL": 0.122
+      }
+    },
+    "bart": {
+      "summary": "Design meeting begins with a quick summary of the last meeting. The company has made its decisions about the device itself. I thought possibly for power we could use kinetic, which is the idea of the watches. You move the remote around There was a specialist type of remote that we could think about. There was Children's Remote where they just had a No, they might see this pointing down and think right, that's going to turn the volume down whereas the actual Fashion trends are that people want things with a fruit and vegetables theme but the feel of the material should be sp yeah SPEAKER_03: and the rubber button and we don't really know much about the collas",
+      "rouge": {
+        "rouge1": 0.2505,
+        "rouge2": 0.0662,
+        "rougeL": 0.1495
+      }
+    }
+  },
+  "chosen_method": "bart",
+  "summary": "Design meeting begins with a quick summary of the last meeting. The company has made its decisions about the device itself. I thought possibly for power we could use kinetic, which is the idea of the watches. You move the remote around There was a specialist type of remote that we could think about. There was Children's Remote where they just had a No, they might see this pointing down and think right, that's going to turn the volume down whereas the actual Fashion trends are that people want things with a fruit and vegetables theme but the feel of the material should be sp yeah SPEAKER_03: and the rubber button and we don't really know much about the collas",
+  "key_points": [
+    "I think that's maybe as far as that one could go.",
+    "Alright, so we're just going to have the rubber buttons, is that right?",
+    "it's like you're going to have rubber cases as well as buttons yeah, we'll slide there we're going to go for a simple circuit board just to keep the cost down I think we can by not having anything too complicated so it's not really spongy feel buttons it's just rubber buttons and the standby button is going to be different yeah and then we're going to are you going to work on keeping the buttons like quite simple just like the just working out what we're going to do for the next time"
+  ]
+}
