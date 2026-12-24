@@ -60,8 +60,10 @@ Set `TRANSCRIPT_DIR` and `SUMMARY_DIR` at the top, then run the cells in order.
 
 | Method | ROUGE-1 | ROUGE-2 | ROUGE-L |
 |---|---|---|---|
-| TextRank | fill in | fill in | fill in |
-| BART | fill in | fill in | fill in |
+| TextRank (extractive) | 0.2098 | 0.0289 | 0.1126 |
+| BART (abstractive) | 0.2513 | 0.0410 | 0.1323 |
+
+Mean over the 20 meetings. BART wins ROUGE-1 on 17 of 20, ROUGE-2 on 14 and ROUGE-L on 15.
 
 ## Limitations
 
