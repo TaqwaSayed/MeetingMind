@@ -1,0 +1,32 @@
+{
+  "meeting_id": "TS3007d",
+  "stage": "stage5_decisions",
+  "source": "shared/stage3_cleaned/TS3007d.json",
+  "decisions": [
+    {
+      "id": "D001",
+      "type": "explicit",
+      "decision": "We decided to use a single touch screen.",
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 204.93,
+        "end": 207.93,
+        "text": "We decided to use a single touch screen.",
+        "context": "Take it away. This was our first concept. We decided to use a single touch screen. So we worked out these concepts, how to hold it, where to put the buttons and stuff. And well, we began with the form of shape, but it's easy to hold in one hand, left or right-handed."
+      }
+    },
+    {
+      "id": "D002",
+      "type": "explicit",
+      "decision": "Because we decided not to make two fresh colors.",
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 954.86,
+        "end": 957.68,
+        "text": "Because we decided not to make two fresh colors.",
+        "context": "The remote control has fresh fruity colors. I would call it choose two. Because we decided not to make two fresh colors. Not too fresh. The remote control is made of soft material."
+      }
+    }
+  ],
+  "review_candidates": []
+}

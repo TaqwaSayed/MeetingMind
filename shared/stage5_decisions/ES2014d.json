@@ -1,0 +1,56 @@
+{
+  "meeting_id": "ES2014d",
+  "stage": "stage5_decisions",
+  "source": "shared/stage3_cleaned/ES2014d.json",
+  "decisions": [
+    {
+      "id": "D001",
+      "type": "commitment",
+      "decision": "We'll just choose simple shapes for all of them.",
+      "evidence": {
+        "speaker_id": "SPEAKER_02",
+        "start": 139.1,
+        "end": 141.44,
+        "text": "We'll just choose simple shapes for all of them.",
+        "context": "Which we'll buy now. Yeah. We'll just choose simple shapes for all of them. The important ones are the volume ones, we'll move them a bit bigger. The mute could possibly be a bit smaller."
+      }
+    },
+    {
+      "id": "D002",
+      "type": "commitment",
+      "decision": "So, and I mean effectively we've got 16 buttons that we're going to have on there.",
+      "evidence": {
+        "speaker_id": "SPEAKER_00",
+        "start": 463.18,
+        "end": 468.18,
+        "text": "So, and I mean effectively we've got 16 buttons that we're going to have on there.",
+        "context": "We've got special material, rubber, wood, titanium, et cetera. So I was originally thinking what rubber wasn't special, but according to this maybe it is. So, and I mean effectively we've got 16 buttons that we're going to have on there. Yeah, I think we just do one thing. What?"
+      }
+    },
+    {
+      "id": "D003",
+      "type": "commitment",
+      "decision": "and originally we're going to make a simple product.",
+      "evidence": {
+        "speaker_id": "SPEAKER_00",
+        "start": 760.87,
+        "end": 763.73,
+        "text": "and originally we're going to make a simple product.",
+        "context": "Remember that was a minimum requirement. The other option, if we're planning on just going for something cheap and cheerful would be to make it... and originally we're going to make a simple product. Shall we evaluate the prototype as we've got it now first and then sort of make decisions about what needs to be changed after? Mm-hmm."
+      }
+    },
+    {
+      "id": "D004",
+      "type": "explicit",
+      "decision": "We decided that the blue ones were the standard colour.",
+      "evidence": {
+        "speaker_id": "SPEAKER_00",
+        "start": 1953.96,
+        "end": 1958.52,
+        "text": "We decided that the blue ones were the standard colour.",
+        "context": "You could put in another colour. Well, in this one, you've actually got three colours of buttons. We decided that the blue ones were the standard colour. So you were talking about that we're assuming that all the buttons on the second panel the hidden away panel would all be standard. Which may or may not be the case."
+      }
+    }
+  ],
+  "review_candidates": []
+}

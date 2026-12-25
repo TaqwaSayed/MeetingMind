@@ -1,0 +1,33 @@
+{
+  "meeting_id": "IS1009c",
+  "stage": "stage5_decisions",
+  "source": "shared/stage3_cleaned/IS1009c.json",
+  "decisions": [
+    {
+      "id": "D001",
+      "type": "commitment",
+      "decision": "We'll just go for push buttons.",
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 1371.15,
+        "end": 1372.15,
+        "text": "We'll just go for push buttons.",
+        "context": "Now nobody uses it because you need a sophisticated chip and all. So I think it's better we go for ordinary buttons. We'll just go for push buttons. For interest of cost. We don't have a lot of time left and we will still have to make a decision and the marketing expert has to present her."
+      }
+    }
+  ],
+  "review_candidates": [
+    {
+      "id": "R001",
+      "type": "review",
+      "decision": "I think we all agreed on that.",
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 1632.2,
+        "end": 1633.58,
+        "text": "I think we all agreed on that.",
+        "context": "I think battery. Battery. I think we all agreed on that. That's going to be most cost effective and the best thing. Okay."
+      }
+    }
+  ]
+}

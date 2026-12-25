@@ -1,0 +1,20 @@
+{
+  "meeting_id": "ES2014b",
+  "stage": "stage5_decisions",
+  "source": "shared/stage3_cleaned/ES2014b.json",
+  "decisions": [
+    {
+      "id": "D001",
+      "type": "commitment",
+      "decision": "these other functions as well so we're gonna have like two separate two separate lists",
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 2047.44,
+        "end": 2052.18,
+        "text": "these other functions as well so we're gonna have like two separate two separate lists",
+        "context": "that's a very good idea so you keep right we've got five minutes before we wind up those meetings so i've been told i don't know if you've got the same okay so so keep keep detailed functions hidden at the back as well because well my dad doesn't like but he can pretty much read a button so we're gonna have to have to work out what's going to be on these other functions as well so we're gonna have like two separate two separate lists yeah your detail functions hidden at back can bring out where needed the detailed ones will be sort of right this that's right so we're just so you've got which ones are going to be on the front which ones are going to be on the back we have to decide yes so so on the so on front we've got the numbers numbers if"
+      }
+    }
+  ],
+  "review_candidates": []
+}

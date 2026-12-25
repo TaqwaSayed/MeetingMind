@@ -1,0 +1,44 @@
+{
+  "meeting_id": "IS1009d",
+  "stage": "stage5_decisions",
+  "source": "shared/stage3_cleaned/IS1009d.json",
+  "decisions": [
+    {
+      "id": "D001",
+      "type": "explicit",
+      "decision": "Now we decided upon including certain features on our remote.",
+      "evidence": {
+        "speaker_id": "SPEAKER_03",
+        "start": 448.95,
+        "end": 454.85,
+        "text": "Now we decided upon including certain features on our remote.",
+        "context": "And then for the lead, for the light emitting diode it is a fluorescent green and it is a bulb like an ordinary infrared. And the buttons part will be explained by Fansina. Now we decided upon including certain features on our remote. Now these features includes the signal emitting signal, it's the lead or LED, the infrared. Now we have included the switch on and off button."
+      }
+    },
+    {
+      "id": "D002",
+      "type": "commitment",
+      "decision": "Rubber, because we're going to have the soft buttons.",
+      "evidence": {
+        "speaker_id": "SPEAKER_00",
+        "start": 979.76,
+        "end": 981.48,
+        "text": "Rubber, because we're going to have the soft buttons.",
+        "context": "Plastic, we said, right? Wood rubber? Rubber, because we're going to have the soft buttons. But, yes, but... I think that is..."
+      }
+    },
+    {
+      "id": "D003",
+      "type": "commitment",
+      "decision": "We'll have the soft buttons.",
+      "evidence": {
+        "speaker_id": "SPEAKER_00",
+        "start": 1219.31,
+        "end": 1220.59,
+        "text": "We'll have the soft buttons.",
+        "context": "The color is bright and warm, which is what we wanted. We wanted the feel to be as soft as possible. We'll have the soft buttons. And the way this is shaped, even though it's going to be hard plastic, it feels good in your hands. So that's nice."
+      }
+    }
+  ],
+  "review_candidates": []
+}

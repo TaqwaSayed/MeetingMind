@@ -1,0 +1,20 @@
+{
+  "meeting_id": "TS3003b",
+  "stage": "stage5_decisions",
+  "source": "shared/stage3_cleaned/TS3003b.json",
+  "decisions": [],
+  "review_candidates": [
+    {
+      "id": "R001",
+      "type": "review",
+      "decision": "I simply think that the new products we're going to make specifically designed for younger people so maybe we can focus ourselves on the elderly people and I think we have to see what requirements we need for those remote controls because what you told is the channel selection is important volume selection, power and tailor text.",
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 1387.0,
+        "end": 1427.01,
+        "text": "I simply think that the new products we're going to make specifically designed for younger people so maybe we can focus ourselves on the elderly people and I think we have to see what requirements we need for those remote controls because what you told is the channel selection is important volume selection, power and tailor text.",
+        "context": "We don't have to focus on the design then but on functionality. We just change our focus on the project and I think we can sell this. I simply think that the new products we're going to make specifically designed for younger people so maybe we can focus ourselves on the elderly people and I think we have to see what requirements we need for those remote controls because what you told is the channel selection is important volume selection, power and tailor text. Yes. Okay."
+      }
+    }
+  ]
+}

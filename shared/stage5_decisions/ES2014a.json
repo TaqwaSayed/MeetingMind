@@ -1,0 +1,20 @@
+{
+  "meeting_id": "ES2014a",
+  "stage": "stage5_decisions",
+  "source": "shared/stage3_cleaned/ES2014a.json",
+  "decisions": [],
+  "review_candidates": [
+    {
+      "id": "R001",
+      "type": "review",
+      "decision": "the course of our day we might make decisions based on information or meetings that would change okay where we're going but at this point in time I think you're right that So we'll make it just a tv okay so we'll depart we will stay here and and break off and I'll do minutes and we'll see you in half an hour okay okay right",
+      "evidence": {
+        "speaker_id": "SPEAKER_00",
+        "start": 1116.76,
+        "end": 1146.7,
+        "text": "the course of our day we might make decisions based on information or meetings that would change okay where we're going but at this point in time I think you're right that So we'll make it just a tv okay so we'll depart we will stay here and and break off and I'll do minutes and we'll see you in half an hour okay okay right",
+        "context": "clear on what we're designing the remote for is this a multi-functional one or do we decide that ourselves so that we'll work on it I think you just said at the start there's a television remote television remote control unless we get told otherwise that's true because during during the course of our day we might make decisions based on information or meetings that would change okay where we're going but at this point in time I think you're right that So we'll make it just a tv okay so we'll depart we will stay here and and break off and I'll do minutes and we'll see you in half an hour okay okay right"
+      }
+    }
+  ]
+}

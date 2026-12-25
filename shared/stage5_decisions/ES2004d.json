@@ -1,0 +1,56 @@
+{
+  "meeting_id": "ES2004d",
+  "stage": "stage5_decisions",
+  "source": "shared/stage3_cleaned/ES2004d.json",
+  "decisions": [
+    {
+      "id": "D001",
+      "type": "explicit",
+      "decision": "We decided to use a kinetic charger, standard chip, because it can come in various different sizes.",
+      "evidence": {
+        "speaker_id": "SPEAKER_00",
+        "start": 36.12,
+        "end": 44.7,
+        "text": "We decided to use a kinetic charger, standard chip, because it can come in various different sizes.",
+        "context": "We decided to use a kinetic charger, standard chip, because it can come in various different sizes. It wasn't going to be a problem factor. We wanted a standby function, the case materials could be soft, rubbery, changeable, buttons with a combination of LCD and rubber, according to the design, bright funky designs, 5x3, keeping with the hip kind of feel, and to try and incorporate voice recognition software into our design until we can find out more about the cost of things like that."
+      }
+    },
+    {
+      "id": "D002",
+      "type": "commitment",
+      "decision": "And the rubber buttons that we'll use will be anti-RSI.",
+      "evidence": {
+        "speaker_id": "SPEAKER_00",
+        "start": 76.82,
+        "end": 80.92,
+        "text": "And the rubber buttons that we'll use will be anti-RSI.",
+        "context": "It wasn't going to be a problem factor. We wanted a standby function, the case materials could be soft, rubbery, changeable, buttons with a combination of LCD and rubber, according to the design, bright funky designs, 5x3, keeping with the hip kind of feel, and to try and incorporate voice recognition software into our design until we can find out more about the cost of things like that. And the rubber buttons that we'll use will be anti-RSI. Okay, prototype presentation."
+      }
+    },
+    {
+      "id": "D003",
+      "type": "explicit",
+      "decision": "We decided that the voice recognition system, they did actually say on the email that they were sort of coming in and they were fairly easy to get hold of.",
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 240.03,
+        "end": 249.93,
+        "text": "We decided that the voice recognition system, they did actually say on the email that they were sort of coming in and they were fairly easy to get hold of.",
+        "context": "And working on the inside, we've already decided on the kinetic batteries, which, actually thinking about it now, you could also probably attach to the flipping open and shut as well, so that you could probably get a bit... It's a bit in the top section rather than the bottom section, because it's in the top. We decided that the voice recognition system, they did actually say on the email that they were sort of coming in and they were fairly easy to get hold of. So we presumed that they'd also be quite cheap. So you'd have something like where you'd shout out, where is the remote, and it'll shout back, I'm here or something."
+      }
+    },
+    {
+      "id": "D004",
+      "type": "commitment",
+      "decision": "Well the type of button that we're going to use in the bottom half, the material.",
+      "evidence": {
+        "speaker_id": "SPEAKER_00",
+        "start": 871.37,
+        "end": 875.41,
+        "text": "Well the type of button that we're going to use in the bottom half, the material.",
+        "context": "We haven't really come up with anything that we felt could feasibly reduce that. We've talked about pointers, but the very use of a remote control, if you're someone who's zapping, who's sitting like that, we've found so many people did, how do you minimise that in such a small device? Well the type of button that we're going to use in the bottom half, the material. It's meant to be. It's meant to."
+      }
+    }
+  ],
+  "review_candidates": []
+}

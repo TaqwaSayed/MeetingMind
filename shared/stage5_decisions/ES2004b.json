@@ -1,0 +1,20 @@
+{
+  "meeting_id": "ES2004b",
+  "stage": "stage5_decisions",
+  "source": "shared/stage3_cleaned/ES2004b.json",
+  "decisions": [
+    {
+      "id": "D001",
+      "type": "explicit",
+      "decision": "We decided upon a universal control.",
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 92.69,
+        "end": 95.01,
+        "text": "We decided upon a universal control.",
+        "context": "No, that's okay, sorry. I'll go over what we decided on. We decided upon a universal control. One hand set for all TV viewers. That it was important that the product that's built a wide range of consumers."
+      }
+    }
+  ],
+  "review_candidates": []
+}

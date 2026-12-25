@@ -1,0 +1,20 @@
+{
+  "meeting_id": "IS1009b",
+  "stage": "stage5_decisions",
+  "source": "shared/stage3_cleaned/IS1009b.json",
+  "decisions": [],
+  "review_candidates": [
+    {
+      "id": "R001",
+      "type": "review",
+      "decision": "I'd like the suggestions to be really specific so that we'll have a list of things we can cross off not something like, you know, whole house control.",
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 311.74,
+        "end": 319.44,
+        "text": "I'd like the suggestions to be really specific so that we'll have a list of things we can cross off not something like, you know, whole house control.",
+        "context": "And it looks to me that within the budget that we're looking at the whole house idea really isn't going to be possible. So I'd like your suggestions to come back to the other slide where I was saying we could suggest anything. I'd like the suggestions to be really specific so that we'll have a list of things we can cross off not something like, you know, whole house control. Well, and then I found on the internet from my research that some extended electronic entertainment control should be possible. At the budget that we're looking at and at the price point we're looking at, we should be able to make it work the TV, the VCR, the stereo set, maybe something else cute like a coffee pot or one other appliance or maybe a lamp."
+      }
+    }
+  ]
+}

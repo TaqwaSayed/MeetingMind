@@ -1,0 +1,57 @@
+{
+  "meeting_id": "TS3007c",
+  "stage": "stage5_decisions",
+  "source": "shared/stage3_cleaned/TS3007c.json",
+  "decisions": [
+    {
+      "id": "D001",
+      "type": "explicit",
+      "decision": "I The concepts on we where we must reach a decision on Are from our of two sorts component concepts and user interface concepts the first one is really about the total package with Well, we have decided to do with a touchscreen, but mr.",
+      "evidence": {
+        "speaker_id": "SPEAKER_02",
+        "start": 93.06,
+        "end": 118.78,
+        "text": "I The concepts on we where we must reach a decision on Are from our of two sorts component concepts and user interface concepts the first one is really about the total package with Well, we have decided to do with a touchscreen, but mr.",
+        "context": "Also this time there will be three presentations and we must reach a decision on the remote control concepts. And at the end I when I finish it off I have some info from a master class. I The concepts on we where we must reach a decision on Are from our of two sorts component concepts and user interface concepts the first one is really about the total package with Well, we have decided to do with a touchscreen, but mr. Be a case around it. So it won't be as breakable How about the energy?"
+      }
+    },
+    {
+      "id": "D002",
+      "type": "explicit",
+      "decision": "So We decided to take Yeah, the people below 40.",
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 943.29,
+        "end": 948.65,
+        "text": "So We decided to take Yeah, the people below 40.",
+        "context": "Oh, you could no Okay, but just just a wooden case look Yeah, like you have those fake fake panels on the floor that that isn't wood anyway, okay But that's our secondary audience. So We decided to take Yeah, the people below 40. Yeah did this doesn't apply Okay, the third there are some overall thoughts about new remote controls. They have to look fancy They should be technological in innovative that means Have to be fancy things in And easy to use but that's common My personal preferences We have to aim at our ma at our main audience and Therefore use fresh colors."
+      }
+    }
+  ],
+  "review_candidates": [
+    {
+      "id": "R001",
+      "type": "review",
+      "decision": "Well, I think we're going to sell tell ten millions of them so I bet a big company in Korea or Taiwan like Samson Ingevers a big discount on the chips.",
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 581.79,
+        "end": 596.55,
+        "text": "Well, I think we're going to sell tell ten millions of them so I bet a big company in Korea or Taiwan like Samson Ingevers a big discount on the chips.",
+        "context": "So that's something we have to keep in mind if it isn't manageable budget wise we'd have to go over to This is too simple buttons. Well, I think we're going to sell tell ten millions of them so I bet a big company in Korea or Taiwan like Samson Ingevers a big discount on the chips. Yeah, probably usually chips Aren't more expensive than one dollar. Yeah, probably but so"
+      }
+    },
+    {
+      "id": "R002",
+      "type": "review",
+      "decision": "Okay, so I think we have decided on the things that From Janus the energy the combination between battery and kinetic the case will be double curves and rubber in Fleshy fruity color With cover is removable the buttons will be touch screen But there may not be too many buttons and in the menu structure There must not to be Five minutes to go to too many levels and it must be easy to use Parental control will be incorporated, but it must be not too complex and the games are in it.",
+      "evidence": {
+        "speaker_id": "SPEAKER_02",
+        "start": 2038.88,
+        "end": 2084.48,
+        "text": "Okay, so I think we have decided on the things that From Janus the energy the combination between battery and kinetic the case will be double curves and rubber in Fleshy fruity color With cover is removable the buttons will be touch screen But there may not be too many buttons and in the menu structure There must not to be Five minutes to go to too many levels and it must be easy to use Parental control will be incorporated, but it must be not too complex and the games are in it.",
+        "context": "Yeah, sure I'm not sure what marketing thinks about it, but I Have to consult my legal Okay, so I think we have decided on the things that From Janus the energy the combination between battery and kinetic the case will be double curves and rubber in Fleshy fruity color With cover is removable the buttons will be touch screen But there may not be too many buttons and in the menu structure There must not to be Five minutes to go to too many levels and it must be easy to use Parental control will be incorporated, but it must be not too complex and the games are in it. So I Think we have Okay Little more."
+      }
+    }
+  ]
+}

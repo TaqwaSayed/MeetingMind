@@ -1,0 +1,105 @@
+{
+  "meeting_id": "ES2004c",
+  "stage": "stage5_decisions",
+  "source": "shared/stage3_cleaned/ES2004c.json",
+  "decisions": [
+    {
+      "id": "D001",
+      "type": "explicit",
+      "decision": "We have decided on leaving out the voice recognition.",
+      "evidence": {
+        "speaker_id": "SPEAKER_00",
+        "start": 144.4,
+        "end": 150.44,
+        "text": "We have decided on leaving out the voice recognition.",
+        "context": "The minutes from last time, we had a couple of changes in our plans in that we couldn't use teletext. It wasn't going to be a control for everything, and that we had to incorporate the image of the company into it somehow. We have decided on leaving out the voice recognition. We've decided on there being a flip design and a different shape from what's normal. We were thinking a shell, but something along those lines, just a different shape from what's normal."
+      }
+    },
+    {
+      "id": "D002",
+      "type": "explicit",
+      "decision": "So we decided on our market.",
+      "evidence": {
+        "speaker_id": "SPEAKER_02",
+        "start": 219.74,
+        "end": 221.72,
+        "text": "So we decided on our market.",
+        "context": "Just connect up. Okay. So we decided on our market. And so this feedback from the marketing department is really about trend watching. The methods we used to decide on current trends and so on, market trends, were that we did our usual market research study with our hundreds of subjects."
+      }
+    },
+    {
+      "id": "D003",
+      "type": "explicit",
+      "decision": "We decided on the most important aspect required in an remote control device, and we'll come to that later.",
+      "evidence": {
+        "speaker_id": "SPEAKER_02",
+        "start": 250.94,
+        "end": 256.44,
+        "text": "We decided on the most important aspect required in an remote control device, and we'll come to that later.",
+        "context": "The methods we used to decide on current trends and so on, market trends, were that we did our usual market research study with our hundreds of subjects. And the general feedback from them is that the most, I'm sorry, I'm slightly tongue tied after lunch, sorry. We decided on the most important aspect required in an remote control device, and we'll come to that later. So that was one of the first things we did. Also with our company being forerunners in putting fashion into technology, we also looked at a fashion update using our consultants on fashion and design in Paris and Milan."
+      }
+    },
+    {
+      "id": "D004",
+      "type": "commitment",
+      "decision": "on the bottom we're going to have the rubber rubber ones the anti RSI ones okay",
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 1947.77,
+        "end": 1956.87,
+        "text": "on the bottom we're going to have the rubber rubber ones the anti RSI ones okay",
+        "context": "I think we're going for the LCD on that one on the on the top one on the top one okay you've got the touch okay on the bottom we're going to have the rubber rubber ones the anti RSI ones okay sorry could you repeat that last part okay on LCD screen the flip screen the top one is going to be the LCD and the bottom one is going to be the rubberised okay"
+      }
+    },
+    {
+      "id": "D005",
+      "type": "explicit",
+      "decision": "so we decided on a rubber casing for the plastic shell a variety of designs and it is just although it's rubberised and spongy apart from that we're just going to go for vegetable and fruit colours we're not going to try and make it actually a vegetable or fruit design or anything else on the shell",
+      "evidence": {
+        "speaker_id": "SPEAKER_02",
+        "start": 1989.03,
+        "end": 2006.65,
+        "text": "so we decided on a rubber casing for the plastic shell a variety of designs and it is just although it's rubberised and spongy apart from that we're just going to go for vegetable and fruit colours we're not going to try and make it actually a vegetable or fruit design or anything else on the shell",
+        "context": "yeah for the inside for the inside end rubber as a padding or for the grip something like to add to the design so we decided on a rubber casing for the plastic shell a variety of designs and it is just although it's rubberised and spongy apart from that we're just going to go for vegetable and fruit colours we're not going to try and make it actually a vegetable or fruit design or anything else on the shell no I think we don't want to be tacky if we've got a different shape anyway the fact the material that we would be using would be cheap we could make it red we could make it um psychedelic we could make it black and white zebra stripes but that's not really what we're focusing on the feel yes so we could just pick anything is that going to be this image I've got in my head of something kind of shaped like that maybe about that size made of plastic fits into the palm of the hand rubberised cover that's spongy is that really going to fit fancy look and feel which was the major thing that people wanted market research"
+      }
+    }
+  ],
+  "review_candidates": [
+    {
+      "id": "R001",
+      "type": "review",
+      "decision": "I'd like to share something which I did here first thing is basically on design we just took the input from the previous meeting especially from the marketing and industrial design to check on the customer needs and feasibility second is we checked into competitors the picture here shows what are the standard models offered by competitors here so you generally see there's not much of variety and like marketing team said people need trendy, they're bored of black and white so you generally see rectangular shape very monotonous kind of designs here and second thing is there's too much of confusion here no particular remote is standard like some people have here, you see this this is on I found that the only common feature is the channel control and the volume control rest other buttons they are in a very disorganized and they are not consistent with other models and second as already discussed with William we are going to have maybe a GUI interface in the middle of the flip top and graphic user interface basically which is what we do in computer have icons or touch pad or whatever",
+      "evidence": {
+        "speaker_id": "SPEAKER_03",
+        "start": 1487.54,
+        "end": 1563.71,
+        "text": "I'd like to share something which I did here first thing is basically on design we just took the input from the previous meeting especially from the marketing and industrial design to check on the customer needs and feasibility second is we checked into competitors the picture here shows what are the standard models offered by competitors here so you generally see there's not much of variety and like marketing team said people need trendy, they're bored of black and white so you generally see rectangular shape very monotonous kind of designs here and second thing is there's too much of confusion here no particular remote is standard like some people have here, you see this this is on I found that the only common feature is the channel control and the volume control rest other buttons they are in a very disorganized and they are not consistent with other models and second as already discussed with William we are going to have maybe a GUI interface in the middle of the flip top and graphic user interface basically which is what we do in computer have icons or touch pad or whatever",
+        "context": "I mean you can, you could do it you could have a because if you just put the full charge through an LCD display or completely blank it out but I don't know if you can get any mirror effect on it I think we'll forget about the mirror that was just a very quick passing thought I'd like to share something which I did here first thing is basically on design we just took the input from the previous meeting especially from the marketing and industrial design to check on the customer needs and feasibility second is we checked into competitors the picture here shows what are the standard models offered by competitors here so you generally see there's not much of variety and like marketing team said people need trendy, they're bored of black and white so you generally see rectangular shape very monotonous kind of designs here and second thing is there's too much of confusion here no particular remote is standard like some people have here, you see this this is on I found that the only common feature is the channel control and the volume control rest other buttons they are in a very disorganized and they are not consistent with other models and second as already discussed with William we are going to have maybe a GUI interface in the middle of the flip top and graphic user interface basically which is what we do in computer have icons or touch pad or whatever if you have buttons that appear on the screen and this LCD screen like you have an icon or something is a good example of GUI graphic user interface so basically a person need not point or click press any particular device he just has to click on that particular icon that's just simplified and on the top repetitive buttons which are like volume or channel changing could be on the pointing device that means user button so he need not use a pointer to keep changing the channel if a person is frequent circle so we are having a combination of both so on the simpler board on the top we have this rubber buttons to keep frequently changing the channels"
+      }
+    },
+    {
+      "id": "R002",
+      "type": "review",
+      "decision": "I think we're going for the LCD on that one on the on the top one",
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 1936.03,
+        "end": 1944.73,
+        "text": "I think we're going for the LCD on that one on the on the top one",
+        "context": "so it's a lot smaller okay got battery the inside components is pretty standardised across the board isn't it so there's not really a decision to be made there the buttons what did you give us as our the bareboard LCD I think we're going for the LCD on that one on the on the top one on the top one okay you've got the touch okay on the bottom we're going to have the rubber rubber ones the anti RSI ones okay"
+      }
+    },
+    {
+      "id": "R003",
+      "type": "review",
+      "decision": "so can I just recap Sarah for the decisions that we've made kinetic charging the watch type batteries lcd display on the top side of the flip top rubberized buttons on the bottom side we're going to use fruit and vegetable colors for the rubber cover the case itself is plastic that's how far we've got what else do we have to add to our decisions here fine",
+      "evidence": {
+        "speaker_id": "SPEAKER_02",
+        "start": 2156.93,
+        "end": 2180.67,
+        "text": "so can I just recap Sarah for the decisions that we've made kinetic charging the watch type batteries lcd display on the top side of the flip top rubberized buttons on the bottom side we're going to use fruit and vegetable colors for the rubber cover the case itself is plastic that's how far we've got what else do we have to add to our decisions here fine",
+        "context": "with these rubber these rubberized okay not the actual plastic outside case just the rubber okay we've got 5 minutes um oh that might have been up for a while so can I just recap Sarah for the decisions that we've made kinetic charging the watch type batteries lcd display on the top side of the flip top rubberized buttons on the bottom side we're going to use fruit and vegetable colors for the rubber cover the case itself is plastic that's how far we've got what else do we have to add to our decisions here fine we were talking of voice recognition also because that we have not addressed the issue of how to locate remote control if it's lost yeah it was just a cost issue with that but it's a good idea we just need to check on the cost maybe like"
+      }
+    }
+  ]
+}

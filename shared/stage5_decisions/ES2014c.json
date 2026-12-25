@@ -1,0 +1,81 @@
+{
+  "meeting_id": "ES2014c",
+  "stage": "stage5_decisions",
+  "source": "shared/stage3_cleaned/ES2014c.json",
+  "decisions": [
+    {
+      "id": "D001",
+      "type": "commitment",
+      "decision": "right, so we had the fact that we're going to have the logo, the company logo in its color scheme incorporated onto the device, the remote device.",
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 168.01,
+        "end": 177.77,
+        "text": "right, so we had the fact that we're going to have the logo, the company logo in its color scheme incorporated onto the device, the remote device.",
+        "context": "right, well, from the last meeting I was trying to send you the minutes, but it didn't work out too well, so maybe in sort of a quick summary of the last meeting I can quickly give you what we had. So, right, so we had the fact that we're going to have the logo, the company logo in its color scheme incorporated onto the device, the remote device. We had made our decisions about, made our decisions about the device itself that was going to be simple to make it nearly complete the project in time. We're going to have effectively two pages, the front page, which had the features that the customers most wanted, and then the backup features on the second page, so that it would meet the technical requirements, and the customers wouldn't have to look at them too often, only as and when required."
+      }
+    },
+    {
+      "id": "D002",
+      "type": "explicit",
+      "decision": "Yeah, we decided it didn't affect the circuit board, it just affected",
+      "evidence": {
+        "speaker_id": "SPEAKER_02",
+        "start": 858.15,
+        "end": 861.25,
+        "text": "Yeah, we decided it didn't affect the circuit board, it just affected",
+        "context": "I think it would be helpful to find it. But I don't think it would. Yeah, we decided it didn't affect the circuit board, it just affected just for the column. I had speech recognition requires advanced."
+      }
+    },
+    {
+      "id": "D003",
+      "type": "commitment",
+      "decision": "we're going for a single curve just to compromise",
+      "evidence": {
+        "speaker_id": "SPEAKER_00",
+        "start": 2066.72,
+        "end": 2069.22,
+        "text": "we're going for a single curve just to compromise",
+        "context": "but it is a kind of sleeker look if you've got curves in there so you want to go for curves, more curves we're meant to be we're meant to be finishing this meeting in about a minute or so we're going for a single curve just to compromise okay, curved or double curved so it's a single curve so did we decide on the kinetic power supply?"
+      }
+    }
+  ],
+  "review_candidates": [
+    {
+      "id": "R001",
+      "type": "review",
+      "decision": "Maybe we'll make a decision.",
+      "evidence": {
+        "speaker_id": "SPEAKER_03",
+        "start": 760.87,
+        "end": 763.01,
+        "text": "Maybe we'll make a decision.",
+        "context": "And so if there is one element that requires the more expensive one or, say, the regular one, or the more advanced, then that would have to be the same for all of them. I suppose we need to find out what circuit board that requires. Maybe we'll make a decision. But the way that I interpret that, it doesn't seem to send out a signal to the telly. It's, like, a power to just reply to your message."
+      }
+    },
+    {
+      "id": "R002",
+      "type": "review",
+      "decision": "I guess we're going for the biggest market and maybe not a bit.",
+      "evidence": {
+        "speaker_id": "SPEAKER_02",
+        "start": 1052.33,
+        "end": 1055.19,
+        "text": "I guess we're going for the biggest market and maybe not a bit.",
+        "context": "There was Children's Remote where they just had a very limited range of buttons in the world bright and colorful and you could program them so that they could only look at certain channels. But I don't know if that's really in our field. I guess we're going for the biggest market and maybe not a bit. Was it specified that we went for the biggest? Or to go for the international market rather than a local market but that wouldn't necessarily preclude."
+      }
+    },
+    {
+      "id": "R003",
+      "type": "review",
+      "decision": "I think we've decided that it's going to increase the cost and give a real benefit and it's going to decrease from the sleeplessness of it.",
+      "evidence": {
+        "speaker_id": "SPEAKER_00",
+        "start": 1184.33,
+        "end": 1192.11,
+        "text": "I think we've decided that it's going to increase the cost and give a real benefit and it's going to decrease from the sleeplessness of it.",
+        "context": "And you're talking about scroll buttons? Yeah, I think I think we've decided that it's going to increase the cost and give a real benefit and it's going to decrease from the sleeplessness of it. Alright, so we're just going to have the rubber buttons, is that right? And just to be aware that there are kind of specialist functions and specialist remote but we probably don't want to focus on those."
+      }
+    }
+  ]
+}
