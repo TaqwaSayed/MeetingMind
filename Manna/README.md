@@ -70,3 +70,5 @@ pytest Manna/tests -q
 ```
 
 Run from the repository root. The tests need `numpy`, `rouge-score` and `pytest` only; BART is not touched.
+
+single_file/ holds the same pipeline in one .py for reading and quick runs; the package is the version the pipeline uses.
