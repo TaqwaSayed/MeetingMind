@@ -1,10 +1,36 @@
 """MeetingMind viewer. Run from the repository root:  py -m streamlit run Dina/app.py"""
+import importlib.util
 import json
+import sys
+import tempfile
 from pathlib import Path
 
 import streamlit as st
 
-SHARED = Path(__file__).resolve().parent.parent / "shared"
+ROOT = Path(__file__).resolve().parent.parent
+SHARED = ROOT / "shared"
+sys.path.insert(0, str(ROOT / "Fatma" / "src"))
+
+
+def malak():
+    """Load Malak's script by path, whatever its file name is (preprocess.py or 'preprocess (1).py')."""
+    path = sorted((ROOT / "Malak").glob("preprocess*.py"))[0]
+    spec = importlib.util.spec_from_file_location("malak_preprocess", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def process(raw: bytes) -> tuple[dict, dict]:
+    """Run an uploaded transcript through Malak's cleaning, then Fatma's action items."""
+    from action_extractor import extract_action_items
+
+    with tempfile.TemporaryDirectory() as folder:
+        path = Path(folder) / "upload.json"
+        path.write_bytes(raw)
+        cleaned = malak().preprocess_meeting(path)
+    items, _ = extract_action_items(cleaned["segments"])
+    return cleaned, {"action_items": items}
 
 
 def load(stage: str, meeting_id: str) -> dict | None:
@@ -25,30 +51,38 @@ if not meetings:
     st.stop()
 
 meeting = st.sidebar.selectbox("Meeting", meetings)
+upload = st.sidebar.file_uploader("Or upload a transcript (JSON)", type="json")
+uploaded = None
+if upload:
+    try:
+        uploaded = process(upload.getvalue())
+        st.sidebar.success("Showing the uploaded file. Remove it to go back to the list.")
+    except (ValueError, KeyError, TypeError, AttributeError):
+        st.sidebar.error("This file is not a transcript. It needs a 'segments' list with start, end and text.")
 tabs = st.tabs(["Transcript", "Summary", "Decisions", "Action items"])
 
 with tabs[0]:
-    data = load("stage3_cleaned", meeting)
+    data = uploaded[0] if uploaded else load("stage3_cleaned", meeting)
     search = st.text_input("Search the transcript")
     rows = [
-        {"Time": clock(s["start"]), "Speaker": s.get("speaker_id", ""), "Text": s.get("cleaned_text") or s["text"]}
+        {"Time": clock(s["start"]), "Speaker": s.get("speaker_id") or "", "Text": s.get("cleaned_text") or s["text"]}
         for s in data["segments"]
     ]
     rows = [r for r in rows if search.lower() in r["Text"].lower()]
     st.dataframe(rows, width="stretch", hide_index=True, height=500)
 
 with tabs[1]:
-    data = load("stage4_summaries", meeting)
+    data = None if uploaded else load("stage4_summaries", meeting)
     if data:
         st.write(data["summary"])
         st.subheader("Key points")
         for point in data.get("key_points", []):
             st.markdown(f"- {point}")
     else:
-        st.info("No summary for this meeting yet.")
+        st.info("No summary for this meeting. Summaries are not generated for uploaded files.")
 
 with tabs[2]:
-    data = load("stage5_decisions", meeting)
+    data = None if uploaded else load("stage5_decisions", meeting)
     if data is None:
         st.info("Decision extraction is not ready yet.")
     elif not data.get("decisions"):
@@ -57,7 +91,7 @@ with tabs[2]:
         st.dataframe(data["decisions"], width="stretch", hide_index=True)
 
 with tabs[3]:
-    data = load("stage6_action_items", meeting)
+    data = uploaded[1] if uploaded else load("stage6_action_items", meeting)
     if data is None:
         st.info("No action items file for this meeting yet.")
     elif not data["action_items"]:
