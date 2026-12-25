@@ -1,0 +1,80 @@
+{
+  "meeting_id": "TS3003a",
+  "stage": "stage4_action_items",
+  "source": "shared/stage3_cleaned/TS3003a.json",
+  "action_items": [
+    {
+      "id": "A001",
+      "type": "assignment",
+      "task": "The industrial designer is going to work on the working design, components design, and a bit of the look and feel design.",
+      "assignee": "Industrial Designer",
+      "assignee_type": "role",
+      "deadline": null,
+      "missing_fields": [
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 291.81,
+        "end": 299.87,
+        "timing": "words",
+        "text": "The industrial designer is going to work on the working design, components design, and a bit of the look and feel design."
+      }
+    },
+    {
+      "id": "A002",
+      "type": "assignment",
+      "task": "The user interface designer is going to do the technical function design,",
+      "assignee": "User Interface Designer",
+      "assignee_type": "role",
+      "deadline": null,
+      "missing_fields": [
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 301.43,
+        "end": 305.79,
+        "timing": "words",
+        "text": "The user interface designer is going to do the technical function design,"
+      }
+    },
+    {
+      "id": "A003",
+      "type": "commitment",
+      "task": "I will put the minutes from this meeting in our project folder.",
+      "assignee": "SPEAKER_01",
+      "assignee_type": "speaker",
+      "deadline": null,
+      "missing_fields": [
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 1395.92,
+        "end": 1400.16,
+        "timing": "words",
+        "text": "I will put the minutes from this meeting in our project folder."
+      }
+    },
+    {
+      "id": "A004",
+      "type": "commitment",
+      "task": "Then I'll put the minutes from this meeting in the project folder.",
+      "assignee": "SPEAKER_01",
+      "assignee_type": "speaker",
+      "deadline": null,
+      "missing_fields": [
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 1444.36,
+        "end": 1447.76,
+        "timing": "words",
+        "text": "Then I'll put the minutes from this meeting in the project folder."
+      }
+    }
+  ],
+  "review_candidates": []
+}

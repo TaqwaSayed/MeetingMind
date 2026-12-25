@@ -1,0 +1,62 @@
+{
+  "meeting_id": "TS3007a",
+  "stage": "stage4_action_items",
+  "source": "shared/stage3_cleaned/TS3007a.json",
+  "action_items": [
+    {
+      "id": "A001",
+      "type": "commitment",
+      "task": "I'm going to design a remote control animal.",
+      "assignee": "SPEAKER_02",
+      "assignee_type": "speaker",
+      "deadline": null,
+      "missing_fields": [
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_02",
+        "start": 864.25,
+        "end": 867.75,
+        "timing": "words",
+        "text": "I'm going to design a remote control animal."
+      }
+    },
+    {
+      "id": "A002",
+      "type": "assignment",
+      "task": "The industrial designer has to look at the working design.",
+      "assignee": "Industrial Designer",
+      "assignee_type": "role",
+      "deadline": null,
+      "missing_fields": [
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 1348.98,
+        "end": 1353.26,
+        "timing": "words",
+        "text": "The industrial designer has to look at the working design."
+      }
+    },
+    {
+      "id": "A003",
+      "type": "assignment",
+      "task": "The user interface designer has to look at the technical functions.",
+      "assignee": "User Interface Designer",
+      "assignee_type": "role",
+      "deadline": null,
+      "missing_fields": [
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 1355.7,
+        "end": 1359.74,
+        "timing": "words",
+        "text": "The user interface designer has to look at the technical functions."
+      }
+    }
+  ],
+  "review_candidates": []
+}

@@ -1,0 +1,26 @@
+{
+  "meeting_id": "ES2014d",
+  "stage": "stage4_action_items",
+  "source": "shared/stage3_cleaned/ES2014d.json",
+  "action_items": [],
+  "review_candidates": [
+    {
+      "id": "R001",
+      "type": "suggestion",
+      "task": "So I think I have to finish that page.",
+      "assignee": "SPEAKER_00",
+      "assignee_type": "speaker",
+      "deadline": null,
+      "missing_fields": [
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_00",
+        "start": 2367.33,
+        "end": 2371.67,
+        "timing": "words",
+        "text": "So I think I have to finish that page."
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "meeting_id": "ES2014c",
+  "stage": "stage4_action_items",
+  "source": "shared/stage3_cleaned/ES2014c.json",
+  "action_items": [],
+  "review_candidates": [
+    {
+      "id": "R001",
+      "type": "suggestion",
+      "task": "I suppose we need to find out what circuit board that requires.",
+      "assignee": "team",
+      "assignee_type": "team",
+      "deadline": null,
+      "missing_fields": [
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_03",
+        "start": 756.85,
+        "end": 760.33,
+        "timing": "words",
+        "text": "I suppose we need to find out what circuit board that requires."
+      }
+    }
+  ]
+}

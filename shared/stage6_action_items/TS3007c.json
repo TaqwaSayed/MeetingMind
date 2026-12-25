@@ -1,0 +1,26 @@
+{
+  "meeting_id": "TS3007c",
+  "stage": "stage4_action_items",
+  "source": "shared/stage3_cleaned/TS3007c.json",
+  "action_items": [
+    {
+      "id": "A001",
+      "type": "commitment",
+      "task": "At the end I will take notes Okay, and the minutes will be at the share folder",
+      "assignee": "SPEAKER_02",
+      "assignee_type": "speaker",
+      "deadline": null,
+      "missing_fields": [
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_02",
+        "start": 144.64,
+        "end": 150.84,
+        "timing": "words",
+        "text": "At the end I will take notes Okay, and the minutes will be at the share folder"
+      }
+    }
+  ],
+  "review_candidates": []
+}

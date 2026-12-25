@@ -1,0 +1,64 @@
+{
+  "meeting_id": "TS3007b",
+  "stage": "stage4_action_items",
+  "source": "shared/stage3_cleaned/TS3007b.json",
+  "action_items": [
+    {
+      "id": "A001",
+      "type": "request",
+      "task": "welcome back at the functional design meeting The plan is that each one of you so not me but only you will Present the things you worked on the last half hour.",
+      "assignee": null,
+      "assignee_type": null,
+      "deadline": null,
+      "missing_fields": [
+        "assignee",
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 44.57,
+        "end": 62.21,
+        "timing": "words",
+        "text": "welcome back at the functional design meeting The plan is that each one of you so not me but only you will Present the things you worked on the last half hour."
+      }
+    },
+    {
+      "id": "A002",
+      "type": "request",
+      "task": "Yeah, and that that is a bit of a tricky job Actually use one of those but they are they are kind of kind of troublesome But but the thing is when you start building something like this you have to build a receiver into the Into the remotes because in order for the remote to process something from the TV like To synchronize and you have to send and receive",
+      "assignee": null,
+      "assignee_type": null,
+      "deadline": null,
+      "missing_fields": [
+        "assignee",
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_00",
+        "start": 2023.33,
+        "end": 2046.59,
+        "timing": "words",
+        "text": "Yeah, and that that is a bit of a tricky job Actually use one of those but they are they are kind of kind of troublesome But but the thing is when you start building something like this you have to build a receiver into the Into the remotes because in order for the remote to process something from the TV like To synchronize and you have to send and receive"
+      }
+    },
+    {
+      "id": "A003",
+      "type": "commitment",
+      "task": "I will put my minutes I have updated them.",
+      "assignee": "SPEAKER_01",
+      "assignee_type": "speaker",
+      "deadline": null,
+      "missing_fields": [
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 2328.12,
+        "end": 2331.04,
+        "timing": "words",
+        "text": "I will put my minutes I have updated them."
+      }
+    }
+  ],
+  "review_candidates": []
+}

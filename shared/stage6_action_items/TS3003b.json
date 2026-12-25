@@ -1,0 +1,79 @@
+{
+  "meeting_id": "TS3003b",
+  "stage": "stage4_action_items",
+  "source": "shared/stage3_cleaned/TS3003b.json",
+  "action_items": [
+    {
+      "id": "A001",
+      "type": "commitment",
+      "task": "This time I will take the minutes.",
+      "assignee": "SPEAKER_01",
+      "assignee_type": "speaker",
+      "deadline": null,
+      "missing_fields": [
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 137.61,
+        "end": 138.99,
+        "timing": "words",
+        "text": "This time I will take the minutes."
+      }
+    },
+    {
+      "id": "A002",
+      "type": "commitment",
+      "task": "I will put the minutes in the project document folder.",
+      "assignee": "SPEAKER_01",
+      "assignee_type": "speaker",
+      "deadline": null,
+      "missing_fields": [
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 2107.94,
+        "end": 2111.0,
+        "timing": "words",
+        "text": "I will put the minutes in the project document folder."
+      }
+    },
+    {
+      "id": "A003",
+      "type": "assignment",
+      "task": "What we're going to do for the next meeting is the industrial designer will do the components concept.",
+      "assignee": "Industrial Designer",
+      "assignee_type": "role",
+      "deadline": "for the next meeting",
+      "missing_fields": [],
+      "evidence": {
+        "speaker_id": "SPEAKER_01",
+        "start": 2113.9,
+        "end": 2119.98,
+        "timing": "words",
+        "text": "What we're going to do for the next meeting is the industrial designer will do the components concept."
+      }
+    }
+  ],
+  "review_candidates": [
+    {
+      "id": "R001",
+      "type": "suggestion",
+      "task": "I think maybe we should do some research into what elderly people like to have extra in remote control.",
+      "assignee": "team",
+      "assignee_type": "team",
+      "deadline": null,
+      "missing_fields": [
+        "deadline"
+      ],
+      "evidence": {
+        "speaker_id": "SPEAKER_00",
+        "start": 1801.8,
+        "end": 1810.66,
+        "timing": "words",
+        "text": "I think maybe we should do some research into what elderly people like to have extra in remote control."
+      }
+    }
+  ]
+}
