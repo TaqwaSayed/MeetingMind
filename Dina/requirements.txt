@@ -1,2 +1,11 @@
 streamlit>=1.50
 pytest
+streamlit>=1.50
+pytest
+faster-whisper>=1.1,<2
+av>=12
+torch
+torchaudio
+speechbrain>=1.0
+scikit-learn
+numpy
