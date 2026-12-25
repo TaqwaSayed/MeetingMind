@@ -1,1 +1,173 @@
+"""Extract meeting decisions from the stage 3 cleaned transcripts (rule-based baseline).
+
+Run from the repository root:
+    python Hend/src/decision_extractor.py                  # all meetings
+    python Hend/src/decision_extractor.py --only ES2004a   # one meeting
+Standard library only.
+"""
+import argparse
+import json
+import re
+import sys
+from difflib import SequenceMatcher
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+INPUT_DIR = ROOT / "shared" / "stage3_cleaned"
+OUTPUT_DIR = ROOT / "shared" / "stage5_decisions"
+
+MAX_PAUSE = 4.0
+MAX_WORDS = 60  # longer "sentences" are unpunctuated speech, sent to review
+
+# What a team can settle on. Meeting process verbs (talk, discuss, see...) are left out.
+_ACT = (r"(?:be (?:using|having|going with)|have(?! (?:to|a (?:look|little|quick|chat)))|use|go (?:with|for)|make|do (?:a|an|the)|include|incorporate|add|put|"
+        r"leave (?:out|off)|drop|skip|stick (?:with|to)|choose|sell|target|aim)")
+
+# Explicit statements that something was settled.
+_EXPLICIT = re.compile(
+    r"\b(?:we(?:'ve| have)? (?:also |already |all |basically |pretty much )?"
+    r"(?:decided|agreed|chosen|settled)|(?:it's|that's|so it's) (?:been )?(?:decided|agreed)|"
+    r"(?:our|the final) decision is)\b", re.I)
+# The group commits to a choice.
+_COMMIT = re.compile(
+    rf"\b(?:we(?:'ll| will| shall)|we(?:'re| are) (?:going to|gonna)|we(?:'re| are) going (?:with|for)|"
+    rf"let's)(?: (?:also|just|definitely|probably|then|now|not))*(?: {_ACT})\b|"
+    rf"\b(?:we(?:'re| are) going (?:with|for))\b", re.I)
+
+# Not a decision: open, negated-as-open, conditional or about the meeting itself.
+_REJECT = re.compile(
+    r"\b(?:if|whether|not sure|don't know|do we|should we|shall we|did we|have we|what|which|how|"
+    r"(?:have|need) to (?:decide|discuss|think)|to be decided|decide (?:on|about) (?:that|this) later|"
+    r"haven't decided|not (?:yet )?decided|would|could|meeting|presentation|minutes|slide|agenda|"
+    r"next time|to think about|discussion|scale|decimal|narrow|go (?:back|through|over|around)|have a (?:look|break|chat|discussion|think)|"
+    r"make a (?:start|note)|see)\b", re.I)
+# Tentative: kept for manual review.
+_HEDGE = re.compile(
+    r"\b(?:maybe|perhaps|might|probably|possibly|i think|i suppose|i guess|or something|we can)\b", re.I)
+
+
+def _norm(token):
+    return re.sub(r"[^a-z0-9']", "", token.lower().replace("\u2019", "'"))
+
+
+def timed_tokens(segment):
+    """Give every token of cleaned_text the time of its matching ASR word.
+
+    Adapted from Fatma/src/action_extractor.py.
+    """
+    text = (segment.get("cleaned_text") or segment.get("text") or "").split()
+    words = segment.get("words") or []
+    times = [None] * len(text)
+    matcher = SequenceMatcher(None, [_norm(t) for t in text],
+                              [_norm(w["text"]) for w in words], autojunk=False)
+    for block in matcher.get_matching_blocks():
+        for k in range(block.size):
+            word = words[block.b + k]
+            times[block.a + k] = (word["start"], word["end"])
+    for i, (token, time) in enumerate(zip(text, times)):
+        if time is None:  # fall back to the gap between the matched neighbours
+            before = next((t[1] for t in reversed(times[:i]) if t), segment["start"])
+            after = next((t[0] for t in times[i + 1:] if t), segment["end"])
+            time = (before, max(before, after))
+        yield token, time[0], time[1]
+
+
+def build_sentences(segments):
+    """Join each speaker's words into whole sentences with start and end times."""
+    sentences, current = [], None
+    for segment in segments:
+        speaker = segment.get("speaker_id")
+        for token, start, end in timed_tokens(segment):
+            if current and (speaker != current["speaker_id"] or start - current["end"] > MAX_PAUSE):
+                sentences.append(current)
+                current = None
+            if current is None:
+                current = {"speaker_id": speaker, "start": start, "end": end, "text": token}
+            else:
+                current["text"] += " " + token
+                current["end"] = end
+            if token.endswith((".", "?", "!")):
+                sentences.append(current)
+                current = None
+    if current:
+        sentences.append(current)
+    return sentences
+
+
+def classify(sentence):
+    """Return 'explicit', 'commitment', 'review' or None."""
+    text = sentence.replace("\u2019", "'")
+    if text.endswith("?"):
+        return None
+    explicit = _EXPLICIT.search(text)
+    match = explicit or _COMMIT.search(text)
+    if not match:
+        return None
+    # Look only around the cue, so a remark elsewhere in a long sentence does not matter.
+    window = text[max(0, match.start() - 60):match.end() + 80]
+    # Unfinished or empty statements ("We decided.", "So we're going for...").
+    if text.endswith("...") or len(text.split()) < 5:
+        return None
+    if _REJECT.search(window):
+        return None
+    if _HEDGE.search(window) or len(text.split()) > MAX_WORDS:
+        return "review"
+    return "explicit" if explicit else "commitment"
+
+
+def extract_decisions(segments):
+    """Return (decisions, review_candidates)."""
+    sentences = build_sentences(segments)
+    decisions, review, seen = [], [], set()
+    for i, sent in enumerate(sentences):
+        kind = classify(sent["text"])
+        key = _norm(sent["text"].replace(" ", ""))
+        if kind is None or key in seen:
+            continue
+        seen.add(key)
+        target = review if kind == "review" else decisions
+        target.append({
+            "id": f"{'R' if kind == 'review' else 'D'}{len(target) + 1:03d}",
+            "type": kind,
+            "decision": sent["text"],
+            "evidence": {
+                "speaker_id": sent["speaker_id"],
+                "start": round(sent["start"], 2),
+                "end": round(sent["end"], 2),
+                "text": sent["text"],
+                "context": " ".join(s["text"] for s in sentences[max(0, i - 2):i + 3]),
+            },
+        })
+    return decisions, review
+
+
+def process_file(path, output_dir):
+    data = json.loads(path.read_text(encoding="utf-8"))
+    meeting_id = data.get("meeting_id", path.stem)
+    decisions, review = extract_decisions(data["segments"])
+    result = {"meeting_id": meeting_id, "stage": "stage5_decisions",
+              "source": f"shared/stage3_cleaned/{path.name}",
+              "decisions": decisions, "review_candidates": review}
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / f"{meeting_id}.json").write_text(
+        json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return len(decisions), len(review)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Extract meeting decisions")
+    parser.add_argument("--only", help="one meeting id, e.g. ES2004a")
+    parser.add_argument("--input-dir", type=Path, default=INPUT_DIR)
+    parser.add_argument("--output-dir", type=Path, default=OUTPUT_DIR)
+    args = parser.parse_args()
+    files = sorted(args.input_dir.glob(f"{args.only or '*'}.json"))
+    if not files:
+        sys.exit(f"No transcripts found in {args.input_dir}")
+    for path in files:
+        confirmed, review = process_file(path, args.output_dir)
+        print(f"{path.stem}: {confirmed} decisions, {review} to review")
+
+
+if __name__ == "__main__":
+    main()
 
