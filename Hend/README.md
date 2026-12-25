@@ -16,8 +16,4 @@ python Hend/src/decision_extractor.py --only ES2004a   # one meeting
 `review_candidates`: hedged or very long statements, to be checked by hand.
 Each entry has `id, type, decision, evidence` (speaker, start, end, text, context).
 
-## Limitations
 
-- Precision and recall are not measured yet (compare with the AMI manual decision annotations).
-- Decisions agreed without these phrases are missed; several meetings have none.
-- Some entries are not real decisions and need a manual check.
