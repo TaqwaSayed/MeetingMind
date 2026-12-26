@@ -1,0 +1,566 @@
+{
+  "meeting_id": "test",
+  "source_file": "test.mp3",
+  "audio_duration_seconds": 42.429,
+  "processing_time_seconds": 24.122,
+  "language": "en",
+  "language_probability": 1.0,
+  "model": "small",
+  "device": "cpu",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.14,
+      "text": "Good morning. Today we are going to talk about the final report for our project.",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.18,
+          "text": " Good"
+        },
+        {
+          "start": 0.18,
+          "end": 0.6,
+          "text": " morning."
+        },
+        {
+          "start": 1.18,
+          "end": 1.42,
+          "text": " Today"
+        },
+        {
+          "start": 1.42,
+          "end": 1.72,
+          "text": " we"
+        },
+        {
+          "start": 1.72,
+          "end": 1.86,
+          "text": " are"
+        },
+        {
+          "start": 1.86,
+          "end": 2.08,
+          "text": " going"
+        },
+        {
+          "start": 2.08,
+          "end": 2.36,
+          "text": " to"
+        },
+        {
+          "start": 2.36,
+          "end": 2.62,
+          "text": " talk"
+        },
+        {
+          "start": 2.62,
+          "end": 2.96,
+          "text": " about"
+        },
+        {
+          "start": 2.96,
+          "end": 3.22,
+          "text": " the"
+        },
+        {
+          "start": 3.22,
+          "end": 3.52,
+          "text": " final"
+        },
+        {
+          "start": 3.52,
+          "end": 3.94,
+          "text": " report"
+        },
+        {
+          "start": 3.94,
+          "end": 4.28,
+          "text": " for"
+        },
+        {
+          "start": 4.28,
+          "end": 4.48,
+          "text": " our"
+        },
+        {
+          "start": 4.48,
+          "end": 5.14,
+          "text": " project."
+        }
+      ],
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "start": 6.0,
+      "end": 11.58,
+      "text": "I think the report is almost ready, but we still need to add the results section.",
+      "words": [
+        {
+          "start": 6.0,
+          "end": 6.6,
+          "text": " I"
+        },
+        {
+          "start": 6.6,
+          "end": 6.86,
+          "text": " think"
+        },
+        {
+          "start": 6.86,
+          "end": 7.16,
+          "text": " the"
+        },
+        {
+          "start": 7.16,
+          "end": 7.48,
+          "text": " report"
+        },
+        {
+          "start": 7.48,
+          "end": 7.74,
+          "text": " is"
+        },
+        {
+          "start": 7.74,
+          "end": 8.06,
+          "text": " almost"
+        },
+        {
+          "start": 8.06,
+          "end": 8.58,
+          "text": " ready,"
+        },
+        {
+          "start": 8.86,
+          "end": 9.06,
+          "text": " but"
+        },
+        {
+          "start": 9.06,
+          "end": 9.28,
+          "text": " we"
+        },
+        {
+          "start": 9.28,
+          "end": 9.6,
+          "text": " still"
+        },
+        {
+          "start": 9.6,
+          "end": 9.9,
+          "text": " need"
+        },
+        {
+          "start": 9.9,
+          "end": 10.16,
+          "text": " to"
+        },
+        {
+          "start": 10.16,
+          "end": 10.36,
+          "text": " add"
+        },
+        {
+          "start": 10.36,
+          "end": 10.56,
+          "text": " the"
+        },
+        {
+          "start": 10.56,
+          "end": 10.78,
+          "text": " results"
+        },
+        {
+          "start": 10.78,
+          "end": 11.58,
+          "text": " section."
+        }
+      ],
+      "speaker_id": "SPEAKER_01"
+    },
+    {
+      "start": 12.82,
+      "end": 16.42,
+      "text": "I will write the results section and send it by Friday.",
+      "words": [
+        {
+          "start": 12.82,
+          "end": 13.06,
+          "text": " I"
+        },
+        {
+          "start": 13.06,
+          "end": 13.24,
+          "text": " will"
+        },
+        {
+          "start": 13.24,
+          "end": 13.46,
+          "text": " write"
+        },
+        {
+          "start": 13.46,
+          "end": 13.72,
+          "text": " the"
+        },
+        {
+          "start": 13.72,
+          "end": 13.96,
+          "text": " results"
+        },
+        {
+          "start": 13.96,
+          "end": 14.76,
+          "text": " section"
+        },
+        {
+          "start": 14.76,
+          "end": 15.18,
+          "text": " and"
+        },
+        {
+          "start": 15.18,
+          "end": 15.54,
+          "text": " send"
+        },
+        {
+          "start": 15.54,
+          "end": 15.8,
+          "text": " it"
+        },
+        {
+          "start": 15.8,
+          "end": 16.02,
+          "text": " by"
+        },
+        {
+          "start": 16.02,
+          "end": 16.42,
+          "text": " Friday."
+        }
+      ],
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "start": 17.74,
+      "end": 21.66,
+      "text": "Okay. I will prepare the presentation slides by Monday.",
+      "words": [
+        {
+          "start": 17.74,
+          "end": 18.06,
+          "text": " Okay."
+        },
+        {
+          "start": 18.68,
+          "end": 18.84,
+          "text": " I"
+        },
+        {
+          "start": 18.84,
+          "end": 19.04,
+          "text": " will"
+        },
+        {
+          "start": 19.04,
+          "end": 19.4,
+          "text": " prepare"
+        },
+        {
+          "start": 19.4,
+          "end": 19.68,
+          "text": " the"
+        },
+        {
+          "start": 19.68,
+          "end": 20.12,
+          "text": " presentation"
+        },
+        {
+          "start": 20.12,
+          "end": 20.78,
+          "text": " slides"
+        },
+        {
+          "start": 20.78,
+          "end": 21.24,
+          "text": " by"
+        },
+        {
+          "start": 21.24,
+          "end": 21.66,
+          "text": " Monday."
+        }
+      ],
+      "speaker_id": "SPEAKER_01"
+    },
+    {
+      "start": 22.86,
+      "end": 25.22,
+      "text": "Should we use a short demo in the presentation?",
+      "words": [
+        {
+          "start": 22.86,
+          "end": 23.2,
+          "text": " Should"
+        },
+        {
+          "start": 23.2,
+          "end": 23.46,
+          "text": " we"
+        },
+        {
+          "start": 23.46,
+          "end": 23.64,
+          "text": " use"
+        },
+        {
+          "start": 23.64,
+          "end": 23.8,
+          "text": " a"
+        },
+        {
+          "start": 23.8,
+          "end": 24.04,
+          "text": " short"
+        },
+        {
+          "start": 24.04,
+          "end": 24.44,
+          "text": " demo"
+        },
+        {
+          "start": 24.44,
+          "end": 24.64,
+          "text": " in"
+        },
+        {
+          "start": 24.64,
+          "end": 24.76,
+          "text": " the"
+        },
+        {
+          "start": 24.76,
+          "end": 25.22,
+          "text": " presentation?"
+        }
+      ],
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "start": 26.52,
+      "end": 30.52,
+      "text": "Yes, we agreed that the demo will be two minutes long.",
+      "words": [
+        {
+          "start": 26.52,
+          "end": 27.16,
+          "text": " Yes,"
+        },
+        {
+          "start": 27.56,
+          "end": 27.7,
+          "text": " we"
+        },
+        {
+          "start": 27.7,
+          "end": 28.04,
+          "text": " agreed"
+        },
+        {
+          "start": 28.04,
+          "end": 28.32,
+          "text": " that"
+        },
+        {
+          "start": 28.32,
+          "end": 28.5,
+          "text": " the"
+        },
+        {
+          "start": 28.5,
+          "end": 28.72,
+          "text": " demo"
+        },
+        {
+          "start": 28.72,
+          "end": 28.98,
+          "text": " will"
+        },
+        {
+          "start": 28.98,
+          "end": 29.16,
+          "text": " be"
+        },
+        {
+          "start": 29.16,
+          "end": 29.38,
+          "text": " two"
+        },
+        {
+          "start": 29.38,
+          "end": 29.7,
+          "text": " minutes"
+        },
+        {
+          "start": 29.7,
+          "end": 30.52,
+          "text": " long."
+        }
+      ],
+      "speaker_id": "SPEAKER_01"
+    },
+    {
+      "start": 31.5,
+      "end": 35.26,
+      "text": "Great. We need to test the application before the meeting.",
+      "words": [
+        {
+          "start": 31.5,
+          "end": 31.88,
+          "text": " Great."
+        },
+        {
+          "start": 32.4,
+          "end": 32.58,
+          "text": " We"
+        },
+        {
+          "start": 32.58,
+          "end": 32.86,
+          "text": " need"
+        },
+        {
+          "start": 32.86,
+          "end": 33.06,
+          "text": " to"
+        },
+        {
+          "start": 33.06,
+          "end": 33.38,
+          "text": " test"
+        },
+        {
+          "start": 33.38,
+          "end": 33.62,
+          "text": " the"
+        },
+        {
+          "start": 33.62,
+          "end": 34.22,
+          "text": " application"
+        },
+        {
+          "start": 34.22,
+          "end": 34.64,
+          "text": " before"
+        },
+        {
+          "start": 34.64,
+          "end": 34.96,
+          "text": " the"
+        },
+        {
+          "start": 34.96,
+          "end": 35.26,
+          "text": " meeting."
+        }
+      ],
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "start": 36.44,
+      "end": 41.12,
+      "text": "I will test the application tomorrow and share the screenshots with the team.",
+      "words": [
+        {
+          "start": 36.44,
+          "end": 36.74,
+          "text": " I"
+        },
+        {
+          "start": 36.74,
+          "end": 36.92,
+          "text": " will"
+        },
+        {
+          "start": 36.92,
+          "end": 37.24,
+          "text": " test"
+        },
+        {
+          "start": 37.24,
+          "end": 37.5,
+          "text": " the"
+        },
+        {
+          "start": 37.5,
+          "end": 38.1,
+          "text": " application"
+        },
+        {
+          "start": 38.1,
+          "end": 38.62,
+          "text": " tomorrow"
+        },
+        {
+          "start": 38.62,
+          "end": 39.12,
+          "text": " and"
+        },
+        {
+          "start": 39.12,
+          "end": 39.44,
+          "text": " share"
+        },
+        {
+          "start": 39.44,
+          "end": 39.64,
+          "text": " the"
+        },
+        {
+          "start": 39.64,
+          "end": 40.18,
+          "text": " screenshots"
+        },
+        {
+          "start": 40.18,
+          "end": 40.62,
+          "text": " with"
+        },
+        {
+          "start": 40.62,
+          "end": 40.78,
+          "text": " the"
+        },
+        {
+          "start": 40.78,
+          "end": 41.12,
+          "text": " team."
+        }
+      ],
+      "speaker_id": "SPEAKER_01"
+    }
+  ],
+  "transcript": "Good morning. Today we are going to talk about the final report for our project. I think the report is almost ready, but we still need to add the results section. I will write the results section and send it by Friday. Okay. I will prepare the presentation slides by Monday. Should we use a short demo in the presentation? Yes, we agreed that the demo will be two minutes long. Great. We need to test the application before the meeting. I will test the application tomorrow and share the screenshots with the team.",
+  "diarization": {
+    "method": "ECAPA-TDNN speaker embeddings per transcript segment + clustering",
+    "granularity": "segment (one speaker per Whisper segment; overlapping speech not modelled)",
+    "clustering_method": "ward",
+    "tiny_clusters_merged": 0,
+    "min_speaker_seconds": 3.0,
+    "requested_num_speakers": 2,
+    "num_speakers_found": 2,
+    "speaker_seconds": {
+      "SPEAKER_00": 14.86,
+      "SPEAKER_01": 18.18
+    },
+    "segments_total": 8,
+    "segments_clustered": 8,
+    "segments_short_filled": 0,
+    "embeddings_from_cache": false,
+    "processing_time_seconds": 6.39,
+    "warnings": []
+  }
+}
