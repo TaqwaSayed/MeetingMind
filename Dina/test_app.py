@@ -72,3 +72,9 @@ def test_upload_gives_decisions():
     raw = {"segments": [{"start": 0.0, "end": 3.0, "text": "We decided to use a yellow case.", "speaker_id": "SPEAKER_00"}]}
     _, results = app.process(json.dumps(raw).encode())
     assert results["decisions"][0]["decision"] == "We decided to use a yellow case."
+
+
+def test_upload_gives_summary():
+    _, results = app.process((STAGE2 / "TS3003a.json").read_bytes())
+    assert 0 < len(results["summary"].split()) <= 120
+    assert results["key_points"]

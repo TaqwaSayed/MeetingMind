@@ -31,8 +31,24 @@ def hend():
     return module
 
 
+def summarize(segments: list) -> dict:
+    """Summarize with Manna's TextRank method (no model download)."""
+    if str(ROOT / "Manna") not in sys.path:
+        sys.path.insert(0, str(ROOT / "Manna"))
+    from summarization import loader, textrank, writer
+
+    text = " ".join(s.get("cleaned_text") or s["text"] for s in segments)
+    with tempfile.TemporaryDirectory() as folder:
+        path = Path(folder) / "meeting.json"
+        path.write_text(json.dumps({"meeting_id": "upload", "transcript": text}), encoding="utf-8")
+        meeting = loader.load_meeting(path)
+    # A third of the words at most, so a short recording is not simply repeated.
+    summary, _ = textrank.textrank_summary(meeting["sentences"], max(30, min(120, len(text.split()) // 3)))
+    return {"summary": summary, "key_points": writer.bullets(summary)}
+
+
 def process(raw: bytes) -> tuple[dict, dict]:
-    """Run an uploaded transcript through Malak's cleaning, then Hend's decisions and Fatma's action items."""
+    """Run an uploaded transcript through Malak's cleaning, then Manna's summary, Hend's decisions and Fatma's action items."""
     from action_extractor import extract_action_items
 
     with tempfile.TemporaryDirectory() as folder:
@@ -41,7 +57,7 @@ def process(raw: bytes) -> tuple[dict, dict]:
         cleaned = malak().preprocess_meeting(path)
     items, _ = extract_action_items(cleaned["segments"])
     decisions, review = hend().extract_decisions(cleaned["segments"])
-    return cleaned, {"action_items": items, "decisions": decisions, "review_candidates": review}
+    return cleaned, {**summarize(cleaned["segments"]), "action_items": items, "decisions": decisions, "review_candidates": review}
 
 
 def load(stage: str, meeting_id: str) -> dict | None:
@@ -83,14 +99,14 @@ with tabs[0]:
     st.dataframe(rows, width="stretch", hide_index=True, height=500)
 
 with tabs[1]:
-    data = None if uploaded else load("stage4_summaries", meeting)
-    if data:
+    data = uploaded[1] if uploaded else load("stage4_summaries", meeting)
+    if data and data["summary"]:
         st.write(data["summary"])
         st.subheader("Key points")
         for point in data.get("key_points", []):
             st.markdown(f"- {point}")
     else:
-        st.info("No summary for this meeting. Summaries are not generated for uploaded files.")
+        st.info("No summary for this meeting.")
 
 with tabs[2]:
     data = uploaded[1] if uploaded else load("stage5_decisions", meeting)
