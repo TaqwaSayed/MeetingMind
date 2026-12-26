@@ -78,3 +78,8 @@ def test_upload_gives_summary():
     _, results = app.process((STAGE2 / "TS3003a.json").read_bytes())
     assert 0 < len(results["summary"].split()) <= 120
     assert results["key_points"]
+
+
+def test_bad_recording_is_rejected():
+    with pytest.raises(ValueError):
+        app.transcribe_audio(b"not audio", ".mp3", 2)
