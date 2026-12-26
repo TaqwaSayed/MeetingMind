@@ -1,6 +1,7 @@
 """MeetingMind viewer. Run from the repository root:  py -m streamlit run Dina/app.py"""
 import importlib.util
 import json
+from importlib.machinery import SourceFileLoader
 import sys
 import tempfile
 from pathlib import Path
@@ -21,8 +22,17 @@ def malak():
     return module
 
 
+def hend():
+    """Load Hend's script by path (the file is 'decision_extractor', with or without .py)."""
+    path = sorted((ROOT / "Hend" / "src").glob("decision_extractor*"))[0]
+    loader = SourceFileLoader("hend_decisions", str(path))
+    module = importlib.util.module_from_spec(importlib.util.spec_from_loader(loader.name, loader))
+    loader.exec_module(module)
+    return module
+
+
 def process(raw: bytes) -> tuple[dict, dict]:
-    """Run an uploaded transcript through Malak's cleaning, then Fatma's action items."""
+    """Run an uploaded transcript through Malak's cleaning, then Hend's decisions and Fatma's action items."""
     from action_extractor import extract_action_items
 
     with tempfile.TemporaryDirectory() as folder:
@@ -30,7 +40,8 @@ def process(raw: bytes) -> tuple[dict, dict]:
         path.write_bytes(raw)
         cleaned = malak().preprocess_meeting(path)
     items, _ = extract_action_items(cleaned["segments"])
-    return cleaned, {"action_items": items}
+    decisions, review = hend().extract_decisions(cleaned["segments"])
+    return cleaned, {"action_items": items, "decisions": decisions, "review_candidates": review}
 
 
 def load(stage: str, meeting_id: str) -> dict | None:
@@ -82,13 +93,28 @@ with tabs[1]:
         st.info("No summary for this meeting. Summaries are not generated for uploaded files.")
 
 with tabs[2]:
-    data = None if uploaded else load("stage5_decisions", meeting)
+    data = uploaded[1] if uploaded else load("stage5_decisions", meeting)
+
+    def decision_rows(entries):
+        return [
+            {
+                "Time": clock(d["evidence"]["start"]),
+                "Speaker": d["evidence"].get("speaker_id") or "",
+                "Decision": d["decision"],
+            }
+            for d in entries
+        ]
+
     if data is None:
-        st.info("Decision extraction is not ready yet.")
-    elif not data.get("decisions"):
-        st.info("No decisions were found in this meeting.")
+        st.info("No decisions file for this meeting yet.")
     else:
-        st.dataframe(data["decisions"], width="stretch", hide_index=True)
+        if data["decisions"]:
+            st.dataframe(decision_rows(data["decisions"]), width="stretch", hide_index=True)
+        else:
+            st.info("No decisions were found in this meeting.")
+        if data.get("review_candidates"):
+            with st.expander("Possible decisions (need a manual check)"):
+                st.dataframe(decision_rows(data["review_candidates"]), width="stretch", hide_index=True)
 
 with tabs[3]:
     data = uploaded[1] if uploaded else load("stage6_action_items", meeting)

@@ -66,3 +66,9 @@ def test_deadline_is_extracted():
 def test_bad_file_is_rejected(bad):
     with pytest.raises((ValueError, KeyError, TypeError, AttributeError)):
         app.process(bad)
+
+
+def test_upload_gives_decisions():
+    raw = {"segments": [{"start": 0.0, "end": 3.0, "text": "We decided to use a yellow case.", "speaker_id": "SPEAKER_00"}]}
+    _, results = app.process(json.dumps(raw).encode())
+    assert results["decisions"][0]["decision"] == "We decided to use a yellow case."
